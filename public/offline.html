@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es-VE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#13233e">
+<title>Sin conexión · Salón de la Fama</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100dvh; display: grid; place-items: center; padding: 24px;
+    color: #f3ead6; text-align: center;
+    font-family: "Barlow Condensed", "Arial Narrow", "Helvetica Neue", Arial, sans-serif; font-size: 18px;
+    background:
+      radial-gradient(120% 60% at 50% -10%, rgba(176, 141, 87, 0.22), transparent 60%),
+      radial-gradient(80% 50% at 100% 100%, rgba(47, 91, 183, 0.18), transparent 60%),
+      #13233e;
+  }
+  main { width: 100%; max-width: 380px; }
+  img.titulo { width: 100%; max-width: 320px; height: auto; margin: 0 auto 28px; display: block; }
+  h1 { margin: 0 0 12px; font-size: 30px; letter-spacing: .08em; text-transform: uppercase; color: #e8c97a; }
+  p { margin: 0 0 24px; line-height: 1.4; color: #cdbf9f; }
+  button {
+    min-height: 52px; width: 100%; border: 0; border-radius: 12px; cursor: pointer;
+    font: inherit; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+    background: #e8c97a; color: #0e1b31;
+  }
+</style>
+</head>
+<body>
+<main role="status">
+  <img class="titulo" src="/brand/titulo.webp" alt="Salón de la Fama" width="800" height="151">
+  <h1>Sin conexión</h1>
+  <p>Necesitas internet para jugar el reto de hoy, entrar a tu cuenta y reclamar tu bono. Conéctate y vuelve a intentarlo.</p>
+  <button type="button" id="reintentar">Reintentar</button>
+</main>
+<script>
+  document.getElementById("reintentar").addEventListener("click", function () { location.reload(); });
+  // Al volver la red, la app se abre sola
+  window.addEventListener("online", function () { location.reload(); });
+</script>
+</body>
+</html>

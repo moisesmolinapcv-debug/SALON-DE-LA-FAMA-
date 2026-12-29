@@ -1,0 +1,906 @@
+[
+  {
+    "id": "Q001",
+    "answer": "Víctor Davalillo",
+    "accepted": [
+      "Vitico",
+      "Davalillo",
+      "Victor Davalillo"
+    ],
+    "clues": [
+      "Fue jardinero.",
+      "Jugó en la LVBP con los Leones del Caracas y con los Tigres de Aragua.",
+      "Terminó su carrera en la LVBP con promedio de .325.",
+      "Ganó cuatro títulos de bateo en la LVBP.",
+      "Es el líder de hits de por vida de la LVBP, con 1.505 imparables.",
+      "Era apodado \"Vitico\"."
+    ],
+    "hechos": [
+      "H0209",
+      "H0211",
+      "H0212",
+      "H0216",
+      "H0215",
+      "H0163",
+      "H0210"
+    ],
+    "justificacion": "Seis pistas, cada una tomada de un hecho verificado/publicado; el apodo (si hay) va de último.",
+    "estado": "publicado"
+  },
+  {
+    "id": "Q002",
+    "answer": "Alex Cabrera",
+    "accepted": [
+      "Álex Cabrera",
+      "El Samurái",
+      "Alex Cabrera"
+    ],
+    "clues": [
+      "Nació en Caripito, estado Monagas.",
+      "Fue primera base (y bateador designado).",
+      "Jugó en la LVBP con Pastora (hoy Bravos de Margarita), los Leones del Caracas, los Tiburones de La Guaira y los Tigres de Aragua (donde cerró en 2016-17).",
+      "Con Pastora ganó el Jugador Más Valioso de la temporada 1997-1998.",
+      "En la temporada 2013-14 impuso el récord de jonrones en una temporada de la LVBP, con 21, superando los 20 de Bo Díaz.",
+      "Es apodado «El Samurái»."
+    ],
+    "hechos": [
+      "H0313",
+      "H0455",
+      "H0452",
+      "H0453",
+      "H0309",
+      "H0454",
+      "H0460",
+      "H0182",
+      "H0456"
+    ],
+    "justificacion": "Seis pistas, cada una tomada de un hecho verificado/publicado; el apodo (si hay) va de último.",
+    "estado": "publicado"
+  },
+  {
+    "id": "Q003",
+    "answer": "José \"Carrao\" Bracho",
+    "accepted": [
+      "Carrao Bracho",
+      "Carrao",
+      "José Bracho",
+      "Jose Bracho"
+    ],
+    "clues": [
+      "Dejó efectividad de 3.17 en su carrera en la liga venezolana.",
+      "Lanzador derecho nacido en Maracaibo, estado Zulia.",
+      "Jugó en la liga venezolana con Cervecería Caracas / Leones del Caracas, Pastora, Navegantes del Magallanes, Tiburones de La Guaira, Cardenales de Lara y Águilas del Zulia.",
+      "Debutó en la liga venezolana a los 20 años con Cervecería Caracas.",
+      "Fue exaltado al Salón de la Fama del Béisbol Venezolano en 2003.",
+      "Es el líder de victorias de por vida como lanzador en la LVBP, con 109."
+    ],
+    "hechos": [
+      "H0323",
+      "H0321",
+      "H0320",
+      "H0327",
+      "H0328",
+      "H0329",
+      "H0330",
+      "H0331",
+      "H0332",
+      "H0334",
+      "H0354"
+    ],
+    "justificacion": "Seis pistas, cada una tomada de un hecho verificado/publicado; el apodo (si hay) va de último.",
+    "estado": "publicado"
+  },
+  {
+    "id": "Q004",
+    "answer": "César Tovar",
+    "accepted": [
+      "Tovar",
+      "Cesar Tovar",
+      "Pepito Tovar"
+    ],
+    "clues": [
+      "Bateó para .286 en su carrera en la LVBP.",
+      "Conectó 1.224 hits en su carrera en la LVBP.",
+      "Jugó en la LVBP con las Águilas del Zulia.",
+      "Fue Novato del Año de la LVBP con los Leones del Caracas.",
+      "Nació en Caracas.",
+      "Era apodado \"Pepito\"."
+    ],
+    "hechos": [
+      "H0250",
+      "H0249",
+      "H0241",
+      "H0245",
+      "H0247",
+      "H0246"
+    ],
+    "justificacion": "Seis pistas, cada una tomada de un hecho verificado/publicado; el apodo (si hay) va de último.",
+    "estado": "publicado"
+  },
+  {
+    "id": "Q005",
+    "answer": "Luis Peñalver",
+    "accepted": [
+      "Peñalver",
+      "Penalver",
+      "Luis Penalver"
+    ],
+    "clues": [
+      "Debutó en la LVBP en la temporada 1960-61 con los Indios de Oriente.",
+      "Lanzó en 384 juegos en su carrera en la LVBP.",
+      "Ganó 84 juegos en su carrera en la LVBP.",
+      "Fue un lanzador derecho.",
+      "Jugó en la LVBP con las Estrellas Orientales, Navegantes del Magallanes, Leones del Caracas, Águilas del Zulia y Tigres de Aragua.",
+      "Nació en Cumaná, estado Sucre."
+    ],
+    "hechos": [
+      "H0343",
+      "H0353",
+      "H0350",
+      "H0342",
+      "H0345",
+      "H0346",
+      "H0347",
+      "H0348",
+      "H0349",
+      "H0341"
+    ],
+    "justificacion": "Seis pistas, cada una tomada de un hecho verificado/publicado; el apodo (si hay) va de último.",
+    "estado": "publicado"
+  },
+  {
+    "id": "Q006",
+    "answer": "Aurelio Monteagudo",
+    "accepted": [
+      "Monteagudo"
+    ],
+    "clues": [
+      "Dejó efectividad de 3.37 en su carrera en la LVBP.",
+      "Lanzador derecho nacido en Caibarién, Cuba.",
+      "Ponchó a 897 bateadores en su carrera en la LVBP.",
+      "Ganó 79 juegos en su carrera en la LVBP.",
+      "Jugó en la LVBP con Leones del Caracas, Navegantes del Magallanes, Tiburones de La Guaira y Llaneros de Portuguesa.",
+      "Los Tiburones de La Guaira retiraron su número 28."
+    ],
+    "hechos": [
+      "H0377",
+      "H0370",
+      "H0369",
+      "H0376",
+      "H0375",
+      "H0371",
+      "H0372",
+      "H0373",
+      "H0374",
+      "H0378"
+    ],
+    "justificacion": "Seis pistas, cada una tomada de un hecho verificado/publicado; el apodo (si hay) va de último.",
+    "estado": "publicado"
+  },
+  {
+    "id": "Q007",
+    "answer": "Juan Carlos Pulido",
+    "accepted": [
+      "Pulido",
+      "El Domador de Leones"
+    ],
+    "clues": [
+      "Ganó 72 juegos en su carrera en la LVBP.",
+      "Fue un lanzador zurdo nacido en Caracas.",
+      "Jugó en la LVBP con Tigres de Aragua, Navegantes del Magallanes, Cardenales de Lara y Tiburones de La Guaira.",
+      "Con Magallanes ganó el premio Pitcher del Año de la LVBP en la temporada 1993-94.",
+      "Fue cinco veces campeón de la LVBP: tres con Magallanes y dos con Aragua.",
+      "Era apodado \"El Domador de Leones\"."
+    ],
+    "hechos": [
+      "H0409",
+      "H0400",
+      "H0401",
+      "H0403",
+      "H0404",
+      "H0405",
+      "H0406",
+      "H0407",
+      "H0408",
+      "H0402"
+    ],
+    "justificacion": "Seis pistas, cada una tomada de un hecho verificado/publicado; el apodo (si hay) va de último.",
+    "estado": "publicado"
+  },
+  {
+    "id": "Q008",
+    "answer": "Hernán Pérez",
+    "accepted": [
+      "Hernan Perez",
+      "Hernán Pérez"
+    ],
+    "clues": [
+      "Impulsó 28 carreras en la temporada 2020-2021 de la LVBP.",
+      "Conectó 41 hits en la temporada 2020-2021 de la LVBP.",
+      "Impulsó 52 carreras con los Caribes de Anzoátegui en la temporada 2025-2026 (co-líder).",
+      "Ganó el Premio Luis Salazar al Regreso del Año de la temporada 2025-2026.",
+      "Compartió con un compañero de equipo el premio Productor del Año de la temporada 2025-2026.",
+      "Bateó .402 con los Tigres de Aragua en la temporada 2020-2021, cuando fue elegido Jugador Más Valioso."
+    ],
+    "hechos": [
+      "H0502",
+      "H0503",
+      "H0504",
+      "H0112",
+      "H0113",
+      "H0501"
+    ],
+    "justificacion": "Seis pistas, cada una tomada de un hecho verificado/publicado; el apodo (si hay) va de último.",
+    "estado": "publicado"
+  },
+  {
+    "id": "Q009",
+    "answer": "Freddy Fermín",
+    "accepted": [
+      "Fermín",
+      "Fermin",
+      "Freddy Fermin"
+    ],
+    "clues": [
+      "Anotó 38 carreras en la temporada 2022-2023 de la LVBP.",
+      "Impulsó 28 carreras en la temporada 2022-2023 de la LVBP.",
+      "Conectó 4 jonrones en la temporada 2022-2023 de la LVBP.",
+      "Es receptor (cácher).",
+      "Fue el campeón bate de la temporada 2022-2023, con promedio de .404.",
+      "Con los Leones del Caracas ganó el Jugador Más Valioso de la temporada 2022-2023."
+    ],
+    "hechos": [
+      "H0532",
+      "H0531",
+      "H0530",
+      "H0527",
+      "H0132",
+      "H0130",
+      "H0526"
+    ],
+    "justificacion": "Seis pistas, cada una tomada de un hecho verificado/publicado; el apodo (si hay) va de último.",
+    "estado": "publicado"
+  },
+  {
+    "id": "Q010",
+    "answer": "Balbino Fuenmayor",
+    "accepted": [
+      "Fuenmayor",
+      "Balbineitor"
+    ],
+    "clues": [
+      "Bateó .341 en 53 juegos de temporada regular con los Caribes en la 2017-2018 de la LVBP.",
+      "Ganó el Premio Luis Salazar al Regreso del Año de la temporada 2021-2022.",
+      "En la temporada 2021-2022 ganó su primer Jugador Más Valioso de la LVBP (repitió en 2025-2026).",
+      "Fue el líder jonronero de la temporada 2025-2026, con 17 cuadrangulares.",
+      "Compartió con un compañero de equipo el premio Productor del Año de la temporada 2025-2026.",
+      "Es apodado «Balbineitor»."
+    ],
+    "hechos": [
+      "H0520",
+      "H0137",
+      "H0108",
+      "H0107",
+      "H0113",
+      "H0510"
+    ],
+    "justificacion": "Seis pistas, cada una tomada de un hecho verificado/publicado; el apodo (si hay) va de último.",
+    "estado": "publicado"
+  },
+  {
+    "id": "Q011",
+    "answer": "Renato Núñez",
+    "accepted": [
+      "Núñez",
+      "Nunez",
+      "Renato Nunez"
+    ],
+    "clues": [
+      "Bateó .311 en 51 juegos con los Navegantes del Magallanes en la temporada 2024-2025 de la LVBP.",
+      "Fue el Productor del Año de la temporada 2024-2025.",
+      "Ganó el Jugador Más Valioso de la temporada 2024-2025.",
+      "Conectó 21 jonrones en la temporada 2024-2025 e igualó el récord de la LVBP para una temporada, vigente desde la 2013-2014.",
+      "Jugó en la LVBP con los Navegantes del Magallanes.",
+      "Fue el primer bateador de la historia de la LVBP en conectar dos grand slams en un mismo juego, en la victoria 12-2 sobre Bravos de Margarita en el Estadio Nueva Esparta."
+    ],
+    "hechos": [
+      "H0523",
+      "H0115",
+      "H0114",
+      "H0150",
+      "H0521",
+      "H0591"
+    ],
+    "justificacion": "Seis pistas, cada una tomada de un hecho verificado/publicado; el apodo (si hay) va de último.",
+    "estado": "publicado"
+  },
+  {
+    "id": "Q012",
+    "answer": "Robert Pérez",
+    "accepted": [
+      "Robert Perez",
+      "Robert Pérez"
+    ],
+    "clues": [
+      "Fue el Novato del Año de la LVBP en la temporada 1989-90.",
+      "Jugó en la LVBP con los Cardenales de Lara.",
+      "Tiene el récord de juegos jugados en la LVBP, con 1.300.",
+      "Tiene el récord de dobles de por vida en la LVBP, con 222.",
+      "Superó, en 2006-07, el récord de 97 jonrones de por vida de la LVBP que tenía Antonio Armas.",
+      "Ganó el premio al Jugador Más Valioso de la LVBP en 1995-96 y 2006-07."
+    ],
+    "hechos": [
+      "H0221",
+      "H0219",
+      "H0198",
+      "H0197",
+      "H0220",
+      "H0230"
+    ],
+    "justificacion": "Seis pistas, cada una tomada de un hecho verificado/publicado; el apodo (si hay) va de último.",
+    "estado": "publicado"
+  },
+  {
+    "id": "Q101",
+    "answer": "José Castillo",
+    "accepted": [
+      "Castillo",
+      "El Hacha",
+      "Hacha",
+      "Jose Castillo"
+    ],
+    "clues": [
+      "Nació en Las Mercedes, estado Guárico.",
+      "Fue infielder, es decir, jugador de cuadro.",
+      "Fue campeón de la LVBP dos veces: con los Leones del Caracas y con los Caribes de Anzoátegui.",
+      "Jugó en la LVBP con los Leones del Caracas, los Cardenales de Lara y los Bravos de Margarita.",
+      "También jugó en la LVBP con los Caribes de Anzoátegui, los Tiburones de La Guaira y los Tigres de Aragua.",
+      "Era apodado «El Hacha»."
+    ],
+    "hechos": [
+      "H0491",
+      "H0492",
+      "H0493",
+      "H0485",
+      "H0486",
+      "H0487",
+      "H0488",
+      "H0489",
+      "H0490",
+      "H0484"
+    ],
+    "justificacion": "Seis pistas tomadas de hechos verificados o publicados; de la más difícil a la más fácil, con el apodo (si hay) al final. Revisión Master (revision-master-contenido): retirada la pista de H0494 (hecho en cuarentena: la cita no respalda temporada ni liderato en promedio); pista de equipos dividida en dos para mantener seis pistas, todas con hechos publicados.",
+    "estado": "verificado"
+  },
+  {
+    "id": "Q102",
+    "answer": "Gonzalo Márquez",
+    "accepted": [
+      "Márquez",
+      "Marquez",
+      "Hurricane",
+      "Gonzalo Marquez"
+    ],
+    "clues": [
+      "Nació en Carúpano, estado Sucre.",
+      "Fue primera base.",
+      "Impulsó 295 carreras en su carrera en la LVBP.",
+      "Bateó para .288 y conectó 16 jonrones en su carrera en la LVBP.",
+      "Jugó con los Leones del Caracas y con los Navegantes del Magallanes, y formó parte de ocho equipos campeones de la LVBP.",
+      "Recibió el apodo de \"Hurricane\"."
+    ],
+    "hechos": [
+      "H0262",
+      "H0261",
+      "H0267",
+      "H0265",
+      "H0266",
+      "H0259",
+      "H0260",
+      "H0264",
+      "H0263"
+    ],
+    "justificacion": "Seis pistas tomadas de hechos verificados o publicados; de la más difícil a la más fácil, con el apodo (si hay) al final.",
+    "estado": "publicado"
+  },
+  {
+    "id": "Q103",
+    "answer": "Jesús Guzmán",
+    "accepted": [
+      "Guzmán",
+      "Guzman",
+      "Chucho",
+      "Jesus Guzman"
+    ],
+    "clues": [
+      "Nació en Cumaná, estado Sucre, Venezuela.",
+      "Jugó como primera base y jardinero izquierdo.",
+      "Jugó en la LVBP con los Leones del Caracas y con los Cardenales de Lara.",
+      "Fue el Productor del Año de la temporada 2008-2009 e impulsó 67 carreras, líder de la liga.",
+      "Con los Leones del Caracas fue el Jugador Más Valioso de la temporada 2008-2009.",
+      "Es apodado «Chucho»."
+    ],
+    "hechos": [
+      "H0470",
+      "H0471",
+      "H0468",
+      "H0472",
+      "H0467",
+      "H0464",
+      "H0465",
+      "H0469"
+    ],
+    "justificacion": "Seis pistas tomadas de hechos verificados o publicados; de la más difícil a la más fácil, con el apodo (si hay) al final. Revisión Master (revision-master-contenido): retirada la pista de H0473 (hecho en cuarentena: temporada 2008-09 no figura en la cita); equipos separados de la pista del JMV para mantener seis pistas, todas con hechos publicados.",
+    "estado": "publicado"
+  },
+  {
+    "id": "Q104",
+    "answer": "Gorkys Hernández",
+    "accepted": [
+      "Gorkys",
+      "Gorkys Hernandez"
+    ],
+    "clues": [
+      "Nació en Güiria, estado Sucre, Venezuela.",
+      "Es jardinero.",
+      "Jugó en la LVBP con los Caribes de Anzoátegui y con los Cardenales de Lara.",
+      "Lideró la LVBP en carreras anotadas en la temporada 2025-2026, con 46.",
+      "Jugó con los Tigres de Aragua.",
+      "Cerró la temporada 2025-2026 con promedio de .374 y fue el campeón bate de la liga."
+    ],
+    "hechos": [
+      "H0557",
+      "H0558",
+      "H0555",
+      "H0556",
+      "H0560",
+      "H0554",
+      "H0559",
+      "H0151"
+    ],
+    "justificacion": "Seis pistas tomadas de hechos verificados o publicados; de la más difícil a la más fácil, con el apodo (si hay) al final. Revisión Master (revision-master-contenido): quitados 'Hernández'/'Hernandez' de accepted (compartidos con otros Hernández de la base); P5 reducida a 'Jugó con los Tigres de Aragua' para no repetir la P6.",
+    "estado": "publicado"
+  },
+  {
+    "id": "Q105",
+    "answer": "Wilson Álvarez",
+    "accepted": [
+      "El Intocable",
+      "Intocable",
+      "Wilson Alvarez"
+    ],
+    "clues": [
+      "Nació en Maracaibo, estado Zulia.",
+      "Fue un lanzador zurdo.",
+      "Entró al Salón de la Fama en 2011.",
+      "Formó parte de cuatro de los cinco equipos campeones de las Águilas del Zulia en la LVBP.",
+      "Con las Águilas del Zulia ganó el premio Pitcher del Año y la Triple Corona de pitcheo de la temporada 1991-92 (8 victorias, 63 ponches y 1,47 de efectividad).",
+      "Era apodado \"El Intocable\"."
+    ],
+    "hechos": [
+      "H0421",
+      "H0420",
+      "H0424",
+      "H0425",
+      "H0423",
+      "H0202",
+      "H0422",
+      "H0419"
+    ],
+    "justificacion": "Seis pistas tomadas de hechos verificados o publicados; de la más difícil a la más fácil, con el apodo (si hay) al final. Revisión Master (revision-master-contenido): quitados 'Álvarez'/'Alvarez' de accepted (compartidos con Alexander Álvarez).",
+    "estado": "publicado"
+  },
+  {
+    "id": "Q106",
+    "answer": "Odúbel Herrera",
+    "accepted": [
+      "Herrera",
+      "Odubel",
+      "El Torito",
+      "Torito",
+      "Odubel Herrera"
+    ],
+    "clues": [
+      "Impulsó 27 carreras en la temporada 2014-2015 de la LVBP.",
+      "Es jardinero central.",
+      "Bateó .372 en 58 juegos en la temporada 2014-2015 y lideró la liga en promedio.",
+      "Jugó en la LVBP con los Tiburones de La Guaira.",
+      "En la temporada 2014-2015 ganó el Jugador Más Valioso y el Novato del Año de la LVBP, ambos en la misma campaña.",
+      "Recibió de su padre el apodo «El Torito»."
+    ],
+    "hechos": [
+      "H0541",
+      "H0537",
+      "H0540",
+      "H0534",
+      "H0608",
+      "H0535",
+      "H0536",
+      "H0539"
+    ],
+    "justificacion": "Seis pistas tomadas de hechos verificados o publicados; de la más difícil a la más fácil, con el apodo (si hay) al final.",
+    "estado": "publicado"
+  },
+  {
+    "id": "Q107",
+    "answer": "Luis Sojo",
+    "accepted": [
+      "Sojo",
+      "Luis Sojo"
+    ],
+    "clues": [
+      "Nació en Caracas.",
+      "Fue el Novato del Año de la LVBP en la temporada 1986-87.",
+      "Jugó en la LVBP con los Cardenales de Lara.",
+      "Fue el Jugador Más Valioso de la LVBP en la temporada 1989-90.",
+      "Ganó cuatro campeonatos de la LVBP con los Cardenales de Lara.",
+      "Ganó cinco títulos de bateo en la LVBP, récord de la liga."
+    ],
+    "hechos": [
+      "H0275",
+      "H0276",
+      "H0277",
+      "H0274",
+      "H0278",
+      "H0273"
+    ],
+    "justificacion": "Seis pistas tomadas de hechos verificados o publicados; de la más difícil a la más fácil, con el apodo (si hay) al final. Revisión Master (revision-master-contenido): retirada la pista de H0279 (hecho en cuarentena: la cita no nombra la liga); equipo separado de la pista de campeonatos para mantener seis pistas, todas con hechos publicados.",
+    "estado": "publicado"
+  },
+  {
+    "id": "Q108",
+    "answer": "Luis Leal",
+    "accepted": [
+      "Luis Leal"
+    ],
+    "clues": [
+      "Nació en Barquisimeto, estado Lara.",
+      "Ponchó a 506 bateadores en su carrera en la LVBP.",
+      "Dejó efectividad de 2.81 en su carrera en la LVBP.",
+      "Ganó 71 juegos en su carrera en la LVBP.",
+      "Fue exaltado al Salón de la Fama del Béisbol Venezolano en 2008.",
+      "Jugó toda su carrera en la LVBP con los Cardenales de Lara, con quienes fue campeón en la temporada 1990-91."
+    ],
+    "hechos": [
+      "H0386",
+      "H0389",
+      "H0390",
+      "H0388",
+      "H0392",
+      "H0387",
+      "H0391"
+    ],
+    "justificacion": "Seis pistas tomadas de hechos verificados o publicados; de la más difícil a la más fácil, con el apodo (si hay) al final. Revisión Master (revision-master-contenido): quitado 'Leal' de accepted (compartido con Erick Leal).",
+    "estado": "publicado"
+  },
+  {
+    "id": "Q109",
+    "answer": "Néstor Chávez",
+    "accepted": [
+      "Látigo",
+      "Latigo",
+      "El Látigo",
+      "Nestor Chavez"
+    ],
+    "clues": [
+      "Fue un lanzador derecho.",
+      "Jugó en la LVBP con Orientales, en la temporada 1963-64.",
+      "Lanzó para los Leones del Caracas como jugador sustituto en 1967-68.",
+      "Fue el Novato del Año de la LVBP en la temporada 1964-65.",
+      "Nació en Chacao, estado Miranda, y jugó con los Navegantes del Magallanes.",
+      "Era apodado \"El Látigo\"."
+    ],
+    "hechos": [
+      "H0395",
+      "H0399",
+      "H0396",
+      "H0398",
+      "H0394",
+      "H0397",
+      "H0393"
+    ],
+    "justificacion": "Seis pistas tomadas de hechos verificados o publicados; de la más difícil a la más fácil, con el apodo (si hay) al final. Revisión Master (revision-master-contenido): quitados 'Chávez'/'Chavez' de accepted (compartidos con Endy Chávez); la pista del Novato del Año 1964-65 pasa a P4 y las de Orientales 1963-64 y Leones 1967-68 suben a P2 y P3.",
+    "estado": "verificado"
+  },
+  {
+    "id": "Q110",
+    "answer": "Johan Santana",
+    "accepted": [
+      "Santana",
+      "Johan",
+      "Johan Santana"
+    ],
+    "clues": [
+      "Nació en Tovar, estado Mérida.",
+      "Fue un lanzador zurdo.",
+      "Tuvo récord de 11-6 en cuatro temporadas en la LVBP.",
+      "Debutó en la LVBP el 15 de octubre de 1998.",
+      "Fue exaltado al Salón de la Fama del Béisbol Venezolano en la Clase 2022.",
+      "Jugó toda su carrera en la LVBP con los Navegantes del Magallanes, con quienes fue campeón en 2001-02."
+    ],
+    "hechos": [
+      "H0430",
+      "H0431",
+      "H0435",
+      "H0433",
+      "H0432",
+      "H0429",
+      "H0434"
+    ],
+    "justificacion": "Seis pistas tomadas de hechos verificados o publicados; de la más difícil a la más fácil, con el apodo (si hay) al final.",
+    "estado": "publicado"
+  },
+  {
+    "id": "Q111",
+    "answer": "Lorenzo Cedrola",
+    "accepted": [
+      "Cedrola",
+      "Lorenzo",
+      "Lorenzo Cedrola"
+    ],
+    "clues": [
+      "Conectó 83 hits, la mayor cantidad de la liga, en la temporada 2024-2025 de la LVBP.",
+      "Es jardinero.",
+      "Es caraqueño.",
+      "Ganó la segunda edición del Premio Luis Sojo al campeón bate de la LVBP.",
+      "Fue el campeón bate de la temporada 2024-2025 con promedio de .395.",
+      "Juega en la LVBP con los Tigres de Aragua."
+    ],
+    "hechos": [
+      "H0552",
+      "H0549",
+      "H0550",
+      "H0551",
+      "H0152",
+      "H0547"
+    ],
+    "justificacion": "Seis pistas tomadas de hechos verificados o publicados; de la más difícil a la más fácil, con el apodo (si hay) al final.",
+    "estado": "publicado"
+  },
+  {
+    "id": "Q112",
+    "answer": "Antonio Armas",
+    "accepted": [
+      "Armas",
+      "Antonio Armas"
+    ],
+    "clues": [
+      "Nació en Puerto Píritu, estado Anzoátegui.",
+      "Impulsó 412 carreras en su carrera en la LVBP.",
+      "Fue jardinero.",
+      "Jugó en la LVBP con los Caribes de Oriente.",
+      "Jugó en la LVBP con los Leones del Caracas.",
+      "Conectó 97 jonrones en su carrera en la LVBP, récord de la liga hasta que lo superó Robert Pérez."
+    ],
+    "hechos": [
+      "H0229",
+      "H0231",
+      "H0228",
+      "H0227",
+      "H0226",
+      "H0230"
+    ],
+    "justificacion": "Seis pistas tomadas de hechos verificados o publicados; de la más difícil a la más fácil, con el apodo (si hay) al final.",
+    "estado": "publicado"
+  },
+  {
+    "id": "Q113",
+    "answer": "Bo Díaz",
+    "accepted": [
+      "Díaz",
+      "Diaz",
+      "Bo",
+      "Baudilio Díaz",
+      "Baudilio Diaz",
+      "Bo Diaz",
+      "Baudilio"
+    ],
+    "clues": [
+      "Nació en Cúa, estado Miranda.",
+      "Fue receptor.",
+      "Conectó 57 jonrones en la pelota invernal venezolana.",
+      "Fijó en la temporada 1979-80 el récord de jonrones en una temporada de la LVBP, con 20.",
+      "Jugó en la LVBP con los Leones del Caracas.",
+      "Formó parte de seis equipos campeones de los Leones del Caracas."
+    ],
+    "hechos": [
+      "H0255",
+      "H0254",
+      "H0258",
+      "H0184",
+      "H0253",
+      "H0257"
+    ],
+    "justificacion": "Seis pistas tomadas de hechos verificados o publicados; de la más difícil a la más fácil, con el apodo (si hay) al final.",
+    "estado": "publicado"
+  },
+  {
+    "id": "Q114",
+    "answer": "Edgardo Alfonzo",
+    "accepted": [
+      "Edgardo",
+      "Edgardo Alfonzo"
+    ],
+    "clues": [
+      "Nació en Santa Teresa del Tuy, estado Miranda.",
+      "En la temporada 2007-08 ganó el premio Regreso del Año de la LVBP con Magallanes.",
+      "Ganó cuatro campeonatos de la LVBP: tres con Magallanes y uno con Aragua.",
+      "En la temporada 2011-12 ganó de nuevo el premio Regreso del Año, esta vez con los Tigres de Aragua.",
+      "Jugó en la LVBP con los Navegantes del Magallanes.",
+      "Jugó en la LVBP con los Tigres de Aragua."
+    ],
+    "hechos": [
+      "H0305",
+      "H0303",
+      "H0304",
+      "H0302",
+      "H0300",
+      "H0301"
+    ],
+    "justificacion": "Seis pistas tomadas de hechos verificados o publicados; de la más difícil a la más fácil, con el apodo (si hay) al final. Revisión Master (revision-master-contenido): eliminada la P6 no respaldada ('ganó dos veces el Regreso del Año'; H0302/H0303 no dicen que fueran las únicas); sustituida separando la pista de equipos en dos, con hechos publicados; quitado 'Alfonzo' de accepted.",
+    "estado": "verificado"
+  },
+  {
+    "id": "Q115",
+    "answer": "Ubaldo Heredia",
+    "accepted": [
+      "Heredia",
+      "Ubaldo",
+      "Ubaldo Heredia"
+    ],
+    "clues": [
+      "Fue un lanzador derecho.",
+      "Nació en Ciudad Bolívar.",
+      "Cerró su carrera en la LVBP con los Caribes de Oriente (hoy Caribes de Anzoátegui) en la temporada 1991-92.",
+      "Fue el primer ganador del premio Pitcher del Año (Carrao Bracho) de la LVBP, en la temporada 1985-86.",
+      "Jugó en la LVBP con los Leones del Caracas.",
+      "Fue seis veces campeón de la LVBP con los Leones del Caracas."
+    ],
+    "hechos": [
+      "H0368",
+      "H0363",
+      "H0365",
+      "H0366",
+      "H0364",
+      "H0367"
+    ],
+    "justificacion": "Seis pistas tomadas de hechos verificados o publicados; de la más difícil a la más fácil, con el apodo (si hay) al final.",
+    "estado": "publicado"
+  },
+  {
+    "id": "Q116",
+    "answer": "Omar Daal",
+    "accepted": [
+      "Daal",
+      "Omar Daal"
+    ],
+    "clues": [
+      "Nació en Maracaibo, estado Zulia.",
+      "Fue un lanzador zurdo.",
+      "Dejó efectividad de 2.59 en su carrera en la LVBP.",
+      "Ganó 39 juegos en su carrera en la LVBP.",
+      "Ganó el premio Pitcher del Año de la LVBP dos veces seguidas: 1995-96 y 1996-97.",
+      "Jugó toda su carrera en la LVBP con los Leones del Caracas."
+    ],
+    "hechos": [
+      "H0414",
+      "H0413",
+      "H0418",
+      "H0417",
+      "H0416",
+      "H0415"
+    ],
+    "justificacion": "Seis pistas tomadas de hechos verificados o publicados; de la más difícil a la más fácil, con el apodo (si hay) al final.",
+    "estado": "publicado"
+  },
+  {
+    "id": "Q117",
+    "answer": "Carlos Zambrano",
+    "accepted": [
+      "Zambrano",
+      "El Toro",
+      "Toro",
+      "Carlos Zambrano"
+    ],
+    "clues": [
+      "Fue un lanzador derecho.",
+      "Nació en Puerto Cabello.",
+      "Se retiró de la LVBP como pelotero activo en la temporada 2018-2019.",
+      "Fue campeón de la LVBP en la temporada 2013-14.",
+      "Jugó en la LVBP con los Navegantes del Magallanes.",
+      "Es apodado \"El Toro\"."
+    ],
+    "hechos": [
+      "H0448",
+      "H0447",
+      "H0451",
+      "H0450",
+      "H0449",
+      "H0446"
+    ],
+    "justificacion": "Seis pistas tomadas de hechos verificados o publicados; de la más difícil a la más fácil, con el apodo (si hay) al final.",
+    "estado": "publicado"
+  },
+  {
+    "id": "Q118",
+    "answer": "Miguel Cabrera",
+    "accepted": [
+      "Miguel Cabrera"
+    ],
+    "clues": [
+      "Jugó en la LVBP con los Tigres de Aragua.",
+      "Nació en Maracay, estado Aragua.",
+      "Ganó cuatro campeonatos de la LVBP, en un período de cinco años.",
+      "Debutó en la LVBP en la temporada 1999-2000, cuando tenía 16 años.",
+      "Antes de su regreso en 2025-26, tenía en la LVBP promedio de por vida de .305 con 181 hits, 20 jonrones y 93 impulsadas.",
+      "Bateó .455, con 10 hits en 22 turnos, en la Serie Final de la temporada 2007-2008 de la LVBP."
+    ],
+    "hechos": [
+      "H0479",
+      "H0478",
+      "H0475",
+      "H0476",
+      "H0477",
+      "H0474"
+    ],
+    "justificacion": "Seis pistas tomadas de hechos verificados o publicados; de la más difícil a la más fácil, con el apodo (si hay) al final. Revisión Master (revision-master-contenido): quitados 'Cabrera' y 'Miguel' de accepted; pistas reordenadas de menos a más reveladora (Tigres, Maracay, cuatro campeonatos, debut a los 16, promedio de por vida, Serie Final 2007-08).",
+    "estado": "verificado"
+  },
+  {
+    "id": "Q119",
+    "answer": "Oswaldo Guillén",
+    "accepted": [
+      "Guillén",
+      "Guillen",
+      "Ozzie",
+      "Ozzie Guillén",
+      "Ozzie Guillen",
+      "Oswaldo Guillen"
+    ],
+    "clues": [
+      "Debutó en la LVBP en 1981.",
+      "Nació en Ocumare del Tuy, estado Miranda.",
+      "Fue campocorto.",
+      "Jugó toda su carrera en la LVBP con los Tiburones de La Guaira, equipo con el que debutó.",
+      "Fue el mánager de los Tiburones de La Guaira campeones en 2023-2024.",
+      "Es conocido como «Ozzie»."
+    ],
+    "hechos": [
+      "H0299",
+      "H0297",
+      "H0298",
+      "H0295",
+      "H0016",
+      "H0296"
+    ],
+    "justificacion": "Seis pistas tomadas de hechos verificados o publicados; de la más difícil a la más fácil, con el apodo (si hay) al final.",
+    "estado": "publicado"
+  },
+  {
+    "id": "Q120",
+    "answer": "Ramón Flores",
+    "accepted": [
+      "Flores",
+      "Ramón Flores",
+      "Ramon Flores"
+    ],
+    "clues": [
+      "Es jardinero.",
+      "Conectó 67 hits en la temporada 2021-2022 de la LVBP.",
+      "Terminó con promedio de .416 en 161 turnos válidos en la temporada 2021-2022.",
+      "Jugó en la LVBP con los Tigres de Aragua.",
+      "Jugó en la LVBP con los Bravos de Margarita.",
+      "Con los Bravos de Margarita fue el campeón bate de la temporada 2021-2022."
+    ],
+    "hechos": [
+      "H0544",
+      "H0546",
+      "H0545",
+      "H0543",
+      "H0542",
+      "H0154"
+    ],
+    "justificacion": "Seis pistas tomadas de hechos verificados o publicados; de la más difícil a la más fácil, con el apodo (si hay) al final.",
+    "estado": "publicado"
+  }
+]

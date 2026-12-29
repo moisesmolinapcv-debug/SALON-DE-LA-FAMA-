@@ -1,0 +1,14 @@
+# Lo que no hace falta para compilar en Vercel
+LOGOS
+archivo
+capturas-F1
+capturas-F3
+test-results
+playwright-report
+data/lotes
+tests
+MATERIAL CALL CENTER
+informes
+revision
+Claude outputs
+tsconfig.tsbuildinfo

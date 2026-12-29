@@ -1,0 +1,379 @@
+@import "tailwindcss";
+
+/* ============================================================
+   Sistema de diseño "El museo vivo" (PLAN DE TRABAJO §5)
+   ============================================================ */
+
+:root {
+  --navy-950: #0a1426;
+  --navy-900: #0e1b31;
+  --navy-800: #13233e;
+  --navy-700: #1f2e4a;
+  --navy-600: #2c3f61;
+  --cream: #f3e9cb;
+  --cream-dim: #c9bf9f;
+  --paper: #e8dcb5;
+  --gold: #b08d57;
+  --gold-bright: #d8b778;
+  --gold-deep: #7d6236;
+  --bronze-1: #c9a66b;
+  --bronze-2: #8a6a3a;
+  --flag-yellow: #f6c445;
+  --flag-blue: #2f5bb7;
+  --flag-red: #d0393c;
+  --hit: #7fcf8a;
+  --strike: #ff7a66;
+  --ink: #1a1408;
+
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@theme inline {
+  --color-navy-950: var(--navy-950);
+  --color-navy-900: var(--navy-900);
+  --color-navy-800: var(--navy-800);
+  --color-navy-700: var(--navy-700);
+  --color-navy-600: var(--navy-600);
+  --color-cream: var(--cream);
+  --color-cream-dim: var(--cream-dim);
+  --color-paper: var(--paper);
+  --color-gold: var(--gold);
+  --color-gold-bright: var(--gold-bright);
+  --color-gold-deep: var(--gold-deep);
+  --color-flag-yellow: var(--flag-yellow);
+  --color-flag-blue: var(--flag-blue);
+  --color-flag-red: var(--flag-red);
+  --color-hit: var(--hit);
+  --color-strike: var(--strike);
+  --color-ink: var(--ink);
+
+  --font-marquee: var(--font-ultra);
+  --font-plaque: var(--font-cinzel);
+  --font-script: var(--font-yellowtail);
+  --font-stat: var(--font-barlow);
+}
+
+html {
+  background: var(--navy-950);
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  min-height: 100dvh;
+  color: var(--cream);
+  font-family: var(--font-barlow), "Arial Narrow", sans-serif;
+  font-size: 1.0625rem;
+  background:
+    radial-gradient(120% 60% at 50% -10%, rgba(176, 141, 87, 0.22), transparent 60%),
+    radial-gradient(80% 50% at 100% 100%, rgba(47, 91, 183, 0.18), transparent 60%),
+    var(--navy-900);
+  background-attachment: fixed;
+  overscroll-behavior-y: none;
+}
+
+/* Grano de papel gastado sobre toda la app, como la textura del logo.
+   Es una imagen de transparencia ya horneada: sin mezcla de colores ni filtro SVG, para que el scroll en móvil sea fluido. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 60;
+  background: url("/grano.png") 0 0 / 160px 160px repeat;
+}
+
+:focus-visible {
+  outline: 3px solid var(--flag-yellow);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* ---------- Tipografía ---------- */
+.t-marquee {
+  font-family: var(--font-ultra), Georgia, serif;
+  letter-spacing: 0.01em;
+  line-height: 0.95;
+  text-transform: uppercase;
+}
+.t-marquee-shadow {
+  text-shadow:
+    1px 1px 0 var(--gold-deep),
+    2px 2px 0 var(--gold-deep),
+    3px 3px 0 var(--navy-950);
+}
+.t-plaque {
+  font-family: var(--font-cinzel), Georgia, serif;
+  letter-spacing: 0.08em;
+}
+.t-script {
+  font-family: var(--font-yellowtail), cursive;
+  letter-spacing: 0.01em;
+}
+.t-stat {
+  font-family: var(--font-barlow), "Arial Narrow", sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+@layer components {
+/* ---------- Placa de bronce ---------- */
+.plaque {
+  position: relative;
+  color: var(--ink);
+  background:
+    linear-gradient(160deg, rgba(255, 255, 255, 0.35), transparent 40%),
+    linear-gradient(135deg, var(--gold-bright) 0%, var(--bronze-1) 35%, var(--bronze-2) 100%);
+  border-radius: 14px;
+  box-shadow:
+    inset 0 0 0 2px rgba(255, 240, 200, 0.45),
+    inset 0 0 0 6px rgba(90, 64, 26, 0.35),
+    inset 0 -8px 18px rgba(60, 40, 10, 0.35),
+    0 10px 30px rgba(0, 0, 0, 0.45);
+}
+.plaque-engraved {
+  color: #3a2a10;
+  text-shadow:
+    0 1px 0 rgba(255, 238, 200, 0.55),
+    0 -1px 0 rgba(40, 25, 5, 0.35);
+}
+.rivet {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #fff3d0, var(--bronze-2) 60%, #4a3514);
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.4);
+}
+
+/* ---------- Superficie de vitrina ---------- */
+.vitrine {
+  background: linear-gradient(180deg, rgba(31, 46, 74, 0.92), rgba(19, 35, 62, 0.92));
+  border: 1px solid rgba(216, 183, 120, 0.35);
+  border-radius: 16px;
+  box-shadow:
+    inset 0 1px 0 rgba(243, 233, 203, 0.08),
+    0 12px 32px rgba(0, 0, 0, 0.35);
+}
+
+/* ---------- Boleto de taquilla ---------- */
+.ticket {
+  --notch: 9px;
+  position: relative;
+  background: var(--cream);
+  color: var(--ink);
+  border-radius: 10px;
+  -webkit-mask:
+    radial-gradient(circle var(--notch) at 0 50%, transparent 98%, #000) left / 51% 100% no-repeat,
+    radial-gradient(circle var(--notch) at 100% 50%, transparent 98%, #000) right / 51% 100% no-repeat;
+  mask:
+    radial-gradient(circle var(--notch) at 0 50%, transparent 98%, #000) left / 51% 100% no-repeat,
+    radial-gradient(circle var(--notch) at 100% 50%, transparent 98%, #000) right / 51% 100% no-repeat;
+}
+.ticket-stub {
+  border-right: 2px dashed rgba(26, 20, 8, 0.35);
+}
+
+/* ---------- Marcador manual ---------- */
+.score-tile {
+  background: linear-gradient(180deg, #0b1527 0%, #0b1527 48%, #08101f 52%, #0b1527 100%);
+  border: 1px solid rgba(243, 233, 203, 0.18);
+  border-radius: 6px;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+/* ---------- Marcador de madera (barra de partidos en vivo) ---------- */
+.madera {
+  position: relative;
+  color: var(--cream);
+  background:
+    repeating-linear-gradient(92deg, rgba(243, 233, 203, 0.035) 0 1px, transparent 1px 6px, rgba(0, 0, 0, 0.06) 6px 7px, transparent 7px 13px),
+    repeating-linear-gradient(88deg, transparent 0 22px, rgba(243, 233, 203, 0.04) 22px 24px, transparent 24px 41px),
+    linear-gradient(180deg, #26385b 0%, var(--navy-700) 55%, #172540 100%);
+  border-radius: 10px;
+  box-shadow:
+    inset 0 0 0 2px var(--gold-deep),
+    inset 0 0 0 3px rgba(216, 183, 120, 0.45),
+    inset 0 -6px 12px rgba(0, 0, 0, 0.35),
+    0 6px 16px rgba(0, 0, 0, 0.4);
+}
+.placa-num {
+  display: inline-block;
+  min-width: 1.75rem;
+  border-radius: 3px;
+  background: linear-gradient(180deg, var(--cream) 0%, var(--paper) 100%);
+  color: var(--ink);
+  text-align: center;
+  box-shadow: inset 0 -2px 0 rgba(26, 20, 8, 0.25), 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+.luz {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: rgba(8, 16, 31, 0.85);
+  box-shadow: inset 0 0 0 1px rgba(243, 233, 203, 0.25);
+}
+.luz-bola {
+  background: var(--flag-yellow);
+  box-shadow: 0 0 6px rgba(246, 196, 69, 0.8);
+}
+.luz-roja {
+  background: var(--flag-red);
+  box-shadow: 0 0 6px rgba(208, 57, 60, 0.85);
+}
+
+/* ---------- Brillo holográfico de carta ---------- */
+.holo {
+  /* Sin mix-blend-mode ni will-change: cada uno multiplicaba el costo de dibujo en móvil (medido) */
+  position: absolute;
+  inset: 0 -35%;
+  background: linear-gradient(
+    115deg,
+    transparent 30%,
+    rgba(255, 236, 170, 0) 38%,
+    rgba(255, 238, 180, 0.5) 46%,
+    rgba(175, 210, 255, 0.34) 52%,
+    rgba(255, 236, 170, 0) 60%,
+    transparent 70%
+  );
+}
+.holo-arcoiris {
+  position: absolute;
+  inset: 0 -35%;
+  background: linear-gradient(
+    105deg,
+    transparent 20%,
+    rgba(255, 90, 160, 0.55) 34%,
+    rgba(255, 215, 90, 0.55) 42%,
+    rgba(90, 240, 160, 0.55) 50%,
+    rgba(90, 170, 255, 0.55) 58%,
+    rgba(170, 110, 255, 0.55) 66%,
+    transparent 80%
+  );
+}
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ---------- Cinta de años (Almanaque) ---------- */
+.year-ruler {
+  background: var(--cream);
+  color: var(--ink);
+  border-radius: 10px;
+  padding: 12px 12px 6px;
+  box-shadow: inset 0 0 0 2px rgba(125, 98, 54, 0.45);
+}
+.year-range {
+  --thumb: 32px;
+  appearance: none;
+  -webkit-appearance: none;
+  height: 34px;
+  margin: 0;
+  background: transparent;
+  touch-action: pan-y; /* el scroll vertical sigue funcionando; el horizontal lo toma el deslizador */
+  cursor: grab;
+}
+.year-range::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--gold-deep), var(--gold-bright));
+}
+.year-range::-moz-range-track {
+  height: 6px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--gold-deep), var(--gold-bright));
+}
+.year-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: var(--thumb);
+  height: var(--thumb);
+  margin-top: -13px;
+  border-radius: 50%;
+  border: 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14.5' fill='%23fbf6e6' stroke='%231a1408' stroke-width='2'/%3E%3Cpath d='M8 7c4 3 4 15 0 18M24 7c-4 3-4 15 0 18' fill='none' stroke='%23c8283a' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat;
+  filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.45));
+}
+.year-range::-moz-range-thumb {
+  width: var(--thumb);
+  height: var(--thumb);
+  border-radius: 50%;
+  border: 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14.5' fill='%23fbf6e6' stroke='%231a1408' stroke-width='2'/%3E%3Cpath d='M8 7c4 3 4 15 0 18M24 7c-4 3-4 15 0 18' fill='none' stroke='%23c8283a' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.year-range:disabled { cursor: default; }
+
+/* Video «Cómo usarlo»: aparece suave sobre la pantalla (PLAN v1.39) */
+@media (prefers-reduced-motion: no-preference) {
+  .video-bono[open] {
+    animation: video-aparece 0.22s ease-out;
+  }
+  .video-bono[open]::backdrop {
+    animation: video-fondo 0.22s ease-out;
+  }
+}
+@keyframes video-aparece {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+}
+@keyframes video-fondo {
+  from {
+    opacity: 0;
+  }
+}
+
+/* Botón «Entrar con Google» (PLAN v1.44): dorado con relieve que se hunde al tocarlo, destello y halo suaves */
+.btn-google {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(#f0d595, var(--gold-bright) 55%, #c39d5a);
+  border: 1px solid #f6e3b4;
+  box-shadow: 0 5px 0 var(--gold-deep), 0 9px 16px rgba(0, 0, 0, 0.45);
+  transition: transform 0.08s ease-out, box-shadow 0.08s ease-out;
+}
+.btn-google:active {
+  transform: translateY(4px);
+  box-shadow: 0 1px 0 var(--gold-deep), 0 3px 6px rgba(0, 0, 0, 0.45);
+}
+.btn-google-halo {
+  position: relative;
+  border-radius: 0.75rem;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .btn-google::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(100deg, transparent 30%, rgba(255, 255, 255, 0.7) 48%, transparent 62%);
+    transform: translateX(-120%);
+    animation: google-destello 6s ease-in-out 0.6s infinite;
+  }
+  .btn-google-halo::before {
+    content: "";
+    position: absolute;
+    inset: -6px;
+    border-radius: 1.1rem;
+    border: 2px solid rgba(246, 196, 69, 0.55);
+    pointer-events: none;
+    animation: google-halo 6s ease-out 0.6s infinite;
+  }
+}
+@keyframes google-destello {
+  0% { transform: translateX(-120%); }
+  18%, 100% { transform: translateX(120%); }
+}
+@keyframes google-halo {
+  0% { opacity: 0; transform: scale(0.97); }
+  10% { opacity: 1; transform: scale(1); }
+  35%, 100% { opacity: 0; transform: scale(1.03); }
+}
