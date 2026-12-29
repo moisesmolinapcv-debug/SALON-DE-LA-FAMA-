@@ -26,7 +26,11 @@ const LABELS: Record<string, string> = {
 };
 
 const fmt = (stat: string, v: number) => (stat === "promedio" ? v.toFixed(3).replace(/^0/, "") : stat === "efectividad" ? v.toFixed(2) : v.toLocaleString("es-VE"));
-const scopeText = (i: StatItem) => (i.scope === "carrera" ? "en su carrera en la LVBP" : `en la ${i.scope}`);
+const scopeText = (i: StatItem) => {
+  if (i.scope === "carrera") return "en su carrera en la LVBP";
+  if (/^(round\s*robin|todos\s*contra\s*todos|comod[ií]n|playoff)/i.test(i.scope)) return `en el ${i.scope}`;
+  return `en la ${i.scope}`;
+};
 
 export function MasOMenosGame({ seed, onFinish }: { seed: string; onFinish: (r: ModeResult) => void }) {
   const duels = useMemo(() => duelosDelDia(ITEMS, diaDeSemilla(seed)), [seed]);

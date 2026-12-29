@@ -1,0 +1,465 @@
+[
+  {
+    "id": "A001",
+    "enunciado": "¿Cuándo se constituyó la Liga Venezolana de Béisbol Profesional, cuando los dueños de Cervecería Caracas, Magallanes, Sabios del Vargas y Patriotas de Venezuela la formaron?",
+    "fecha": "1945-12-27",
+    "hechos": [
+      "H0059"
+    ],
+    "justificacion": "Fecha completa: al menos dos citas la enuncian.",
+    "estado": "publicado"
+  },
+  {
+    "id": "A002",
+    "enunciado": "¿En qué año se expandió la LVBP a ocho equipos con la incorporación de los Caribes de Oriente (hoy Caribes de Anzoátegui) y los Petroleros de Cabimas?",
+    "fecha": "1991",
+    "hechos": [
+      "H0064"
+    ],
+    "justificacion": "Año enunciado por dos citas (F0015, F0036).",
+    "estado": "publicado"
+  },
+  {
+    "id": "A003",
+    "enunciado": "¿En qué año fueron fundados los Leones del Caracas, con el nombre de Cervecería Caracas?",
+    "fecha": "1942",
+    "hechos": [
+      "H0065"
+    ],
+    "justificacion": "Año enunciado por dos citas (F0017, F0018).",
+    "estado": "publicado"
+  },
+  {
+    "id": "A004",
+    "enunciado": "¿En qué año se mudó el Magallanes de Caracas a Valencia?",
+    "fecha": "1969",
+    "hechos": [
+      "H0072"
+    ],
+    "justificacion": "Año enunciado por dos citas (F0019, F0016).",
+    "estado": "publicado"
+  },
+  {
+    "id": "A005",
+    "enunciado": "¿En qué año fueron fundados los Tigres de Aragua?",
+    "fecha": "1965",
+    "hechos": [
+      "H0077"
+    ],
+    "justificacion": "Año enunciado por dos citas (F0022, F0023).",
+    "estado": "publicado"
+  },
+  {
+    "id": "A006",
+    "enunciado": "¿En qué año fueron fundados los Cardenales de Lara?",
+    "fecha": "1942",
+    "hechos": [
+      "H0080"
+    ],
+    "justificacion": "Año enunciado por dos citas (F0026, F0027).",
+    "estado": "publicado"
+  },
+  {
+    "id": "A007",
+    "enunciado": "¿En qué año debutaron en Maracaibo las Águilas del Zulia?",
+    "fecha": "1969",
+    "hechos": [
+      "H0086"
+    ],
+    "justificacion": "Corrección del Master: enunciado reformulado para evitar el conflicto de linaje (H0086, debut en Maracaibo en 1969). Año enunciado por dos citas (F0031, F0032).",
+    "estado": "publicado"
+  },
+  {
+    "id": "A008",
+    "enunciado": "¿En qué año se vendió la franquicia de los Licoreros de Pampero, de la que surgieron los Tiburones de La Guaira?",
+    "fecha": "1962",
+    "hechos": [
+      "H0089"
+    ],
+    "justificacion": "Año en F0015 (temporada 1962-63) y F0034 (hasta 1962).",
+    "estado": "publicado"
+  },
+  {
+    "id": "A010",
+    "enunciado": "¿En qué año inició la primera temporada de la franquicia (antes Pastora de los Llanos) en la isla de Margarita, ya como Bravos de Margarita?",
+    "fecha": "2007",
+    "hechos": [
+      "H0099",
+      "H0098"
+    ],
+    "justificacion": "Año enunciado por dos citas (F0039, F0015).",
+    "estado": "publicado"
+  },
+  {
+    "id": "A011",
+    "enunciado": "El estadounidense Lenny Yochim, de los Leones del Caracas, lanzó el primer juego sin hit ni carrera de la historia de la LVBP, un 3-0 sobre Navegantes del Magallanes en el Estadio Universitario. ¿Cuándo ocurrió?",
+    "fecha": "1955",
+    "hechos": [
+      "H0185"
+    ],
+    "justificacion": "Solo año: el día completo aparece en una sola cita (F0121).",
+    "estado": "publicado"
+  },
+  {
+    "id": "A012",
+    "enunciado": "Urbano Lugo (padre), de los Leones del Caracas, fue el primer venezolano en lanzar un juego sin hit ni carrera en la LVBP, 6-0 ante Tiburones de La Guaira. ¿Cuándo lo hizo?",
+    "fecha": "1973-01-06",
+    "hechos": [
+      "H0186"
+    ],
+    "justificacion": "Fecha completa: al menos dos citas la enuncian. (F0121, F0123)",
+    "estado": "publicado"
+  },
+  {
+    "id": "A013",
+    "enunciado": "Luis Tiant lanzó un juego sin hit ni carrera para los Tiburones de La Guaira contra los Leones del Caracas. ¿Cuándo fue?",
+    "fecha": "1971-11-14",
+    "hechos": [
+      "H0188"
+    ],
+    "justificacion": "Fecha completa: al menos dos citas la enuncian. (F0124, F0120)",
+    "estado": "publicado"
+  },
+  {
+    "id": "A014",
+    "enunciado": "Anthony Lerew, de Navegantes del Magallanes, lanzó un juego sin hit ni carrera ante Leones del Caracas en el estadio José Bernardo Pérez de Valencia; Magallanes ganó 6-0. ¿Cuándo?",
+    "fecha": "2010-11-21",
+    "hechos": [
+      "H0189"
+    ],
+    "justificacion": "Fecha completa: al menos dos citas la enuncian. (F0117, F0118, F0119)",
+    "estado": "publicado"
+  },
+  {
+    "id": "A015",
+    "enunciado": "Los Bravos de Margarita lanzaron un juego combinado sin hit ni carrera, 3-0 sobre Tiburones de La Guaira, con Abdiel Saldaña, Moisés Gómez, Dedgar Jiménez y Carlos Navas. ¿Cuándo?",
+    "fecha": "2024",
+    "hechos": [
+      "H0190"
+    ],
+    "justificacion": "Solo año: el día completo aparece en una sola cita (F0116).",
+    "estado": "publicado"
+  },
+  {
+    "id": "A016",
+    "enunciado": "Luisangel Acuña, de los Cardenales de Lara, se convirtió en el primer jugador en la historia de la LVBP en conectar cuatro jonrones en un juego, en la victoria 21-9 sobre Bravos de Margarita. ¿Cuándo ocurrió?",
+    "fecha": "2026",
+    "hechos": [
+      "H0193"
+    ],
+    "justificacion": "Solo año: las citas no traen el año completo; la fecha es la del hecho publicado/verificado.",
+    "estado": "publicado"
+  },
+  {
+    "id": "A017",
+    "enunciado": "Alex Cabrera, de Tiburones de La Guaira, conectó su jonrón 21 de la temporada, récord de la LVBP, ante Daryl Thompson, de Caribes de Anzoátegui; los Tiburones ganaron 4-2. ¿En qué año fue ese récord?",
+    "fecha": "2013",
+    "hechos": [
+      "H0195"
+    ],
+    "justificacion": "Solo año: una cita da día y mes (F0135) y el año sale de la temporada 2013-14 del hecho; sin segunda cita con el año.",
+    "estado": "publicado"
+  },
+  {
+    "id": "A018",
+    "enunciado": "El juego más largo de la historia de la LVBP duró 20 entradas y 8 horas y 8 minutos: Navegantes del Magallanes venció 6-4 a Tigres de Aragua en Maracay, con jonrón de Raúl Navarro en el inning 20. ¿Cuándo se jugó?",
+    "fecha": "2019",
+    "hechos": [
+      "H0199"
+    ],
+    "justificacion": "Solo año: las citas no traen el año completo; la fecha es la del hecho publicado/verificado.",
+    "estado": "publicado"
+  },
+  {
+    "id": "A024",
+    "enunciado": "El primer juego de la LVBP en el Estadio Fórum La Guaira (Macuto) terminó con victoria 9-1 de los Tiburones de La Guaira sobre los Tigres de Aragua. ¿Cuándo se jugó?",
+    "fecha": "2020",
+    "hechos": [
+      "H0589"
+    ],
+    "justificacion": "Solo año: el año completo aparece en una sola cita (F0294).",
+    "estado": "publicado"
+  },
+  {
+    "id": "A025",
+    "enunciado": "Renato Núñez, de Navegantes del Magallanes, se convirtió en el primer bateador de la historia de la LVBP en conectar dos grand slams en un mismo juego, en la victoria 12-2 sobre Bravos de Margarita en el Estadio Nueva Esparta. ¿Cuándo?",
+    "fecha": "2026",
+    "hechos": [
+      "H0591"
+    ],
+    "justificacion": "Solo año: las citas no traen el año completo; la fecha es la del hecho publicado/verificado.",
+    "estado": "publicado"
+  },
+  {
+    "id": "A101",
+    "enunciado": "¿En qué año se jugó el primer juego de la LVBP, entre Magallanes y Patriotas de Venezuela, en el estadio Cerveza Caracas?",
+    "fecha": "1946-01-12",
+    "hechos": [
+      "H0192",
+      "H0061"
+    ],
+    "justificacion": "Fecha 12 de enero de 1946 respaldada por SABR y Wikipedia (H0192, H0061).",
+    "estado": "publicado"
+  },
+  {
+    "id": "A102",
+    "enunciado": "¿En qué año bateó Bryan Flete, de las Águilas del Zulia, el ciclo número 16 de la historia de la LVBP, en una victoria 9-7 sobre los Tiburones de La Guaira?",
+    "fecha": "2022-12-26",
+    "hechos": [
+      "H0194"
+    ],
+    "justificacion": "Fecha 26 de diciembre de 2022 por MLB.com ('este lunes') y Diario Libre.",
+    "estado": "publicado"
+  },
+  {
+    "id": "A107",
+    "enunciado": "¿En qué año jugó el Caracas su primer juego con el nombre de Leones, y el primero en el Estadio Universitario, ante los Patriotas?",
+    "fecha": "1952-10-17",
+    "hechos": [
+      "H0593"
+    ],
+    "justificacion": "Fecha 17 de octubre de 1952 de La Gran Aldea; Meridiano confirma rival y victoria melenuda.",
+    "estado": "publicado"
+  },
+  {
+    "id": "A108",
+    "enunciado": "¿En qué año abrió una temporada de la LVBP con victorias de las Águilas del Zulia 6-4 sobre los Cardenales de Lara en Barquisimeto y de los Leones del Caracas 7-4 sobre los Tiburones de La Guaira?",
+    "fecha": "2020-11-27",
+    "hechos": [
+      "H0594"
+    ],
+    "justificacion": "Viernes 27 de noviembre de 2020 (MLB.com lo anunció, NTN24 lo reseñó).",
+    "estado": "publicado"
+  },
+  {
+    "id": "A109",
+    "enunciado": "¿En qué año comenzó una temporada de la LVBP con una jornada inaugural entre los Tiburones de La Guaira y los Caribes de Anzoátegui, que ganaron estos últimos 8-3?",
+    "fecha": "2021-10-23",
+    "hechos": [
+      "H0595"
+    ],
+    "justificacion": "Sábado 23 de octubre de 2021 (NTN24 y La Verdad de Monagas).",
+    "estado": "publicado"
+  },
+  {
+    "id": "A110",
+    "enunciado": "¿En qué año igualó Renato Núñez, de los Navegantes del Magallanes, el récord de jonrones en una temporada de la LVBP, con su cuadrangular 21 ante los Tigres de Aragua?",
+    "fecha": "2024",
+    "hechos": [
+      "H0597",
+      "H0183"
+    ],
+    "justificacion": "Se usa solo el año (2024): El Emergente lo fecha el viernes 20-12-2024; el día no tiene segunda fuente.",
+    "estado": "publicado"
+  },
+  {
+    "id": "A128",
+    "enunciado": "¿En qué año fue fundado el Magallanes Base Ball Club, hoy Navegantes del Magallanes, en Caracas?",
+    "fecha": "1917-10-26",
+    "hechos": [
+      "H0069"
+    ],
+    "justificacion": "Fecha 26 de octubre de 1917 (Wikipedia, una fuente); Baseball-Reference coincide en el año 1917.",
+    "estado": "verificado"
+  },
+  {
+    "id": "A129",
+    "enunciado": "¿En qué año se estrenó el Estadio Alfonso \"Chico\" Carrasquel, de Puerto La Cruz, como escenario de la LVBP?",
+    "fecha": "1991-10-19",
+    "hechos": [
+      "H0600"
+    ],
+    "justificacion": "Una sola fuente para el día (LVBP.com); Wikipedia en inglés coincide en el año 1991.",
+    "estado": "publicado"
+  },
+  {
+    "id": "A130",
+    "enunciado": "¿En qué año conectó Alexander Álvarez, de los Tiburones de La Guaira, el primer jonrón de la historia del Estadio Fórum La Guaira, en el juego inaugural ante los Tigres de Aragua?",
+    "fecha": "2020-11-29",
+    "hechos": [
+      "H0590"
+    ],
+    "justificacion": "Juego inaugural del 29 de noviembre de 2020 (LVBP.com y NTN24).",
+    "estado": "publicado"
+  },
+  {
+    "id": "A201",
+    "enunciado": "¿En qué año ejecutó el Magallanes el primer triple play de la historia de la LVBP, en un juego que perdió 14-10 ante Vargas?",
+    "fecha": "1947",
+    "hechos": [
+      "XAH001"
+    ],
+    "justificacion": "Solo año (1947): efeméride de El Emergente sin día. Una sola fuente.",
+    "estado": "publicado"
+  },
+  {
+    "id": "A204",
+    "enunciado": "¿En qué año fue el jardinero estadounidense Bill Taylor, del Magallanes, el primer pelotero en conectar tres jonrones en un juego de la LVBP, en un 10-2 sobre el Caracas?",
+    "fecha": "1954-01-24",
+    "hechos": [
+      "XAH004"
+    ],
+    "justificacion": "Fecha completa de Líder en deportes (domingo 24 de enero de 1954). Una sola fuente.",
+    "estado": "publicado"
+  },
+  {
+    "id": "A207",
+    "enunciado": "César Tovar, de los Leones del Caracas, bateó para el ciclo en un juego de temporada regular. ¿En qué año?",
+    "fecha": "1965-01-25",
+    "hechos": [
+      "XAH007"
+    ],
+    "justificacion": "Fecha completa de El Emergente (lista de escaleras). Una sola fuente.",
+    "estado": "publicado"
+  },
+  {
+    "id": "A208",
+    "enunciado": "¿En qué año retuvieron los Leones del Caracas su corona al vencer 5-3 a los Tigres de Aragua con Diego Seguí en la lomita, en la novena corona del equipo y segunda consecutiva?",
+    "fecha": "1968-02-05",
+    "hechos": [
+      "XAH008"
+    ],
+    "justificacion": "Fecha completa de Wikipedia (es).",
+    "estado": "publicado"
+  },
+  {
+    "id": "A210",
+    "enunciado": "¿En qué año se fusionaron los Leones del Caracas y los Tiburones de La Guaira en un solo equipo, los Llaneros de Portuguesa, que jugó una sola temporada?",
+    "fecha": "1975",
+    "hechos": [
+      "XAH010"
+    ],
+    "justificacion": "Año 1975 por Wikipedia (es) y Wikipedia (en).",
+    "estado": "publicado"
+  },
+  {
+    "id": "A211",
+    "enunciado": "¿En qué año conectó el antesalista estadounidense Larry Parrish, de los Tigres de Aragua, tres jonrones en un juego de la LVBP, en un 7-4 sobre el Magallanes?",
+    "fecha": "1977-10-24",
+    "hechos": [
+      "XAH011"
+    ],
+    "justificacion": "Fecha completa de Líder en deportes. Una sola fuente.",
+    "estado": "publicado"
+  },
+  {
+    "id": "A213",
+    "enunciado": "Terry Harper, de los Tiburones de La Guaira, bateó para el ciclo en un juego de temporada regular. ¿En qué año?",
+    "fecha": "1981-12-13",
+    "hechos": [
+      "XAH013"
+    ],
+    "justificacion": "Fecha completa de El Emergente (lista de escaleras). Una sola fuente.",
+    "estado": "publicado"
+  },
+  {
+    "id": "A215",
+    "enunciado": "¿En qué año conectó Víctor Davalillo un sencillo al jardín derecho ante Félix León para alcanzar su hit número 1.500 en el béisbol profesional venezolano?",
+    "fecha": "1986-12-05",
+    "hechos": [
+      "XAH015"
+    ],
+    "justificacion": "Fecha completa de Wikipedia (es). Misma respuesta (1986) que A216.",
+    "estado": "publicado"
+  },
+  {
+    "id": "A219",
+    "enunciado": "¿En qué año conectó el Magallanes cuatro jonrones en un mismo inning, en San Felipe y ante Caribes de Oriente, nuevo récord de la liga?",
+    "fecha": "2000-12-13",
+    "hechos": [
+      "XAH019"
+    ],
+    "justificacion": "Fecha completa de Wikipedia (es). Una sola fuente.",
+    "estado": "publicado"
+  },
+  {
+    "id": "A221",
+    "enunciado": "¿En qué año anotaron las Águilas del Zulia 25 carreras ante Pastora de los Llanos, entonces marca de carreras anotadas en un juego de la LVBP?",
+    "fecha": "2001-12-09",
+    "hechos": [
+      "XAH021"
+    ],
+    "justificacion": "Fecha completa respaldada por MLB.com y NTN24 (ambas notas de 30-12-2020).",
+    "estado": "publicado"
+  },
+  {
+    "id": "A223",
+    "enunciado": "¿En qué año se canceló la temporada de la LVBP por el paro general nacional?",
+    "fecha": "2003",
+    "hechos": [
+      "XAH023"
+    ],
+    "justificacion": "Solo año: dos fuentes coinciden; el día 14-01-2003 lo da una sola.",
+    "estado": "publicado"
+  },
+  {
+    "id": "A224",
+    "enunciado": "¿En qué año fueron vendidos los Tiburones de La Guaira a los empresarios Francisco Arocha y Antonio José Herrera?",
+    "fecha": "2004",
+    "hechos": [
+      "XAH024"
+    ],
+    "justificacion": "Solo año (abril de 2004, sin día). Una sola fuente.",
+    "estado": "publicado"
+  },
+  {
+    "id": "A226",
+    "enunciado": "Jesús Guzmán, de los Leones del Caracas, bateó para el ciclo en un juego de temporada regular. ¿En qué año?",
+    "fecha": "2008-11-21",
+    "hechos": [
+      "XAH026"
+    ],
+    "justificacion": "Fecha completa de El Emergente (lista de escaleras). Una sola fuente.",
+    "estado": "publicado"
+  },
+  {
+    "id": "A228",
+    "enunciado": "¿En qué año ganó Salvador Pérez, receptor de los Tiburones de La Guaira, el premio Novato del Año de la LVBP?",
+    "fecha": "2013",
+    "hechos": [
+      "XAH028"
+    ],
+    "justificacion": "Solo año: temporada 2012-13, nota del 12-01-2013. Una sola fuente.",
+    "estado": "publicado"
+  },
+  {
+    "id": "A229",
+    "enunciado": "¿En qué año fue nombrado Delmon Young, de los Navegantes del Magallanes, ganador del premio Víctor Davalillo al Jugador Más Valioso de la LVBP?",
+    "fecha": "2019",
+    "hechos": [
+      "XAH029"
+    ],
+    "justificacion": "Fecha completa de MLB.com (martes 15 de enero de 2019). Una sola fuente.",
+    "estado": "publicado"
+  },
+  {
+    "id": "A230",
+    "enunciado": "Ángel Aponte, de los Leones del Caracas, bateó para el ciclo en un juego de temporada regular. ¿En qué año?",
+    "fecha": "2021-10-29",
+    "hechos": [
+      "XAH030"
+    ],
+    "justificacion": "Fecha completa de El Emergente (lista de escaleras). Una sola fuente. Ojo: A102 (ciclo de Flete) es del año siguiente.",
+    "estado": "publicado"
+  },
+  {
+    "id": "A231",
+    "enunciado": "¿En qué año debutó Ronald Acuña Jr. en la LVBP con los Tiburones de La Guaira, con un jonrón de tres carreras en Valencia ante el Magallanes?",
+    "fecha": "2022",
+    "hechos": [
+      "XAH031"
+    ],
+    "justificacion": "Solo año: dos notas de Meridiano discrepan en el día (lunes 21 / martes 22 de noviembre).",
+    "estado": "publicado"
+  },
+  {
+    "id": "A232",
+    "enunciado": "¿En qué año comenzó una temporada de la LVBP con los Caribes de Anzoátegui visitando a los Leones del Caracas, campeones vigentes, en el Estadio Monumental de Caracas?",
+    "fecha": "2023-10-21",
+    "hechos": [
+      "XAH032"
+    ],
+    "justificacion": "Fecha completa respaldada por dos páginas de Wikipedia (es). Enunciado sin el año de la temporada.",
+    "estado": "publicado"
+  }
+]

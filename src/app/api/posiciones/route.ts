@@ -1,6 +1,6 @@
 import { cacheLife } from "next/cache";
 import { connection } from "next/server";
-import { LIGA_LVBP, elegirTabla, leerPosiciones, leerResultados, temporadaDe } from "@/lib/posiciones";
+import { LIGA_LVBP, elegirTablaTemporada, leerPosiciones, leerResultadosPorTipo, temporadaDe } from "@/lib/posiciones";
 
 const BASE = () => process.env.MLB_API_BASE ?? "https://statsapi.mlb.com";
 
@@ -10,19 +10,16 @@ async function pedir(url: string) {
   return res.json();
 }
 
-/** Juegos terminados de la temporada: una consulta a MLB por minuto como mucho. Así se nota en seguida cuando termina un juego. */
-async function traerResultados(temporada: number, minuto: number) {
+/** Calendario completo de la temporada (regular + comodín + round robin + final): una consulta a MLB por minuto como mucho. */
+async function traerCalendario(temporada: number, minuto: number) {
   "use cache";
   cacheLife({ stale: 30, revalidate: 60, expire: 300 });
   void minuto;
-  const datos = leerResultados(await pedir(`${BASE()}/api/v1/schedule?sportId=17&leagueId=${LIGA_LVBP}&season=${temporada}`));
-  if (!datos) throw new Error("Calendario de MLB con forma inesperada");
-  return datos;
+  return pedir(`${BASE()}/api/v1/schedule?sportId=17&leagueId=${LIGA_LVBP}&season=${temporada}`);
 }
 
 /**
- * Tabla oficial de MLB. La clave del caché es la cantidad de juegos terminados: cuando termina un juego se pide de nuevo.
- * Mientras tanto se vuelve a pedir cada 10 minutos, por si la API se pone al día con los que ya habían terminado.
+ * Tabla oficial de MLB (respaldo de temporada regular). La clave del caché es la cantidad de juegos terminados.
  */
 async function traerTabla(temporada: number, terminados: number, bloque: number) {
   "use cache";
@@ -40,9 +37,10 @@ export async function GET() {
   await connection();
   const ahora = Date.now();
   const temporada = temporadaDe(ahora);
-  const resultados = await traerResultados(temporada, Math.floor(ahora / 60_000)).catch(() => null);
-  const api = await traerTabla(temporada, resultados?.length ?? -1, Math.floor(ahora / 600_000)).catch(() => null);
-  const elegida = elegirTabla(api, resultados);
+  const calendario = await traerCalendario(temporada, Math.floor(ahora / 60_000)).catch(() => null);
+  const terminados = calendario ? (leerResultadosPorTipo(calendario, "R")?.length ?? -1) : -1;
+  const api = await traerTabla(temporada, terminados, Math.floor(ahora / 600_000)).catch(() => null);
+  const elegida = elegirTablaTemporada(api, calendario);
   if (!elegida) return Response.json({ error: "sin_datos" }, { status: 502, headers: { "Cache-Control": "no-store" } });
   return Response.json({ ...elegida.tabla, calculada: elegida.calculada }, { headers: { "Cache-Control": "public, max-age=30, s-maxage=60" } });
 }

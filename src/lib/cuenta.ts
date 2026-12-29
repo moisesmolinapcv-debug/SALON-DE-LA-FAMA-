@@ -2,6 +2,7 @@
 // Todo es opcional: sin servidor configurado o sin sesión, la app juega igual con el guardado del teléfono.
 import { avisarCambios, leerJson, saveDaily } from "@/lib/daily-store";
 import { entregarDatosA } from "@/lib/datos-locales";
+import { asegurarEdicionActual } from "@/lib/edicion";
 import { dailyKey } from "@/lib/daily";
 import { CLAVE_PROGRESO, MODOS_DEL_DIA, conLibres, conSobreAbierto, fusionarProgreso, leerProgreso, libresDeTexto } from "@/lib/progreso";
 import { detalleParaNube, resultadoDesdeNube, type FilaNube, type ResultadoGuardado } from "@/lib/retos-nube";
@@ -33,6 +34,7 @@ const leerLocal = (clave: string) => {
 let iniciada = false;
 /** Engancha la sesión de Supabase una sola vez por pestaña. */
 export function iniciarCuenta() {
+  if (asegurarEdicionActual()) avisarCambios();
   if (iniciada) return;
   iniciada = true;
   const sb = getSupabase();
@@ -113,6 +115,7 @@ async function alCambiarSesion(id: string | null, correo: string | null) {
  * Siempre une antes de subir: así lo que otro teléfono añadió nunca se pisa, y si la lectura falla no se sube nada.
  */
 export async function empujarProgreso() {
+  if (asegurarEdicionActual()) avisarCambios();
   const sb = getSupabase();
   const id = estado.id;
   if (!sb || !id || perfilAlDia !== id) return; // hasta traer el perfil no se sube: el progreso vacío no debe pisar el de la nube
@@ -189,6 +192,7 @@ export async function traerResultadosDeHoy() {
 
 /** Envía al ranking los resultados de hoy que todavía no se enviaron, con el resumen de la carta final (requiere sesión y alias). */
 export async function publicarHoy() {
+  if (asegurarEdicionActual()) avisarCambios();
   const sb = getSupabase();
   if (!sb || !estado.id || !estado.alias) return;
   const dia = dailyKey();

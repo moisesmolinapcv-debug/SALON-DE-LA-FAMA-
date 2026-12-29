@@ -74,10 +74,10 @@ export default function ReglasPage() {
         <h2>El bono del día</h2>
         <ul>
           <li>Es un bono por día: el del primer modo que ganes. Los demás modos siguen sumando al ranking, pero no dan otro bono.</li>
-          <li>Cada tipo de bono se gana una sola vez por cuenta. Hoy hay 5 tipos, así que el máximo es 5 bonos por cuenta. Cuando ganas, el bono se sortea entre los tipos que aún no tienes, con la misma probabilidad para cada uno. Si ya los tienes todos, puedes seguir jugando por diversión: tus carreras siguen sumando a tu racha y al ranking.</li>
+          <li>Cada tipo de bono se gana una sola vez por cuenta. Hoy hay 5 tipos, así que el máximo es 5 bonos por cuenta. Cuando ganas, el bono se sortea entre los tipos que aún no tienes y con stock disponible; las cartas de mayor porcentaje son más raras y salen con menor probabilidad. Si ya los tienes todos, puedes seguir jugando por diversión: tus carreras siguen sumando a tu racha y al ranking.</li>
           <li>Necesitas una cuenta verificada (Google o correo confirmado) y un alias. Si ganas sin cuenta, entra el mismo día para reclamarlo: pasada la medianoche (hora de Venezuela) ya no cuenta.</li>
           <li>Solo cuentan los retos del día. El juego libre no da bono ni suman al ranking.</li>
-          <li>El bono es un código de 10%, 15% o 20% extra para un abono en <ParleySticker />. Primero activa el código, después haz el abono.</li>
+          <li>El bono es un código de 5%, 10%, 15%, 20% o 25% extra para un abono en <ParleySticker />. Primero activa el código, después haz el abono.</li>
           <li>Si eres nuevo en <ParleySticker />, tu primer abono ya trae 100% de bono sin código: activa el nuestro antes del segundo abono.</li>
           <li>«Activar mi código» copia tu código y te lleva a la pantalla de <ParleySticker />. Activarlo es opcional y no compartimos tus datos personales.</li>
           <li>La promoción, sus requisitos y sus condiciones son de la empresa: lee sus <a className="underline" href={URL_TERMINOS_PROMO} target="_blank" rel="noopener noreferrer">términos y condiciones</a>.</li>

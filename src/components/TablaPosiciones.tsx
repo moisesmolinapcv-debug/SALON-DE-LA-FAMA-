@@ -6,7 +6,7 @@ import { JUEGO_TERMINADO } from "@/components/BarraMarcadores";
 import { leerJson, saveDaily, useStored } from "@/lib/daily-store";
 import { validarPosiciones, type Posiciones } from "@/lib/posiciones";
 
-const CLAVE = "sdlf:posiciones";
+const CLAVE = "sdlf:posiciones:v2";
 
 /** Tabla de posiciones de la LVBP. Se pide de nuevo cada vez que termina un juego. Si el servidor no responde se usa la última que se vio; sin ninguna, no se muestra. */
 export function TablaPosiciones() {
@@ -53,7 +53,7 @@ export function TablaPosiciones() {
         <span className="rivet left-2.5 top-2.5" />
         <span className="rivet right-2.5 top-2.5" />
         <table className="t-stat w-full text-[14px]">
-          <caption className="t-plaque plaque-engraved pb-2 text-[12px] font-extrabold">LVBP · Temporada regular</caption>
+          <caption className="t-plaque plaque-engraved pb-2 text-[12px] font-extrabold">{datos.titulo ?? "LVBP · Round Robin"}</caption>
           <thead>
             <tr className="text-[11px] font-bold uppercase tracking-wider text-[#3a2a10]/80">
               <th scope="col" className="py-1 text-left">Equipo</th>

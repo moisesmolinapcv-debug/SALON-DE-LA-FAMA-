@@ -12,8 +12,8 @@ export type Question = {
 };
 
 export const STEPS = 15;
-/** Tope de preguntas de béisbol general por escalera (v1.5, Victor): la esencia es la LVBP. */
-export const MAX_BASIC = 3;
+/** Tope de preguntas de béisbol general por escalera (Edición Round Robin: ~25% fundamentos, 4 de 15). */
+export const MAX_BASIC = 4;
 
 /** Nivel de dificultad del escalón (0..14): tres escalones por nivel. */
 export function levelForStep(step: number): number {
