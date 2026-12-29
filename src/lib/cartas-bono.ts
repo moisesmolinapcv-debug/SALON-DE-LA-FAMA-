@@ -10,6 +10,8 @@ export type CartaBono = {
   id: 1 | 2 | 3 | 4 | 5;
   porcentaje: number;
   codigo: string;
+  /** Peso relativo en el sorteo ponderado del servidor (sincronizado con cartas_bono.peso). */
+  peso: number;
   /** Nombre del jugador. */
   nombre: string;
   jugador: JugadorCarta;
@@ -22,16 +24,15 @@ export type CartaBono = {
 };
 
 /**
- * Códigos promocionales de la Edición Round Robin.
- * TODO (antes del GO a producción): reemplazar estos 5 valores por los códigos definitivos entregados por Parley
- * y sincronizar exactamente los mismos códigos y stock en `supabase/migrations/0013_edicion_round_robin.sql`.
+ * Códigos promocionales oficiales de la Edición Round Robin 2026-27 (stock: 100 por código).
+ * Sincronizados exactamente con `supabase/migrations/0013_edicion_round_robin.sql`.
  */
-export const CODIGOS_BONO_EDICION: Record<1 | 2 | 3 | 4 | 5, { codigo: string; porcentaje: number }> = {
-  1: { codigo: "HITPARLEY", porcentaje: 10 },
-  2: { codigo: "DOBLEPARLEY", porcentaje: 10 },
-  3: { codigo: "JONRON", porcentaje: 10 },
-  4: { codigo: "GRANDSLAM", porcentaje: 15 },
-  5: { codigo: "TRIPLE", porcentaje: 20 },
+export const CODIGOS_BONO_EDICION: Record<1 | 2 | 3 | 4 | 5, { codigo: string; porcentaje: number; peso: number }> = {
+  1: { codigo: "NOVATO", porcentaje: 5, peso: 35 },
+  2: { codigo: "PROMESA", porcentaje: 10, peso: 25 },
+  3: { codigo: "ESTRELLA", porcentaje: 15, peso: 20 },
+  4: { codigo: "MVP", porcentaje: 20, peso: 12 },
+  5: { codigo: "LEYENDA", porcentaje: 25, peso: 8 },
 };
 
 export const CARTAS_BONO: readonly CartaBono[] = [

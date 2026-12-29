@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import almanaque from "@/content/almanaque.json";
 import masOMenos from "@/content/mas-o-menos.json";
@@ -5,6 +7,7 @@ import millonario from "@/content/millonario.json";
 import quienEs from "@/content/quien-es.json";
 import rosco from "@/content/rosco.json";
 import { bloqueDelDia } from "@/lib/calendario";
+import { CARTAS_BONO } from "@/lib/cartas-bono";
 import { CLAVE_EDICION, EDICION_ACTUAL, asegurarEdicionActual } from "@/lib/edicion";
 import { duelosDelDia, todosLosDuelos, type StatItem } from "@/lib/mas-o-menos";
 import { MAX_BASIC, bancoLibre, buildLadder, escaleraDelDia, libreSeed, type Question } from "@/lib/millonario";
@@ -227,5 +230,34 @@ describe("Edición Round Robin · Tabla de posiciones de postemporada", () => {
     expect(r?.tabla.titulo).toBe("LVBP · Gran Final");
     expect(r?.tabla.filas).toHaveLength(2);
     expect(r?.tabla.filas.every((f) => f.jj === 2)).toBe(true);
+  });
+});
+
+describe("Cartas de bono · Edición Round Robin", () => {
+  it("asigna códigos, porcentajes ascendentes y pesos decrecientes por nivel de carta", () => {
+    expect(CARTAS_BONO).toHaveLength(5);
+    expect(CARTAS_BONO.map((c) => c.etiqueta)).toEqual(["Bronce", "Plata", "Oro", "Platino", "Leyenda"]);
+    expect(CARTAS_BONO.map((c) => c.codigo)).toEqual(["NOVATO", "PROMESA", "ESTRELLA", "MVP", "LEYENDA"]);
+    expect(CARTAS_BONO.map((c) => c.porcentaje)).toEqual([5, 10, 15, 20, 25]);
+    expect(CARTAS_BONO.map((c) => c.peso)).toEqual([35, 25, 20, 12, 8]);
+
+    const sumaPesos = CARTAS_BONO.reduce((acc, c) => acc + c.peso, 0);
+    expect(sumaPesos).toBe(100);
+    for (let i = 1; i < CARTAS_BONO.length; i++) {
+      expect(CARTAS_BONO[i].porcentaje).toBeGreaterThan(CARTAS_BONO[i - 1].porcentaje);
+      expect(CARTAS_BONO[i].peso).toBeLessThan(CARTAS_BONO[i - 1].peso);
+    }
+  });
+
+  it("sincroniza supabase/migrations/0013_edicion_round_robin.sql con códigos, stock 100 y sorteo ponderado", () => {
+    const sql = readFileSync(join(process.cwd(), "supabase/migrations/0013_edicion_round_robin.sql"), "utf8");
+    expect(sql).not.toContain("REEMPLAZAR_CODIGO_");
+    for (const c of CARTAS_BONO) {
+      expect(sql).toContain(`'${c.codigo}'`);
+      expect(sql).toMatch(new RegExp(`codigo\\s*=\\s*'${c.codigo}'\\s*,\\s*porcentaje\\s*=\\s*${c.porcentaje}\\s*,\\s*disponibles\\s*=\\s*100\\s*,\\s*otorgados\\s*=\\s*0\\s*,\\s*peso\\s*=\\s*${c.peso}\\s+where\\s+id\\s*=\\s*${c.id};`));
+    }
+    expect(sql).toContain("add column if not exists peso");
+    expect(sql).toContain("create or replace function public.reclamar_premio");
+    expect(sql).toContain("v_azar := random();");
   });
 });

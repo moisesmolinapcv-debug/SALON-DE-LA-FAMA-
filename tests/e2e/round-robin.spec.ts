@@ -76,3 +76,10 @@ test("las 5 salas abren su reto diario sin errores", async ({ page }) => {
   }
   expect(errores).toEqual([]);
 });
+
+test("/reglas muestra bonos de 5% a 25% y menor probabilidad para cartas altas", async ({ page }) => {
+  await page.goto("/reglas");
+  await expect(page.getByText("5%, 10%, 15%, 20% o 25%")).toBeVisible();
+  await expect(page.getByText(/menor probabilidad/i)).toBeVisible();
+  await expect(page.getByText("10%, 15% o 20%")).toHaveCount(0);
+});
