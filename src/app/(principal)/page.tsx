@@ -42,11 +42,9 @@ export default function Home() {
             sizes="(max-width: 412px) calc(100vw - 32px), 380px"
             className="mx-auto w-full max-w-[380px]"
           />
-          <p className="mt-2.5 flex justify-center">
-            <span className="t-plaque inline-flex items-center gap-2 rounded-full border border-gold-bright/55 bg-navy-900/85 px-3.5 py-1 text-[11px] font-extrabold uppercase tracking-[0.18em] text-gold-bright shadow-[0_4px_14px_rgba(0,0,0,0.4)]">
-              <span aria-hidden className="h-1.5 w-1.5 rounded-full bg-gold-bright" />
+          <p className="mt-3 mb-2.5 flex justify-center">
+            <span className="t-marquee inline-block -rotate-[4deg] rounded-lg border-[4px] border-double border-strike bg-navy-950/85 px-3.5 py-1.5 text-[14px] leading-none tracking-[0.1em] text-strike shadow-[0_4px_14px_rgba(0,0,0,0.45),0_0_22px_rgba(208,57,60,0.35)]">
               Edición Round Robin
-              <span aria-hidden className="h-1.5 w-1.5 rounded-full bg-gold-bright" />
             </span>
           </p>
           <p className="t-plaque mt-2 text-[12px] font-extrabold text-cream-dim">La trivia de la pelota venezolana</p>
