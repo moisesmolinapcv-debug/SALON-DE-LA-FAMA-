@@ -23,7 +23,7 @@ export type FilaPosicion = {
   racha: string;
 };
 
-export type Posiciones = { filas: FilaPosicion[]; actualizado: string };
+export type Posiciones = { filas: FilaPosicion[]; actualizado: string; titulo?: string };
 
 /** Nombres cortos por equipo (la API los trae sin tildes). */
 export const NOMBRES: Record<number, string> = {
@@ -72,7 +72,8 @@ export function leerPosiciones(json: unknown): Posiciones | null {
 
 /** Revisa una tabla ya convertida (la que manda nuestro servidor o la guardada en el teléfono). Null si algo no cuadra. */
 export function validarPosiciones(v: unknown): Posiciones | null {
-  const filas = (v as { filas?: unknown } | null)?.filas;
+  const o = v as { filas?: unknown; actualizado?: unknown; titulo?: unknown } | null;
+  const filas = o?.filas;
   if (!Array.isArray(filas) || filas.length < 2 || filas.length > 12) return null;
   const limpias: FilaPosicion[] = [];
   for (const f of filas) {
@@ -87,14 +88,19 @@ export function validarPosiciones(v: unknown): Posiciones | null {
     if (id === null || jj === null || jg === null || jp === null || !equipo || !pct || !dif || racha === null) return null;
     limpias.push({ id, equipo, jj, jg, jp, pct, dif, racha });
   }
-  return { filas: limpias, actualizado: texto((v as { actualizado?: unknown }).actualizado, 40) ?? "" };
+  const titulo = texto(o?.titulo, 60);
+  return {
+    filas: limpias,
+    actualizado: texto(o?.actualizado, 40) ?? "",
+    ...(titulo ? { titulo } : {}),
+  };
 }
 
-/** Juego terminado de la temporada regular, con su ganador. */
+/** Juego terminado de la temporada o fase indicada, con su ganador. */
 export type Resultado = { pk: number; inicio: string; ganador: number; perdedor: number };
 
-/** Juegos terminados de la temporada regular en el calendario de la temporada. Null si la respuesta no tiene la forma esperada. */
-export function leerResultados(json: unknown): Resultado[] | null {
+/** Juegos terminados del `gameType` indicado ("R" regular, "D" comodín, "L" round robin, "W" gran final). */
+export function leerResultadosPorTipo(json: unknown, gameType: string): Resultado[] | null {
   const fechas = (json as { dates?: unknown } | null)?.dates;
   if (!Array.isArray(fechas)) return null;
   const vistos = new Set<number>();
@@ -105,8 +111,7 @@ export function leerResultados(json: unknown): Resultado[] | null {
     for (const g of juegos) {
       const pk = entero(g?.gamePk);
       const st = g?.status;
-      // Solo temporada regular, terminados de verdad (un juego pospuesto también puede venir como "Final", pero sin ganador)
-      if (pk === null || vistos.has(pk) || g?.gameType !== "R" || st?.abstractGameState !== "Final" || ["D", "C", "T", "U"].includes(st?.codedGameState)) continue;
+      if (pk === null || vistos.has(pk) || g?.gameType !== gameType || st?.abstractGameState !== "Final" || ["D", "C", "T", "U"].includes(st?.codedGameState)) continue;
       const v = entero(g?.teams?.away?.team?.id);
       const l = entero(g?.teams?.home?.team?.id);
       const vGana = g?.teams?.away?.isWinner === true;
@@ -117,6 +122,31 @@ export function leerResultados(json: unknown): Resultado[] | null {
     }
   }
   return res;
+}
+
+/** IDs de los equipos LVBP conocidos que aparecen (programados, en vivo o terminados) en una fase `gameType`. */
+export function equiposPorTipo(json: unknown, gameType: string): number[] {
+  const fechas = (json as { dates?: unknown } | null)?.dates;
+  if (!Array.isArray(fechas)) return [];
+  const ids = new Set<number>();
+  for (const d of fechas) {
+    const juegos = (d as { games?: unknown } | null)?.games;
+    if (!Array.isArray(juegos)) continue;
+    for (const g of juegos) {
+      if (g?.gameType !== gameType) continue;
+      if (g?.status?.codedGameState === "C" || /cancel/i.test(String(g?.status?.detailedState ?? ""))) continue;
+      const v = entero(g?.teams?.away?.team?.id);
+      const l = entero(g?.teams?.home?.team?.id);
+      if (v !== null && v in NOMBRES) ids.add(v);
+      if (l !== null && l in NOMBRES) ids.add(l);
+    }
+  }
+  return [...ids];
+}
+
+/** Juegos terminados de la temporada regular en el calendario de la temporada. Null si la respuesta no tiene la forma esperada. */
+export function leerResultados(json: unknown): Resultado[] | null {
+  return leerResultadosPorTipo(json, "R");
 }
 
 /** ".833", "1.000", ".000". */
@@ -137,7 +167,9 @@ export function tablaDesdeResultados(resultados: Resultado[], ids: number[] = Ob
     }
   }
   if (eq.size < 2) return null;
-  const filas = [...eq].map(([id, e]) => ({ id, ...e, jj: e.jg + e.jp })).sort((a, b) => b.jg / (b.jj || 1) - a.jg / (a.jj || 1) || b.jg - a.jg || a.jp - b.jp);
+  const filas = [...eq]
+    .map(([id, e]) => ({ id, ...e, jj: e.jg + e.jp }))
+    .sort((a, b) => b.jg / (b.jj || 1) - a.jg / (a.jj || 1) || b.jg - a.jg || a.jp - b.jp || (NOMBRES[a.id] ?? "").localeCompare(NOMBRES[b.id] ?? "", "es"));
   const lider = filas[0];
   return {
     filas: filas.map((f) => {
@@ -161,4 +193,30 @@ export function elegirTabla(api: Posiciones | null, resultados: Resultado[] | nu
   const jjApi = new Map(api.filas.map((f) => [f.id, f.jj]));
   const atrasada = calculada.filas.some((f) => (jjApi.get(f.id) ?? 0) < f.jj);
   return atrasada ? { tabla: calculada, calculada: true } : { tabla: api, calculada: false };
+}
+
+const FASES_POSTEMPORADA: readonly { tipo: "W" | "L" | "D"; titulo: string }[] = [
+  { tipo: "W", titulo: "LVBP · Gran Final" },
+  { tipo: "L", titulo: "LVBP · Round Robin" },
+  { tipo: "D", titulo: "LVBP · Serie del Comodín" },
+];
+
+/**
+ * Selecciona la tabla oficial más reciente de la temporada LVBP:
+ * Gran Final ("W") → Round Robin ("L") → Serie del Comodín ("D") → Temporada regular ("R").
+ */
+export function elegirTablaTemporada(apiRegular: Posiciones | null, calendarioJson: unknown): { tabla: Posiciones; calculada: boolean } | null {
+  if (calendarioJson && typeof calendarioJson === "object") {
+    for (const fase of FASES_POSTEMPORADA) {
+      const equipos = equiposPorTipo(calendarioJson, fase.tipo);
+      if (equipos.length < 2) continue;
+      const resultadosFase = leerResultadosPorTipo(calendarioJson, fase.tipo) ?? [];
+      const tabla = tablaDesdeResultados(resultadosFase, equipos);
+      if (tabla) return { tabla: { ...tabla, titulo: fase.titulo }, calculada: true };
+    }
+  }
+  const resultadosReg = calendarioJson ? leerResultadosPorTipo(calendarioJson, "R") : null;
+  const elegida = elegirTabla(apiRegular, resultadosReg);
+  if (!elegida) return null;
+  return { ...elegida, tabla: { ...elegida.tabla, titulo: "LVBP · Temporada regular" } };
 }

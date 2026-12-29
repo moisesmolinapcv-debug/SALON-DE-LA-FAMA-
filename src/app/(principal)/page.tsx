@@ -42,6 +42,13 @@ export default function Home() {
             sizes="(max-width: 412px) calc(100vw - 32px), 380px"
             className="mx-auto w-full max-w-[380px]"
           />
+          <p className="mt-2.5 flex justify-center">
+            <span className="t-plaque inline-flex items-center gap-2 rounded-full border border-gold-bright/55 bg-navy-900/85 px-3.5 py-1 text-[11px] font-extrabold uppercase tracking-[0.18em] text-gold-bright shadow-[0_4px_14px_rgba(0,0,0,0.4)]">
+              <span aria-hidden className="h-1.5 w-1.5 rounded-full bg-gold-bright" />
+              Edición Round Robin
+              <span aria-hidden className="h-1.5 w-1.5 rounded-full bg-gold-bright" />
+            </span>
+          </p>
           <p className="t-plaque mt-2 text-[12px] font-extrabold text-cream-dim">La trivia de la pelota venezolana</p>
           <p className="mt-1 text-[14px] text-cream-dim">
             Disfruta la LVBP con{" "}

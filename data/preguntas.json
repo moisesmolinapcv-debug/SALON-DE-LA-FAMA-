@@ -95,291 +95,6 @@
     "revision": "master-validador F2 ronda 2"
   },
   {
-    "id": "P0006",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿En qué ciudad tienen su sede los Navegantes del Magallanes?",
-    "opciones": [
-      "Maracay",
-      "Valencia",
-      "Barquisimeto",
-      "Puerto La Cruz"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0071"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0016 y F0019 ('based in Valencia, Carabobo'); Maracay es de Tigres, Barquisimeto de Lara y Puerto La Cruz de Caribes según la misma tabla F0016.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0007",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿En qué estadio juegan como locales los Tigres de Aragua?",
-    "opciones": [
-      "Estadio José Bernardo Pérez",
-      "Estadio Antonio Herrera Gutiérrez",
-      "Estadio José Pérez Colmenares",
-      "Estadio Luis Aparicio El Grande"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0076"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0016 y F0024 ('Su sede es el Estadio José Pérez Colmenares'); los otros tres estadios son de Magallanes, Lara y Águilas.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0008",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿En qué estadio juegan como locales las Águilas del Zulia?",
-    "opciones": [
-      "Estadio Luis Aparicio El Grande",
-      "Estadio Antonio Herrera Gutiérrez",
-      "Estadio José Bernardo Pérez",
-      "Estadio José Pérez Colmenares"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0085"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0016 (tabla: Águilas | Estadio Luis Aparicio el Grande) y F0030 ('Ballpark: Estadio Luis Aparicio El Grande'); los otros tres estadios son de Lara, Magallanes y Tigres según la misma tabla F0016.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0009",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿En qué ciudad tienen su sede los Cardenales de Lara?",
-    "opciones": [
-      "Maracaibo",
-      "Barquisimeto",
-      "Valencia",
-      "Puerto La Cruz"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0081"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0016 (Cardenales de Lara | ... | Barquisimeto) y F0026 ('based in Barquisimeto'); Maracaibo, Valencia y Puerto La Cruz son sedes de Águilas, Magallanes y Caribes según la tabla F0016.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0010",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿En qué ciudad tienen su sede los Caribes de Anzoátegui?",
-    "opciones": [
-      "Puerto La Cruz",
-      "Maracaibo",
-      "Barquisimeto",
-      "Valencia"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0093"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0016 y F0035 ('based in Puerto La Cruz'); Maracaibo, Barquisimeto y Valencia son sedes de Águilas, Lara y Magallanes.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0011",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿A qué equipo de la LVBP se le apoda \"los melenudos\"?",
-    "opciones": [
-      "Águilas del Zulia",
-      "Tigres de Aragua",
-      "Caribes de Anzoátegui",
-      "Leones del Caracas"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0100"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0048 y F0046 ('los melenudos') refieren a Leones; Águilas (rapaces), Tigres (bengalíes) y Caribes (La Tribu) tienen otros apodos.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0012",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿Qué equipo de la LVBP es conocido como \"La Tribu\"?",
-    "opciones": [
-      "Leones del Caracas",
-      "Cardenales de Lara",
-      "Caribes de Anzoátegui",
-      "Tiburones de La Guaira"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0102"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0053 y F0051 (el mote 'Tribu' del club) refieren a Caribes; el apodo no corresponde a Leones, Lara ni Tiburones.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0013",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿A qué equipo se le conoce como \"los pájaros rojos\"?",
-    "opciones": [
-      "Tigres de Aragua",
-      "Cardenales de Lara",
-      "Águilas del Zulia",
-      "Bravos de Margarita"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0083"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0029 y F0028 ('Los Pájaros Rojos') refieren a Cardenales de Lara; Tigres, Águilas y Bravos no llevan ese apodo en los hechos.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0014",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿Cuántos equipos componen actualmente la LVBP?",
-    "opciones": [
-      "6",
-      "10",
-      "8",
-      "12"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0062"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0015 ('compuesta por ocho equipos locales') y la tabla F0016 con ocho equipos; 6, 10 y 12 son falsos.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0015",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿Quién ganó el Premio Víctor Davalillo al Jugador Más Valioso de la temporada 2025-26?",
-    "opciones": [
-      "Balbino Fuenmayor",
-      "Renato Núñez",
-      "Gorkys Hernández",
-      "José Rondón"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0106"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0080, F0081 y F0087 nombran a Fuenmayor como JMV 2025-26 (ganador único); los otros tres no lo ganaron esa temporada.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0016",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿Quién fue el primer jugador en la historia de la LVBP en conectar cuatro jonrones en un juego, el 10 de enero de 2026?",
-    "opciones": [
-      "Renato Núñez",
-      "Balbino Fuenmayor",
-      "Alex Cabrera",
-      "Luisangel Acuña"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0193"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0128 y F0129 ('el primer toletero en disparar cuatro vuelacercas'); al ser el primero en la historia, ningún otro lo había logrado antes.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0017",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿Qué estadio de Caracas compartieron como locales los Leones del Caracas y los Tiburones de La Guaira?",
-    "opciones": [
-      "Estadio José Bernardo Pérez",
-      "Estadio Universitario",
-      "Estadio Luis Aparicio El Grande",
-      "Estadio Alfonso \"Chico\" Carrasquel"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0067"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0018 ('they share with the Tiburones') y F0033 ('Estadio Universitario in nearby Caracas'); los otros tres están en Valencia, Maracaibo y Puerto La Cruz.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0018",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿A qué equipo se le apoda \"los rapaces\"?",
-    "opciones": [
-      "Tiburones de La Guaira",
-      "Águilas del Zulia",
-      "Navegantes del Magallanes",
-      "Cardenales de Lara"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0101"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0032 ('Los Rapaces, como eran y son apodados') y F0047 refieren a Águilas; el apodo no corresponde a Tiburones, Magallanes ni Lara.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0019",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿A qué equipo se le llama \"los bengalíes\"?",
-    "opciones": [
-      "Leones del Caracas",
-      "Caribes de Anzoátegui",
-      "Bravos de Margarita",
-      "Tigres de Aragua"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0078"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0024 ('Los Bengalíes') y F0042 refieren a Tigres; Leones (melenudos) y Caribes (La Tribu) tienen otro apodo, y Bravos no lo lleva en los hechos.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0020",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿En qué ciudad tienen su sede los Tigres de Aragua?",
-    "opciones": [
-      "Maracay",
-      "Valencia",
-      "Barquisimeto",
-      "Maracaibo"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0076"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0016 (Tigres | Estadio José Pérez Colmenares | Maracay) y F0024; Valencia, Barquisimeto y Maracaibo son sedes de Magallanes, Lara y Águilas.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
     "id": "P0021",
     "modo": "millonario",
     "nivel": 1,
@@ -396,25 +111,6 @@
     ],
     "estado": "publicado",
     "justificacion": "F0005 ('Los comandados por Yadier Molina') y F0002 (2025-26 | Yadier Molina); Blanco, Alguacil y López dirigieron campeones en otras temporadas.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0022",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿Quién ganó el Premio Víctor Davalillo al Jugador Más Valioso de la temporada 2024-25?",
-    "opciones": [
-      "Balbino Fuenmayor",
-      "José \"Cafecito\" Martínez",
-      "Renato Núñez",
-      "Freddy Fermín"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0114"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0057, F0058 y F0059 nombran a Núñez JMV 2024-25 (ganador único); los otros tres no lo ganaron esa temporada.",
     "revision": "master-validador F2 ronda 2"
   },
   {
@@ -551,202 +247,6 @@
     "revision": "master-validador F2 ronda 2"
   },
   {
-    "id": "P0030",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Quién ganó el Premio \"Carrao\" Bracho al Pitcher del Año de la temporada 2025-26?",
-    "opciones": [
-      "Ricardo Sánchez",
-      "Junior Guerra",
-      "Osmer Morales",
-      "Erick Leal"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0109"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0082 y F0081 nombran a Sánchez (ganador único); Guerra, Morales y Leal lo ganaron en 2024-25, 2023-24 y 2020-21.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0031",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Quién fue el Novato del Año de la temporada 2025-26 de la LVBP?",
-    "opciones": [
-      "Luis Matos",
-      "Andrés Chaparro",
-      "Jadher Areinamo",
-      "Jermaine Palacios"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0110"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0083 y F0081 (295 puntos); Matos, Chaparro y Palacios fueron novatos del año en 2024-25, 2023-24 y 2021-22.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0032",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Quién fue el Novato del Año de la temporada 2024-25 de la LVBP?",
-    "opciones": [
-      "Andrés Chaparro",
-      "Jhonny Pereda",
-      "Luis Matos",
-      "Jermaine Palacios"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0118"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0058 y F0059 ('no tuvo rival en la votación'); Chaparro, Pereda y Palacios lo ganaron en 2023-24, 2020-21 y 2021-22.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0033",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Quién ganó el Jugador Más Valioso de la temporada 2022-23 de la LVBP?",
-    "opciones": [
-      "Freddy Fermín",
-      "José Rondón",
-      "Oswaldo Arcia",
-      "Gabriel Noriega"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0130"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0073 ('Jugador más valioso: Freddy Fermín') y F0077; ganador único: Rondón (Productor) y Arcia (Regreso) ganaron otros premios y Noriega no lo ganó.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0034",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Quién ganó el Premio Víctor Davalillo al Jugador Más Valioso de la temporada 2023-24?",
-    "opciones": [
-      "Renato Núñez",
-      "Hernán Pérez",
-      "José \"Cafecito\" Martínez",
-      "Gabriel Noriega"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0122"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0063, F0064 y F0065 nombran a Martínez (ganador único); Núñez y Pérez fueron JMV en 2024-25 y 2020-21, y Noriega no lo ganó.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0035",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Quién fue el campeón bate de la temporada 2025-26 de la LVBP?",
-    "opciones": [
-      "Lorenzo Cedrola",
-      "Gorkys Hernández",
-      "Gabriel Noriega",
-      "Balbino Fuenmayor"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0151"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0104 ('Gorkys Hernández (Tigres de Aragua) – .374') y F0101; Cedrola y Noriega fueron campeones bate en 2024-25 y 2023-24, y Fuenmayor no lo fue.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0036",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿En qué año se constituyó la Liga Venezolana de Béisbol Profesional?",
-    "opciones": [
-      "1942",
-      "1955",
-      "1945",
-      "1969"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0059"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0015 y F0016 ('On December 27, 1945 the LVBP was founded'); 1942, 1955 y 1969 son falsos.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0037",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Cuál de estos equipos fue uno de los cuatro fundadores de la LVBP?",
-    "opciones": [
-      "Tigres de Aragua",
-      "Águilas del Zulia",
-      "Caribes de Anzoátegui",
-      "Sabios del Vargas"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0060"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0015 y F0016 listan Cervecería Caracas, Magallanes, Vargas y Venezuela; Tigres, Águilas y Caribes no están entre los cuatro.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0038",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Qué temporada de la LVBP fue cancelada por el paro general nacional?",
-    "opciones": [
-      "2003-04",
-      "2000-01",
-      "1998-99",
-      "2002-03"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0050",
-      "H0042",
-      "H0008",
-      "H0044"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0001 y F0002 ('2002–03 season cancelled due to a nationwide general strike'); 2003-04, 2000-01 y 1998-99 tuvieron campeón (H0042, H0008, H0044).",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0039",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Con qué nombre fueron fundados los Leones del Caracas en 1942?",
-    "opciones": [
-      "Licoreros de Pampero",
-      "Cervecería Caracas",
-      "Industriales de Valencia",
-      "Petroleros de Cabimas"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0065",
-      "H0090",
-      "H0087",
-      "H0097"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0017 y F0018 ('founded as Cervecería Caracas in 1942'); Pampero, Industriales y Petroleros son antecesores de Tiburones, Águilas y Bravos.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
     "id": "P0040",
     "modo": "millonario",
     "nivel": 2,
@@ -801,158 +301,6 @@
     ],
     "estado": "publicado",
     "justificacion": "F0001 y F0002 (2016-17: Águilas 4-1 a Lara); campeón único, Caribes, Tigres y Leones son falsos.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0043",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿En qué temporada se mudó a la isla de Margarita la franquicia de los actuales Bravos de Margarita?",
-    "opciones": [
-      "1995-96",
-      "2007-08",
-      "2005-06",
-      "2010-11"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0099"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0039 ('In 2007-2008... moved to Margarita Island') y F0015 (temporada 2007-08); las otras temporadas son falsas.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0044",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Antes de qué temporada los Caribes de Oriente pasaron a llamarse Caribes de Anzoátegui?",
-    "opciones": [
-      "1997-98",
-      "2005-06",
-      "2010-11",
-      "2014-15"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0094"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0016 ('before the start of the 2005/2006 season') y F0035 (Caribes de Oriente 1991–2005); 1997-98, 2010-11 y 2014-15 son falsas.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0045",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Quién ganó el Premio \"Chico\" Carrasquel al Mánager del Año de la temporada 2024-25?",
-    "opciones": [
-      "José Moreno",
-      "Wilfredo Romero",
-      "Yadier Molina",
-      "Lipso Nava"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0119"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0062 y F0059 ('su segundo Premio Chico Carrasquel... al frente de las Águilas'); Moreno, Romero y Molina lo ganaron en otras temporadas.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0046",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Quién fue el campeón bate de la temporada 2024-25 de la LVBP?",
-    "opciones": [
-      "Gorkys Hernández",
-      "Gabriel Noriega",
-      "Freddy Fermín",
-      "Lorenzo Cedrola"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0152"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0102 ('campeón bate de la 2024-25, al acumular .395') y F0101; Hernández, Noriega y Fermín lo fueron en 2025-26, 2023-24 y 2022-23.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0047",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Quién ganó de forma unánime el Premio \"Carrao\" Bracho al Pitcher del Año de la temporada 2024-25?",
-    "opciones": [
-      "Ricardo Sánchez",
-      "Osmer Morales",
-      "Junior Guerra",
-      "Mario Sánchez"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0116"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0060 y F0061 ('primer lugar en las 55 papeletas'); Ricardo Sánchez, Morales y Mario Sánchez lo ganaron en 2025-26, 2023-24 y 2022-23.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0048",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿En qué año fueron fundados los Tigres de Aragua?",
-    "opciones": [
-      "1942",
-      "1969",
-      "1965",
-      "1991"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0077"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0022 ('Founded: October 15, 1965') y F0023 ('founded in 1965'); solo se usa el año, en el que coinciden; 1942, 1969 y 1991 son falsos.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0049",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿En qué localidad tienen su sede los Tiburones de La Guaira?",
-    "opciones": [
-      "Maracay",
-      "Valencia",
-      "Puerto La Cruz",
-      "Macuto"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0091"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0033 ('Location: Macuto, La Guaira') y F0034 ('City: Macuto, Vargas'); Maracay, Valencia y Puerto La Cruz son sedes de Tigres, Magallanes y Caribes.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0050",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Con qué equipo fue campeón bate Ramón Flores en la temporada 2021-22?",
-    "opciones": [
-      "Tigres de Aragua",
-      "Bravos de Margarita",
-      "Leones del Caracas",
-      "Águilas del Zulia"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0154"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0101 ('Ramón Flores de los Bravos de Margarita') y F0105 (título de bateo 2021-22); el título lo ganó con Bravos, no con los otros tres.",
     "revision": "master-validador F2 ronda 2"
   },
   {
@@ -1111,215 +459,6 @@
     "revision": "master-validador F2 ronda 2"
   },
   {
-    "id": "P0059",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿Quién ganó el Premio Luis Salazar al Regreso del Año de la temporada 2021-22?",
-    "opciones": [
-      "Hernán Pérez",
-      "Balbino Fuenmayor",
-      "Oswaldo Arcia",
-      "Junior Guerra"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0137"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0092 y F0093 (Regreso del Año con Caribes); Pérez, Arcia y Guerra lo ganaron en 2025-26, 2022-23 y 2024-25.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0060",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿Con cuántos jonrones fue el líder jonronero de la temporada 2025-26 de la LVBP?",
-    "opciones": [
-      "17",
-      "21",
-      "19",
-      "14"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0107"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0080 y F0087 ('líder jonronero del campeonato, con 17') y F0104; 21, 19 y 14 son falsos.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0061",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "En 2024-25 se igualó el récord de jonrones en una temporada de la LVBP, vigente desde 2013-14. ¿Cuál es esa marca?",
-    "opciones": [
-      "17",
-      "19",
-      "25",
-      "21"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0150"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0057, F0110 y F0111 ('igualó la marca de 21 cuadrangulares'); 17, 19 y 25 son falsos.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0062",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿Quién fue el primer jugador en ganar la Triple Corona de bateo de la LVBP, en la temporada 2013-14?",
-    "opciones": [
-      "Delmon Young",
-      "Alex Cabrera",
-      "Renato Núñez",
-      "Balbino Fuenmayor"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0196"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0137 ('el primer triple coronado de la liga') y F0136; al ser el primero, los otros tres no la ganaron antes que él ni en esa temporada.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0063",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿Qué lanzador de los Bravos de Margarita ganó la Triple Corona de pitcheo en la temporada 2023-24?",
-    "opciones": [
-      "Junior Guerra",
-      "Ricardo Sánchez",
-      "Osmer Morales",
-      "Mario Sánchez"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0200"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0142 y F0143 (7 victorias, 51 ponches, 2.26); Guerra y Ricardo Sánchez son de Magallanes y Mario Sánchez de Águilas.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0064",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿Quién ganó el Premio \"Chico\" Carrasquel al Mánager del Año de la temporada 2023-24?",
-    "opciones": [
-      "Lipso Nava",
-      "Wilfredo Romero",
-      "Yadier Molina",
-      "José Moreno"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0127"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0070, F0064 y F0071 nombran a Moreno (Bravos); Nava, Romero y Molina lo ganaron en 2024-25, 2021-22/2022-23 y 2025-26.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0065",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿Con qué promedio terminó el campeón bate de la temporada 2022-23 de la LVBP?",
-    "opciones": [
-      ".404",
-      ".430",
-      ".376",
-      ".395"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0132"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0075 y F0077 (promedio de .404); .430, .376 y .395 fueron los de 2020-21, 2023-24 y 2024-25.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0066",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿Quién fue el campeón bate de la temporada 2020-21 de la LVBP?",
-    "opciones": [
-      "Hernán Pérez",
-      "Jay Austin",
-      "Alí Castillo",
-      "Ramón Flores"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0147"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0101 y F0097 ('Pérez (.402) escoltó a Alí Castillo (.430)'); Pérez fue segundo y Austin y Flores fueron campeones bate en 2019-20 y 2021-22.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0067",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿Quién fue el Productor del Año de la temporada 2023-24 de la LVBP?",
-    "opciones": [
-      "José Rondón",
-      "Renato Núñez",
-      "Niuman Romero",
-      "Hernán Pérez"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0126"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0069 y F0064 ('Productor del Año: José Rondón'); Núñez, Romero y Pérez lo ganaron en 2024-25, 2021-22 y 2025-26.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0068",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "El juego más largo de la historia de la LVBP (Magallanes 6-4 Tigres, diciembre de 2019) se fue a 20 entradas. ¿Cuánto duró?",
-    "opciones": [
-      "6 horas y 15 minutos",
-      "7 horas y 20 minutos",
-      "9 horas y 5 minutos",
-      "8 horas y 8 minutos"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0199"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0140 ('un encuentro que duró 8 horas y 8 minutos') y F0139; las otras duraciones son falsas.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0069",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿En qué ciudad nacieron los Cardenales de Lara antes de establecerse en su sede actual?",
-    "opciones": [
-      "Carora",
-      "Acarigua",
-      "Cabimas",
-      "Valencia"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0082"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0027 ('The team was based in Carora, Lara') y F0028 ('como Cardenales de Carora'); las otras tres ciudades no son el origen de Lara.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
     "id": "P0070",
     "modo": "millonario",
     "nivel": 3,
@@ -1355,182 +494,6 @@
     ],
     "estado": "publicado",
     "justificacion": "F0003 y F0004 ('aplastar el lunes por 14-6'); 9-0, 6-4 y 21-9 son falsos para ese juego.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0072",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Cuántos hits suma Víctor Davalillo, líder de imparables de por vida en la LVBP?",
-    "opciones": [
-      "1.505",
-      "1.380",
-      "1.612",
-      "1.247"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0163"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0114 ('Hits: Víctor Davalillo (1.505)'), F0133 y F0113; las otras cifras son falsas.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0073",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Quién lanzó el primer juego sin hit ni carrera de la LVBP, el 8 de diciembre de 1955?",
-    "opciones": [
-      "Luis Tiant",
-      "Lenny Yochim",
-      "Urbano Lugo (padre)",
-      "Anthony Lerew"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0185",
-      "H0188",
-      "H0186",
-      "H0189"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0121 y F0132 ('el primer juego sin hits ni carreras'); Tiant (1971), Lugo (1973) y Lerew (2010) lanzaron los suyos después.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0074",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Quién fue el primer venezolano en lanzar un juego sin hit ni carrera en la LVBP, el 6 de enero de 1973?",
-    "opciones": [
-      "Urbano Lugo (padre)",
-      "Lenny Yochim",
-      "Abdiel Saldaña",
-      "Dedgar Jiménez"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0186",
-      "H0185",
-      "H0190"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0121 y F0122 ('el primer venezolano en propinar un no hit no run'); Yochim es estadounidense (H0185) y Saldaña y Jiménez lanzaron el combinado de 2024 (H0190).",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0075",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Con qué equipo lanzó Anthony Lerew su juego sin hit ni carrera del 21 de noviembre de 2010?",
-    "opciones": [
-      "Tigres de Aragua",
-      "Navegantes del Magallanes",
-      "Caribes de Anzoátegui",
-      "Cardenales de Lara"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0189"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0117, F0118 y F0119 (Magallanes ante Leones en el José Bernardo Pérez); Tigres, Caribes y Lara no jugaron ese partido.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0076",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "El 9 de noviembre de 2024, los Bravos de Margarita lanzaron un juego combinado sin hit ni carrera. ¿Ante qué equipo?",
-    "opciones": [
-      "Leones del Caracas",
-      "Navegantes del Magallanes",
-      "Caribes de Anzoátegui",
-      "Tiburones de La Guaira"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0190"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0115 ('derrotaron el sábado 3-0 a los Tiburones de La Guaira') y F0120; el rival fue solo La Guaira.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0077",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Quién decidió con jonrón en el inning 20 el juego más largo de la historia de la LVBP, en diciembre de 2019?",
-    "opciones": [
-      "Delmon Young",
-      "Renato Núñez",
-      "Raúl Navarro",
-      "Luisangel Acuña"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0199"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0139 y F0140/F0141 (jonrón de Navarro en el 20, Magallanes 6-4 Tigres); el autor fue uno solo.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0078",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "Antes de mudarse a Maracaibo, ¿con qué nombre jugó en 1968-69 la franquicia de las Águilas del Zulia?",
-    "opciones": [
-      "Petroleros de Cabimas",
-      "Pastora de Occidente",
-      "Llaneros de Acarigua",
-      "Licoreros de Pampero"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0087"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0031 y F0030 ('renamed Llaneros de Acarigua for the 1968–69 season'); los otros tres son nombres de las franquicias de Bravos y Tiburones.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0079",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿La venta de la franquicia de qué equipo dio origen a los Tiburones de La Guaira para la temporada 1962-63?",
-    "opciones": [
-      "Licoreros de Pampero",
-      "Industriales de Valencia",
-      "Sabios del Vargas",
-      "Cervecería Caracas"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0089"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0015 ('Pampero vende su franquicia para la temporada 1962-63 surgiendo los Tiburones') y F0034; las otras tres no son antecesoras de Tiburones.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0080",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿En qué temporada se mudó el Magallanes de Caracas a su sede actual?",
-    "opciones": [
-      "1955-56",
-      "1962-63",
-      "1969-70",
-      "1991-92"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0072"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0019 ('relocated to Valencia in 1969') y F0016 (temporada 1969/1970); las otras temporadas son falsas.",
     "revision": "master-validador F2 ronda 2"
   },
   {
@@ -1591,120 +554,6 @@
     "revision": "master-validador F2 ronda 2"
   },
   {
-    "id": "P0084",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Quién ganó el Premio Víctor Davalillo al Jugador Más Valioso de la temporada 2018-19?",
-    "opciones": [
-      "Alex Cabrera",
-      "Hernán Pérez",
-      "Delmon Young",
-      "Freddy Fermín"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0148"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0108 y F0109 ('anunciado este martes como Jugador Más Valioso'); ganador único; Pérez y Fermín fueron JMV en 2020-21 y 2022-23, y Cabrera no lo fue esa temporada.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0085",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Quién fue el Cerrador del Año de la temporada 2023-24 de la LVBP?",
-    "opciones": [
-      "Silvino Bracho",
-      "Anthony Castro",
-      "Miguel Socolovich",
-      "Anthony Vizcaya"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0128"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0068 ('se llevó los honores como Cerrador del Año') y F0064 ('Cerrador del Año: Anthony Vizcaya'); Bracho y Castro lo ganaron en 2024-25 y 2022-23, y Socolovich fue Set Up del Año.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0086",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿Cuántos juegos disputó Robert Pérez en la LVBP, récord de la liga?",
-    "opciones": [
-      "1.300",
-      "1.180",
-      "1.420",
-      "1.550"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0198"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0114 ('Juegos Jugados: Robert Pérez (1.300)'), F0138 y F0113; las otras cifras son falsas.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0087",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿Qué número ocupó en la historia de la LVBP el juego combinado sin hit ni carrera de los Bravos de Margarita del 9 de noviembre de 2024?",
-    "opciones": [
-      "14.º",
-      "20.º",
-      "23.º",
-      "17.º"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0191"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0120 ('el 17° en la LVBP') y F0115 (MLB.com, 'el 17mo'); 14, 20 y 23 son falsos.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0088",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿En qué fecha comenzó la primera temporada de la LVBP?",
-    "opciones": [
-      "6 de enero de 1946",
-      "20 de octubre de 1946",
-      "3 de noviembre de 1945",
-      "12 de enero de 1946"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0061"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0016 ('The first season began on January 12, 1946') y F0015; las otras fechas son falsas.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0089",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿Con qué nombre jugó desde la temporada 1995-96 la franquicia de los actuales Bravos de Margarita?",
-    "opciones": [
-      "Caribes de Oriente",
-      "Llaneros de Acarigua",
-      "Pastora de Occidente",
-      "Licoreros de Pampero"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0098"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0015 ('cambia su nombre por Pastora de Occidente') y F0039; los otros tres son nombres de Caribes, Águilas y Tiburones (se omite Pastora de los Llanos, de una sola fuente).",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
     "id": "P0090",
     "modo": "millonario",
     "nivel": 5,
@@ -1740,25 +589,6 @@
     ],
     "estado": "publicado",
     "justificacion": "F0001 ('2005/2006: Carlos Subero') y F0002; Hudgens y Alguacil dirigieron a Leones en 2009-10 y 2022-23, y Bailey dirigió al rival Tigres.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0092",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿Para qué equipo lanzó Luis Tiant su juego sin hit ni carrera del 14 de noviembre de 1971?",
-    "opciones": [
-      "Navegantes del Magallanes",
-      "Tiburones de La Guaira",
-      "Tigres de Aragua",
-      "Cardenales de Lara"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0188"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0124 ('Tiant no-hit Caracas') y F0120 ('Luis Tiant (LG) | 14-11-1971 | La Guaira vs Caracas'); lanzó para La Guaira, no para los otros tres.",
     "revision": "master-validador F2 ronda 2"
   },
   {
@@ -1816,101 +646,6 @@
     ],
     "estado": "publicado",
     "justificacion": "F0001 y F0002 (2011-12: Tigres 4-2 a Tiburones de La Guaira); el rival de la final fue solo La Guaira.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0096",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿Con qué promedio fue campeón bate Jay Austin, de los Tigres, en la temporada 2019-20?",
-    "opciones": [
-      ".374",
-      ".404",
-      ".416",
-      ".392"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0155"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0106 ('promedio de .392') y F0101 ('de 102-40 para .392'); .374, .404 y .416 son promedios de otros campeones bate.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0097",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿Quién ganó el Pitcher del Año de la temporada 2020-21 de la LVBP?",
-    "opciones": [
-      "Jackson Stephens",
-      "Erick Leal",
-      "Mario Sánchez",
-      "Junior Guerra"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0144"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0099 y F0098 ('Pitcher del año, otorgado al derecho Erick Leal'); Stephens, Mario Sánchez y Guerra lo ganaron en 2021-22, 2022-23 y 2024-25.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0098",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿Quién fue el Productor del Año de la temporada 2021-22 de la LVBP?",
-    "opciones": [
-      "Niuman Romero",
-      "José Rondón",
-      "Renato Núñez",
-      "Delmon Young"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0141"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0095 y F0096 ('el capitán de Caribes de Anzoátegui, Niuman Romero, se llevó los honores como Productor del Año'); premio único, los otros tres no lo ganaron esa temporada.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0099",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "En una etapa de su historia, el Magallanes desapareció de la LVBP. ¿Qué equipo ocupó su lugar en la liga?",
-    "opciones": [
-      "Patriotas de Venezuela",
-      "Industriales de Valencia",
-      "Oriente",
-      "Petroleros de Cabimas"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0074"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0020 ('renaming them Oriente') y F0015 ('su lugar lo ocupó los Indios de Oriente'); Patriotas, Industriales y Petroleros son antecesores de Tiburones, Águilas y Bravos.",
-    "revision": "master-validador F2 ronda 2"
-  },
-  {
-    "id": "P0100",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿Quién fue el Set Up del Año de la temporada 2022-23 de la LVBP?",
-    "opciones": [
-      "Miguel Socolovich",
-      "Dedgar Jiménez",
-      "Anthony Castro",
-      "Yapson Gómez"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0161"
-    ],
-    "estado": "publicado",
-    "justificacion": "F0073 ('Set up del año: Yapsón Gómez') y F0074 (35 puntos); Socolovich y Jiménez lo ganaron en 2023-24 y 2024-25, y Castro fue Cerrador del Año 2022-23.",
     "revision": "master-validador F2 ronda 2"
   },
   {
@@ -2315,46 +1050,6 @@
     "estado": "publicado"
   },
   {
-    "id": "P0121",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿Cómo se llama el territorio fair que queda fuera del cuadro?",
-    "opciones": [
-      "El jardín",
-      "La caja de bateo",
-      "El bullpen",
-      "El dugout"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0692",
-      "H0723"
-    ],
-    "justificacion": "H0692 y H0723: es el jardín (outfield); bullpen, dugout y caja de bateo son otras áreas.",
-    "origen": "a:A021",
-    "estado": "verificado"
-  },
-  {
-    "id": "P0122",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿Cómo se llama el área donde los lanzadores calientan antes de entrar a un juego?",
-    "opciones": [
-      "El home",
-      "La caja de bateo",
-      "El bullpen",
-      "El jardín central"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0725",
-      "H0726"
-    ],
-    "justificacion": "H0725 y H0726: es el bullpen; caja de bateo, jardín central y home son otros sitios.",
-    "origen": "a:A022",
-    "estado": "verificado"
-  },
-  {
     "id": "P0123",
     "modo": "millonario",
     "nivel": 1,
@@ -2433,26 +1128,6 @@
     "origen": "a:A026",
     "estado": "publicado",
     "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0127",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿Qué es un doble play?",
-    "opciones": [
-      "Una jugada en la que dos corredores llegan a segunda",
-      "Una jugada en la que dos jugadores ofensivos son puestos out",
-      "Una jugada en la que se anotan dos carreras",
-      "Una jugada en la que el bateador pega dos hits seguidos"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0652",
-      "H0743"
-    ],
-    "justificacion": "H0652 y H0743: son dos outs a jugadores ofensivos en la misma jugada; las otras opciones describen otras cosas.",
-    "origen": "a:A027",
-    "estado": "verificado"
   },
   {
     "id": "P0128",
@@ -2596,25 +1271,6 @@
     "estado": "publicado"
   },
   {
-    "id": "P0135",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿Para qué se reserva específicamente a un cerrador?",
-    "opciones": [
-      "Para batear de emergente",
-      "Para jugar de receptor",
-      "Para lanzar la primera entrada",
-      "Para lanzar la última entrada"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0767"
-    ],
-    "justificacion": "H0767: el cerrador es un relevista reservado para la última entrada.",
-    "origen": "a:A035",
-    "estado": "verificado"
-  },
-  {
     "id": "P0136",
     "modo": "millonario",
     "nivel": 1,
@@ -2633,26 +1289,6 @@
     "justificacion": "H0694 y H0769: el primero es el leadoff; el cleanup es el cuarto (H0695).",
     "origen": "a:A036",
     "estado": "publicado"
-  },
-  {
-    "id": "P0137",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿Qué lugar ocupa en el orden al bate el cuarto bate (cleanup)?",
-    "opciones": [
-      "El segundo",
-      "El noveno",
-      "El cuarto",
-      "El primero"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0695",
-      "H0770"
-    ],
-    "justificacion": "H0695 y H0770: el cleanup es el cuarto bateador.",
-    "origen": "a:A037",
-    "estado": "verificado"
   },
   {
     "id": "P0138",
@@ -2694,26 +1330,6 @@
     "revision": "master-validador v1.4"
   },
   {
-    "id": "P0140",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿A qué base llega con seguridad el bateador que conecta un doble?",
-    "opciones": [
-      "A la primera base",
-      "Al home",
-      "A la tercera base",
-      "A la segunda base"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0668",
-      "H0787"
-    ],
-    "justificacion": "H0668 y H0787: el doble lleva a segunda.",
-    "origen": "a:A040",
-    "estado": "verificado"
-  },
-  {
     "id": "P0141",
     "modo": "millonario",
     "nivel": 1,
@@ -2732,26 +1348,6 @@
     "origen": "a:A041",
     "estado": "publicado",
     "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0142",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿Qué es un balk?",
-    "opciones": [
-      "Un out por toque a un corredor",
-      "Una acción ilegal del pitcher cuando hay corredores en base",
-      "Un lanzamiento que el bateador deja pasar",
-      "Una bola bateada fuera de las líneas"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0646",
-      "H0864"
-    ],
-    "justificacion": "H0646 y H0864: el balk es una acción ilegal del pitcher con corredores; las otras opciones son bola, foul y out por toque.",
-    "origen": "a:A042",
-    "estado": "verificado"
   },
   {
     "id": "P0143",
@@ -2815,26 +1411,6 @@
     "revision": "master-validador v1.4"
   },
   {
-    "id": "P0146",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿Cuándo se le anota un error a un fildeador?",
-    "opciones": [
-      "Cuando toca a un corredor con la bola",
-      "Cuando atrapa un elevado",
-      "Cuando conecta un doble play",
-      "Cuando, a juicio del anotador oficial, falla en convertir un out"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0670",
-      "H0855"
-    ],
-    "justificacion": "H0670 y H0855: el error es una falla a juicio del anotador; atrapar, tocar a un corredor y hacer doble play son jugadas correctas.",
-    "origen": "a:A046",
-    "estado": "verificado"
-  },
-  {
     "id": "P0147",
     "modo": "millonario",
     "nivel": 1,
@@ -2853,26 +1429,6 @@
     "origen": "a:A047",
     "estado": "publicado",
     "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0148",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "Si el juego está empatado tras las entradas reglamentarias, ¿qué ocurre?",
-    "opciones": [
-      "Gana el equipo con más hits",
-      "Gana el equipo local automáticamente",
-      "Se juegan entradas extra hasta que un equipo quede adelante",
-      "Se declara empate y termina el juego"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0624",
-      "H0846"
-    ],
-    "justificacion": "H0624 y H0846: se juegan innings adicionales hasta que alguien quede adelante al final de una entrada.",
-    "origen": "a:A048",
-    "estado": "verificado"
   },
   {
     "id": "P0149",
@@ -2936,25 +1492,6 @@
     "revision": "master-validador v1.4"
   },
   {
-    "id": "P0152",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿Cómo se llama la bola que el bateador pega por el suelo hacia un fildeador?",
-    "opciones": [
-      "Rodado",
-      "Línea",
-      "Elevado",
-      "Foul"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0696"
-    ],
-    "justificacion": "H0696: es un rodado; el elevado va en arco y el de línea casi recto, y el foul depende del territorio.",
-    "origen": "a:A052",
-    "estado": "verificado"
-  },
-  {
     "id": "P0153",
     "modo": "millonario",
     "nivel": 1,
@@ -2993,25 +1530,6 @@
     "origen": "a:A054",
     "estado": "publicado",
     "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0155",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿De qué material es el bate de béisbol?",
-    "opciones": [
-      "De goma",
-      "De madera o metal",
-      "De cristal",
-      "De cuero"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0735"
-    ],
-    "justificacion": "H0735: es un garrote liso de madera o metal.",
-    "origen": "a:A055",
-    "estado": "verificado"
   },
   {
     "id": "P0156",
@@ -3537,26 +2055,6 @@
     "revision": "master-validador v1.4"
   },
   {
-    "id": "P0182",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Qué es un hit?",
-    "opciones": [
-      "Cuando el bateador batea foul",
-      "Cuando el bateador recibe cuatro bolas",
-      "Cuando el bateador es ponchado",
-      "Cuando el bateador golpea la bola a territorio fair y llega a base sin error ni jugada de selección"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0666",
-      "H0786"
-    ],
-    "justificacion": "H0666 y H0786: hit es golpear a fair y llegar a base sin error; boleto, ponche y foul no son hits.",
-    "origen": "a:A082",
-    "estado": "verificado"
-  },
-  {
     "id": "P0183",
     "modo": "millonario",
     "nivel": 2,
@@ -3613,25 +2111,6 @@
     "origen": "a:A085",
     "estado": "publicado",
     "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0186",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Qué jugadas manejan en general los jugadores del cuadro (infielders)?",
-    "opciones": [
-      "Las que implican tocar una base o a un corredor",
-      "Las de los lanzamientos desde el bullpen",
-      "Solo las del jardín central",
-      "Las que ocurren detrás de la cerca"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0717"
-    ],
-    "justificacion": "H0717: los infielders manejan jugadas de tocar base o corredor; las otras opciones no.",
-    "origen": "a:A086",
-    "estado": "verificado"
   },
   {
     "id": "P0187",
@@ -3854,46 +2333,6 @@
     "revision": "master-validador v1.4"
   },
   {
-    "id": "P0198",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Qué es el orden al bate?",
-    "opciones": [
-      "La secuencia en que los miembros de la ofensiva toman su turno contra el pitcher",
-      "El orden de las posiciones por número",
-      "La secuencia de entradas del juego",
-      "La lista de lanzamientos del pitcher"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0693",
-      "H0768"
-    ],
-    "justificacion": "H0693 y H0768: es la secuencia de turnos al bate; las demás opciones son otras cosas.",
-    "origen": "a:A098",
-    "estado": "verificado"
-  },
-  {
-    "id": "P0199",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Qué es el cuadro (infield)?",
-    "opciones": [
-      "El área dentro del cuadrado formado por las bases",
-      "El territorio fair fuera de las bases",
-      "El área de calentamiento de los lanzadores",
-      "El espacio detrás de la cerca"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0722",
-      "H0719"
-    ],
-    "justificacion": "H0722 y H0719: el cuadro es el área dentro del cuadrado de bases; el outfield es el territorio fuera (H0723).",
-    "origen": "a:A099",
-    "estado": "verificado"
-  },
-  {
     "id": "P0200",
     "modo": "millonario",
     "nivel": 2,
@@ -4056,26 +2495,6 @@
     "revision": "Master (revision-master-preguntas): opción 'Medio entrada' -> 'Media entrada' (concordancia)."
   },
   {
-    "id": "P0208",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Qué recibe el pitcher cuando es el pitcher de récord al momento en que su equipo toma la ventaja para siempre?",
-    "opciones": [
-      "La derrota",
-      "Una blanqueada",
-      "El salvado",
-      "La victoria"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0807",
-      "H0682"
-    ],
-    "justificacion": "H0807 y H0682: recibe la victoria; derrota es del rival, salvado no coincide y la blanqueada es otra cosa.",
-    "origen": "a:A108",
-    "estado": "verificado"
-  },
-  {
     "id": "P0209",
     "modo": "millonario",
     "nivel": 2,
@@ -4137,25 +2556,6 @@
     "revision": "master-validador v1.4"
   },
   {
-    "id": "P0212",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Cómo se llama la bola que sale volando por encima del límite de fondo de la zona de juego?",
-    "opciones": [
-      "Foul",
-      "Cuadrangular",
-      "Sencillo",
-      "Toque de bola"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0761"
-    ],
-    "justificacion": "H0761: eso es un cuadrangular (jonrón); foul, sencillo y toque son otras jugadas.",
-    "origen": "a:A112",
-    "estado": "verificado"
-  },
-  {
     "id": "P0213",
     "modo": "millonario",
     "nivel": 2,
@@ -4195,25 +2595,6 @@
     "origen": "a:A114",
     "estado": "publicado",
     "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0215",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Cómo se llama la zona básica de juego, formada por un cuadrado?",
-    "opciones": [
-      "Caja de bateo",
-      "Cuadro o diamante",
-      "Territorio foul",
-      "Bullpen"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0719"
-    ],
-    "justificacion": "H0719: la zona básica es el cuadro o diamante; las otras son áreas distintas.",
-    "origen": "a:A115",
-    "estado": "verificado"
   },
   {
     "id": "P0216",
@@ -4276,26 +2657,6 @@
     "revision": "master-validador v1.4"
   },
   {
-    "id": "P0219",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿Qué hace la regla del infield fly con ciertos elevados?",
-    "opciones": [
-      "Los declara foul",
-      "Los trata como si hubieran sido atrapados",
-      "Los convierte en jonrón",
-      "Los anula como lanzamiento"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0688"
-    ],
-    "justificacion": "H0688: trata ciertos elevados como atrapados; no los hace foul, jonrón ni los anula.",
-    "origen": "a:A119",
-    "estado": "cuarentena",
-    "revision": "Master (revision-master-preguntas): RETIRADA. La respuesta (se tratan como atrapados) no está en el hecho citado H0688, que solo dice cuándo aplica la regla (menos de dos outs y jugada de fuerza en tercera). Falta hecho que respalde el efecto (bateador out) o cambiar la pregunta a las condiciones de aplicación."
-  },
-  {
     "id": "P0220",
     "modo": "millonario",
     "nivel": 3,
@@ -4339,7 +2700,7 @@
   {
     "id": "P0222",
     "modo": "millonario",
-    "nivel": 3,
+    "nivel": 4,
     "enunciado": "¿Qué cuenta en el porcentaje de embasado (OBP)?",
     "opciones": [
       "Solo los jonrones",
@@ -4355,12 +2716,12 @@
     "justificacion": "H0826 y H0827: cuentan hits, bases por bolas y pelotazos; errores y jugadas de selección no cuentan.",
     "origen": "a:A122",
     "estado": "publicado",
-    "revision": "master-validador v1.4"
+    "revision": "master-validador v1.4 · promovida a nivel 4 (regla/sabermetría técnica) para Round Robin"
   },
   {
     "id": "P0223",
     "modo": "millonario",
-    "nivel": 3,
+    "nivel": 4,
     "enunciado": "¿Qué NO cuenta en el porcentaje de embasado (OBP)?",
     "opciones": [
       "Los pelotazos",
@@ -4376,12 +2737,12 @@
     "justificacion": "H0827: los errores no cuentan; hits, bases por bolas y pelotazos sí (H0826).",
     "origen": "a:A123",
     "estado": "publicado",
-    "revision": "master-validador v1.4"
+    "revision": "master-validador v1.4 · promovida a nivel 4 (regla/sabermetría técnica) para Round Robin"
   },
   {
     "id": "P0224",
     "modo": "millonario",
-    "nivel": 3,
+    "nivel": 4,
     "enunciado": "¿Cómo se calcula el slugging?",
     "opciones": [
       "Carreras impulsadas entre juegos jugados",
@@ -4397,12 +2758,12 @@
     "justificacion": "H0829: usa los multiplicadores 1-2-3-4 entre turnos al bate; las otras fórmulas son falsas.",
     "origen": "a:A124",
     "estado": "publicado",
-    "revision": "master-validador v1.4"
+    "revision": "master-validador v1.4 · promovida a nivel 4 (regla/sabermetría técnica) para Round Robin"
   },
   {
     "id": "P0225",
     "modo": "millonario",
-    "nivel": 3,
+    "nivel": 4,
     "enunciado": "¿Cómo se calcula el WHIP de un pitcher?",
     "opciones": [
       "Bases por bolas más hits, dividido entre innings lanzados",
@@ -4418,12 +2779,12 @@
     "justificacion": "H0816: es BB + hits entre innings lanzados; la segunda opción es la efectividad (H0812).",
     "origen": "a:A125",
     "estado": "publicado",
-    "revision": "master-validador v1.4"
+    "revision": "master-validador v1.4 · promovida a nivel 4 (regla/sabermetría técnica) para Round Robin"
   },
   {
     "id": "P0226",
     "modo": "millonario",
-    "nivel": 3,
+    "nivel": 4,
     "enunciado": "¿Qué NO cuenta en el WHIP de un pitcher?",
     "opciones": [
       "Los innings lanzados",
@@ -4439,7 +2800,7 @@
     "justificacion": "H0818: pelotazos, errores y selección no cuentan; hits, boletos e innings sí (H0816).",
     "origen": "a:A126",
     "estado": "publicado",
-    "revision": "master-validador v1.4"
+    "revision": "master-validador v1.4 · promovida a nivel 4 (regla/sabermetría técnica) para Round Robin"
   },
   {
     "id": "P0227",
@@ -4564,7 +2925,7 @@
   {
     "id": "P0233",
     "modo": "millonario",
-    "nivel": 3,
+    "nivel": 4,
     "enunciado": "¿En cuál situación NO recibe impulsada el bateador?",
     "opciones": [
       "Cuando la carrera anota por un error o por un doble play",
@@ -4582,7 +2943,7 @@
     "justificacion": "H0794: no hay impulsada si anota por error o doble play; el jonrón, el boleto con bases llenas y el out que produce carrera sí la dan.",
     "origen": "a:A133",
     "estado": "publicado",
-    "revision": "master-validador v1.4"
+    "revision": "master-validador v1.4 · promovida a nivel 4 (regla/sabermetría técnica) para Round Robin"
   },
   {
     "id": "P0234",
@@ -4627,7 +2988,7 @@
   {
     "id": "P0236",
     "modo": "millonario",
-    "nivel": 3,
+    "nivel": 4,
     "enunciado": "¿Cómo cuenta una base intencional para los récords?",
     "opciones": [
       "Como un hit",
@@ -4642,7 +3003,7 @@
     "justificacion": "H0799: cuenta como una base por bolas normal.",
     "origen": "a:A136",
     "estado": "publicado",
-    "revision": "master-validador v1.4"
+    "revision": "master-validador v1.4 · promovida a nivel 4 (regla/sabermetría técnica) para Round Robin"
   },
   {
     "id": "P0237",
@@ -4667,7 +3028,7 @@
   {
     "id": "P0238",
     "modo": "millonario",
-    "nivel": 3,
+    "nivel": 4,
     "enunciado": "Si un pitcher sale con corredores en base, ¿a quién se le cargan las carreras limpias que anoten esos corredores?",
     "opciones": [
       "Al relevista que entra",
@@ -4682,7 +3043,7 @@
     "justificacion": "H0815: se le cargan al pitcher que salió, no al relevista ni a otro.",
     "origen": "a:A138",
     "estado": "publicado",
-    "revision": "master-validador v1.4"
+    "revision": "master-validador v1.4 · promovida a nivel 4 (regla/sabermetría técnica) para Round Robin"
   },
   {
     "id": "P0239",
@@ -4744,26 +3105,6 @@
     "origen": "a:A141",
     "estado": "publicado",
     "revision": "Master (revision-master-preguntas): enunciado '¿Quién lideró la codificación...?' (H0853: 'lideró la codificación') y nivel 3 -> 4."
-  },
-  {
-    "id": "P0242",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿Cuál fue el primer club de béisbol totalmente profesional, formado en 1869?",
-    "opciones": [
-      "Los Cachorros de Chicago",
-      "Los Yankees de Nueva York",
-      "Los Gigantes de Nueva York",
-      "Los Rojos de Cincinnati"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0854"
-    ],
-    "justificacion": "H0854: fue Cincinnati Red Stockings en 1869.",
-    "origen": "a:A142",
-    "estado": "verificado",
-    "revision": "Master (revision-master-preguntas): quitado '(Red Stockings)' de la respuesta y opción de Boston sustituida por 'Los Gigantes de Nueva York'."
   },
   {
     "id": "P0243",
@@ -4927,774 +3268,6 @@
     "revision": "master-validador v1.4"
   },
   {
-    "id": "P0251",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿A cuál pelotero se le apoda \"El Intocable\"?",
-    "opciones": [
-      "Carlos Zambrano",
-      "Francisco Rodríguez",
-      "Félix Hernández",
-      "Wilson Álvarez"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0419"
-    ],
-    "justificacion": "Correcta (Wilson Álvarez) según H0419: «Wilson Álvarez es apodado \"El Intocable\".» Zambrano es El Toro (H0446), Félix Hernández El Rey Félix (H0437) y Rodríguez K-Rod (H0440).",
-    "origen": "b:B001",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0252",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿En qué posición juega Freddy Fermín?",
-    "opciones": [
-      "Campocorto",
-      "Tercera base",
-      "Jardinero central",
-      "Receptor"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0527"
-    ],
-    "justificacion": "Correcta (Receptor) según H0527: «Freddy Fermín es receptor (cácher).» Fermín es receptor (cácher); campocorto es Concepción (H0285), tercera base Núñez (H0522) y jardinero central Odúbel Herrera (H0537).",
-    "origen": "b:B002",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0253",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿Cuál es el apodo de Balbino Fuenmayor?",
-    "opciones": [
-      "El Torito",
-      "El Hacha",
-      "El Látigo",
-      "Balbineitor"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0510"
-    ],
-    "justificacion": "Correcta (Balbineitor) según H0510: «Balbino Fuenmayor es apodado «Balbineitor».» El Hacha es José Castillo (H0484), El Torito Odúbel Herrera (H0539) y El Látigo Néstor Chávez (H0393).",
-    "origen": "b:B003",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0254",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿Qué premio de la LVBP ganó Yadier Molina en la temporada 2025-2026?",
-    "opciones": [
-      "Novato del Año",
-      "Pitcher del Año",
-      "Mánager del Año",
-      "Cerrador del Año"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0111",
-      "H0109",
-      "H0110"
-    ],
-    "justificacion": "Correcta (Mánager del Año) según H0111: «Yadier Molina, al frente de los Navegantes del Magallanes, ganó el Premio “Chico” Carrasquel al Mánager del Año de la temporada 2025-2026 de la LVBP.» El Pitcher del Año fue Ricardo Sánchez (H0109) y el Novato Jadher Areinamo (H0110).",
-    "origen": "b:B004",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0255",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿Con cuál apodo se conoce a Alex Cabrera?",
-    "opciones": [
-      "El Gato",
-      "El Samurái",
-      "El Toro",
-      "El Rey David"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0314"
-    ],
-    "justificacion": "Correcta (El Samurái) según H0314: «Alex Cabrera es apodado \"El Samurai\".» El Gato es Galarraga (H0233), El Toro Zambrano (H0446) y El Rey David Concepción (H0284).",
-    "origen": "b:B005",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0256",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿En qué estadio juegan como locales los Leones del Caracas desde la temporada 2023-24?",
-    "opciones": [
-      "Estadio Monumental Simón Bolívar",
-      "Estadio Antonio Herrera Gutiérrez",
-      "Estadio Luis Aparicio \"El Grande\"",
-      "Estadio José Bernardo Pérez"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0066"
-    ],
-    "justificacion": "Correcta (Estadio Monumental Simón Bolívar) según H0066: «Desde la temporada 2023-24 los Leones del Caracas juegan como locales en el Estadio Monumental Simón Bolívar.» Los otros estadios son de Magallanes (H0071), Cardenales (H0081) y Águilas (H0085).",
-    "origen": "b:B006",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0257",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿En qué ciudad nació Francisco \"K-Rod\" Rodríguez?",
-    "opciones": [
-      "Maracaibo",
-      "Valencia",
-      "Caracas",
-      "Maracay"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0441"
-    ],
-    "justificacion": "Correcta (Caracas) según H0441: «Francisco \"K-Rod\" Rodríguez nació en Caracas.» Nació en Caracas.",
-    "origen": "b:B007",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0258",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿En qué ciudad tienen su sede los Bravos de Margarita?",
-    "opciones": [
-      "Maracay",
-      "Puerto La Cruz",
-      "Porlamar",
-      "Macuto"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0096"
-    ],
-    "justificacion": "Correcta (Porlamar) según H0096: «Los Bravos de Margarita tienen su sede en Porlamar, en la isla de Margarita, y juegan en el Estadio Nueva Esparta.» Puerto La Cruz es sede de Caribes (H0093), Maracay de Tigres (H0076) y Macuto de Tiburones (H0091).",
-    "origen": "b:B008",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0259",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿En qué ciudad nació Ronald Acuña Jr.?",
-    "opciones": [
-      "Maracay",
-      "La Guaira",
-      "Valencia",
-      "Caracas"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0481"
-    ],
-    "justificacion": "Correcta (La Guaira) según H0481: «Ronald Acuña Jr. nació en La Guaira, Venezuela.» Nació en La Guaira y jugó con los Tiburones.",
-    "origen": "b:B009",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0260",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿Cuáles son los colores de los Leones del Caracas?",
-    "opciones": [
-      "Azul oscuro y dorado",
-      "Rojo y blanco",
-      "Naranja y azul marino",
-      "Azul y blanco"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0068",
-      "H0602",
-      "H0092"
-    ],
-    "justificacion": "Correcta (Azul oscuro y dorado) según H0068: «Los colores de los Leones del Caracas son el azul oscuro y el dorado (amarillo); en sus uniformes alternos también usan el negro.» Naranja y azul marino son de Caribes (H0602); azul y blanco de Tiburones (H0092).",
-    "origen": "b:B010",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0261",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Qué premio ganó Balbino Fuenmayor en la temporada 2025-2026 tras superar en la votación a Wilson García?",
-    "opciones": [
-      "Novato del Año",
-      "Mánager del Año",
-      "Jugador Más Valioso",
-      "Pitcher del Año"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0894",
-      "H0110",
-      "H0109",
-      "H0111"
-    ],
-    "justificacion": "Correcta (Jugador Más Valioso) según H0894: «Balbino Fuenmayor superó a Wilson García en la votación al Jugador Más Valioso de la LVBP 2025-2026, con 181 puntos.» Novato fue Areinamo, Pitcher Ricardo Sánchez y Mánager Yadier Molina.",
-    "origen": "b:B011",
-    "estado": "publicado",
-    "revision": "Master (revision-master-preguntas): nivel 1 -> 2 (detalle de votación JMV)."
-  },
-  {
-    "id": "P0262",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿Con cuál equipo jugó toda su carrera en la LVBP Johan Santana?",
-    "opciones": [
-      "Leones del Caracas",
-      "Navegantes del Magallanes",
-      "Tigres de Aragua",
-      "Tiburones de La Guaira"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0429"
-    ],
-    "justificacion": "Correcta (Navegantes del Magallanes) según H0429: «Johan Santana jugó toda su carrera en la LVBP con los Navegantes del Magallanes.» Todo su recorrido en la LVBP fue con Magallanes.",
-    "origen": "b:B012",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0263",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿Cómo se le llama a la afición de los Cardenales de Lara?",
-    "opciones": [
-      "Los bengalíes",
-      "El mar rojo",
-      "Los rapaces",
-      "La Tribu"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0084"
-    ],
-    "justificacion": "Correcta (El mar rojo) según H0084: «El color distintivo de los Cardenales de Lara es el rojo; a su afición se le llama \"el mar rojo\".» La Tribu es Caribes (H0102), los bengalíes Tigres (H0078) y los rapaces Águilas (H0101).",
-    "origen": "b:B013",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0264",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿En qué ciudad nació Miguel Cabrera?",
-    "opciones": [
-      "Caracas",
-      "Valencia",
-      "Maracay",
-      "Maracaibo"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0477"
-    ],
-    "justificacion": "Correcta (Maracay) según H0477: «Miguel Cabrera nació en Maracay, estado Aragua.» Nació en Maracay, estado Aragua.",
-    "origen": "b:B014",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0265",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿Con cuál apodo se conoce a Carlos Zambrano?",
-    "opciones": [
-      "El Rey Félix",
-      "K-Rod",
-      "El Intocable",
-      "El Toro"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0446"
-    ],
-    "justificacion": "Correcta (El Toro) según H0446: «Carlos Zambrano es apodado \"El Toro\".» K-Rod es Francisco Rodríguez (H0440), El Intocable Wilson Álvarez (H0419) y El Rey Félix Félix Hernández (H0437).",
-    "origen": "b:B015",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0266",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿En qué posición jugaba Andrés Galarraga?",
-    "opciones": [
-      "Receptor",
-      "Primera base",
-      "Jardinero central",
-      "Campocorto"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0235"
-    ],
-    "justificacion": "Correcta (Primera base) según H0235: «Andrés Galarraga fue primera base.» Fue primera base; campocorto es Guillén (H0298) y receptor Bo Díaz (H0254).",
-    "origen": "b:B016",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0267",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿En qué posición jugaba Oswaldo \"Ozzie\" Guillén?",
-    "opciones": [
-      "Campocorto",
-      "Receptor",
-      "Primera base",
-      "Lanzador"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0298"
-    ],
-    "justificacion": "Correcta (Campocorto) según H0298: «Oswaldo Guillén fue campocorto.» Los hechos lo ubican como campocorto; receptor es Bo Díaz (H0254) y primera base Galarraga (H0235).",
-    "origen": "b:B017",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0268",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿En qué ciudad nació Luis Aparicio?",
-    "opciones": [
-      "Maracaibo",
-      "Valencia",
-      "Maracay",
-      "Caracas"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0290"
-    ],
-    "justificacion": "Correcta (Maracaibo) según H0290: «Luis Aparicio nació en Maracaibo, estado Zulia.» Nació en Maracaibo, estado Zulia; las otras ciudades no son su lugar de nacimiento.",
-    "origen": "b:B018",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0269",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿Qué premio de la LVBP lleva el nombre de José \"Carrao\" Bracho?",
-    "opciones": [
-      "Mánager del Año",
-      "Regreso del Año",
-      "Jugador Más Valioso",
-      "Pitcher del Año"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0123",
-      "H0106",
-      "H0111",
-      "H0112"
-    ],
-    "justificacion": "Correcta (Pitcher del Año) según H0123: «Osmer Morales, de Bravos de Margarita, ganó el Premio “Carrao” Bracho al Pitcher del Año de la temporada 2023-2024 de la LVBP.» El JMV es el Premio Víctor Davalillo, el Mánager el \"Chico\" Carrasquel y el Regreso el Luis Salazar.",
-    "origen": "b:B019",
-    "estado": "verificado",
-    "revision": "Master (revision-master-preguntas): nivel 1 -> 3 (premio asociado a un nombre histórico)."
-  },
-  {
-    "id": "P0270",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿Cuál es el apodo de Félix Hernández?",
-    "opciones": [
-      "El Rey Félix",
-      "El Intocable",
-      "El Hombre Historia",
-      "El Látigo"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0437"
-    ],
-    "justificacion": "Correcta (El Rey Félix) según H0437: «Félix Hernández es apodado \"El Rey Félix\".» El Hombre Historia es Robert Pérez (H0224), El Intocable Wilson Álvarez (H0419) y El Látigo Néstor Chávez (H0393).",
-    "origen": "b:B020",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0271",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Quién ganó el premio Pitcher del Año de la temporada 1991-92?",
-    "opciones": [
-      "Omar Daal",
-      "Ubaldo Heredia",
-      "Wilson Álvarez",
-      "Juan Carlos Pulido"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0423",
-      "H0416",
-      "H0366",
-      "H0407"
-    ],
-    "justificacion": "Correcta (Wilson Álvarez) según H0423: «Wilson Álvarez, de las Águilas del Zulia, ganó el premio Pitcher del Año de la LVBP en la temporada 1991-92.» Daal ganó en 1995-96 y 1996-97, Heredia en 1985-86 y Pulido en 1993-94.",
-    "origen": "b:B021",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0272",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Cuál es el apodo del lanzador zurdo Juan Carlos Pulido?",
-    "opciones": [
-      "El Intocable",
-      "El Domador de Leones",
-      "El Látigo",
-      "El Toro"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0402",
-      "H0400"
-    ],
-    "justificacion": "Correcta (El Domador de Leones) según H0402: «Juan Carlos Pulido era apodado \"El Domador de Leones\".» El Intocable es Wilson Álvarez, El Toro Zambrano y El Látigo Chávez. H0400: Juan Carlos Pulido fue un lanzador zurdo.",
-    "origen": "b:B022",
-    "estado": "publicado",
-    "revision": "Master (revision-master-preguntas): añadido H0400 (Pulido fue lanzador zurdo; publicado) a los hechos citados."
-  },
-  {
-    "id": "P0273",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Cuál es el apodo de Víctor Davalillo?",
-    "opciones": [
-      "El Samurái",
-      "Vitico",
-      "Hurricane",
-      "El Gato"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0210"
-    ],
-    "justificacion": "Correcta (Vitico) según H0210: «Víctor Davalillo era apodado \"Vitico\".» El Gato es Galarraga, El Samurái Cabrera y Hurricane Gonzalo Márquez (H0263).",
-    "origen": "b:B023",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0274",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿En qué ciudad nació Alí Castillo, campeón bate de Águilas del Zulia?",
-    "opciones": [
-      "Valencia",
-      "Maracaibo",
-      "Caracas",
-      "Maracay"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0506",
-      "H0147"
-    ],
-    "justificacion": "Correcta (Maracaibo) según H0506: «Alí Castillo nació en Maracaibo, estado Zulia.» Nació en Maracaibo. H0147: Alí Castillo, de las Águilas del Zulia, fue campeón bate de la temporada 2020-2021.",
-    "origen": "b:B024",
-    "estado": "publicado",
-    "revision": "Master (revision-master-preguntas): añadido H0147 (Alí Castillo, campeón bate de Águilas del Zulia 2020-2021; publicado) a los hechos citados."
-  },
-  {
-    "id": "P0275",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "Hasta la temporada 2025-2026, ¿cuántas temporadas jugó Víctor Davalillo en la LVBP, récord para un bateador?",
-    "opciones": [
-      "30",
-      "20",
-      "35",
-      "25"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0164"
-    ],
-    "justificacion": "Correcta (30) según H0164: «Víctor Davalillo jugó 30 temporadas en la LVBP, récord para un bateador.» Jugó 30 temporadas.",
-    "origen": "b:B025",
-    "estado": "publicado",
-    "revision": "Master (revision-master-preguntas): antepuesto 'Hasta la temporada 2025-2026,' al enunciado (cifra de carrera/récord)."
-  },
-  {
-    "id": "P0276",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Quién fue el primer jugador en ganar la Triple Corona de bateo de la LVBP?",
-    "opciones": [
-      "Luis Sojo",
-      "Robert Pérez",
-      "Víctor Davalillo",
-      "Alex Cabrera"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0318"
-    ],
-    "justificacion": "Correcta (Alex Cabrera) según H0318: «Alex Cabrera fue el primer triple coronado de la LVBP, en la temporada 2013-14.» Fue Cabrera en la temporada 2013-14.",
-    "origen": "b:B026",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0277",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Con cuál apodo se conoce a Robert Pérez?",
-    "opciones": [
-      "El Rey David",
-      "El Hombre Historia",
-      "El Samurái",
-      "El Intocable"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0224"
-    ],
-    "justificacion": "Correcta (El Hombre Historia) según H0224: «Robert Pérez es apodado \"El Hombre Historia\".» Los otros apodos son de Concepción, Wilson Álvarez y Cabrera.",
-    "origen": "b:B027",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0278",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Cuál es el apodo de José Castillo?",
-    "opciones": [
-      "Pepito",
-      "Balbineitor",
-      "El Hacha",
-      "El Torito"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0484"
-    ],
-    "justificacion": "Correcta (El Hacha) según H0484: «José Castillo era apodado «El Hacha».» Balbineitor es Fuenmayor (H0510), El Torito Odúbel Herrera (H0539) y Pepito César Tovar (H0246).",
-    "origen": "b:B028",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0279",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿En qué ciudad nació Carlos Zambrano?",
-    "opciones": [
-      "Maracay",
-      "Valencia",
-      "Puerto Cabello",
-      "Caracas"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0447"
-    ],
-    "justificacion": "Correcta (Puerto Cabello) según H0447: «Carlos Zambrano nació en Puerto Cabello.» Nació en Puerto Cabello.",
-    "origen": "b:B029",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0280",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Cuál de estos lanzadores es zurdo?",
-    "opciones": [
-      "Johan Santana",
-      "Carlos Zambrano",
-      "Luis Peñalver",
-      "Francisco Rodríguez"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0431",
-      "H0448",
-      "H0444",
-      "H0342"
-    ],
-    "justificacion": "Correcta (Johan Santana) según H0431: «Johan Santana fue un lanzador zurdo.» Zambrano, Rodríguez y Peñalver son lanzadores derechos.",
-    "origen": "b:B030",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0281",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿En qué año fueron fundados los Cardenales de Lara?",
-    "opciones": [
-      "1969",
-      "1965",
-      "1917",
-      "1942"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0080"
-    ],
-    "justificacion": "Correcta (1942) según H0080: «Los Cardenales de Lara fueron fundados en 1942.» 1917 es el año de Magallanes (H0069), 1965 de Tigres (H0077) y 1969 de Águilas (H0086).",
-    "origen": "b:B031",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0282",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿En qué ciudad nació Félix Hernández?",
-    "opciones": [
-      "Maracaibo",
-      "Maracay",
-      "Caracas",
-      "Valencia"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0436"
-    ],
-    "justificacion": "Correcta (Valencia) según H0436: «Félix Hernández nació en Valencia.» Nació en Valencia.",
-    "origen": "b:B032",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0283",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Quién dirigió a los Caribes de Anzoátegui en la temporada 2025-2026?",
-    "opciones": [
-      "Henry Blanco",
-      "Oswaldo \"Ozzie\" Guillén",
-      "Asdrúbal Cabrera",
-      "Yadier Molina"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0885",
-      "H0005",
-      "H0011",
-      "H0016"
-    ],
-    "justificacion": "Correcta (Asdrúbal Cabrera) según H0885: «Asdrúbal Cabrera dirigió a los Caribes de Anzoátegui en la temporada 2025-2026 de la LVBP.» Molina dirigió a Magallanes, Blanco a Lara y Guillén a Tiburones.",
-    "origen": "b:B033",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0284",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿A cuál pelotero le retiraron el número 13 los Tigres de Aragua?",
-    "opciones": [
-      "Aurelio Monteagudo",
-      "Oswaldo Guillén",
-      "David Concepción",
-      "Luis Aparicio"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0288",
-      "H0295",
-      "H0378",
-      "H0291"
-    ],
-    "justificacion": "Correcta (David Concepción) según H0288: «Los Tigres de Aragua retiraron el número 13 de David Concepción.» Guillén jugó solo con Tiburones, Monteagudo no jugó con Tigres y Aparicio tampoco.",
-    "origen": "b:B034",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0285",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Cuál es el apodo de Odúbel Herrera?",
-    "opciones": [
-      "El Torito",
-      "El Látigo",
-      "Balbineitor",
-      "El Hacha"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0539"
-    ],
-    "justificacion": "Correcta (El Torito) según H0539: «Odúbel Herrera recibió de su padre el apodo «El Torito».» El Hacha es Castillo, Balbineitor Fuenmayor y El Látigo Néstor Chávez.",
-    "origen": "b:B035",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0286",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Qué premio de la LVBP lleva el nombre de Luis Salazar?",
-    "opciones": [
-      "Pitcher del Año",
-      "Jugador Más Valioso",
-      "Mánager del Año",
-      "Regreso del Año"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0112",
-      "H0123",
-      "H0111",
-      "H0106"
-    ],
-    "justificacion": "Correcta (Regreso del Año) según H0112: «Hernán Pérez, de Caribes de Anzoátegui, ganó el Premio Luis Salazar al Regreso del Año de la temporada 2025-2026 de la LVBP.» Los otros premios llevan los nombres de Bracho, Carrasquel y Davalillo.",
-    "origen": "b:B036",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0287",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "Hasta la temporada 2025-2026, ¿cuántos jonrones es el récord de la LVBP en una temporada?",
-    "opciones": [
-      "25",
-      "20",
-      "21",
-      "19"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0182",
-      "H0183"
-    ],
-    "justificacion": "Correcta (21) según H0182: «Alex Cabrera, con los Tiburones de La Guaira, impuso en la temporada 2013-14 el récord de jonrones en una temporada de la LVBP con 21, superando los 20 de Bo Díaz.» El récord de 21 lo impuso Cabrera y lo igualó Núñez; 20 era la marca anterior de Bo Díaz (H0184) y 19 los de Delmon Young en 2018-19 (H0149).",
-    "origen": "b:B037",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
     "id": "P0288",
     "modo": "millonario",
     "nivel": 2,
@@ -5713,147 +3286,6 @@
     "origen": "b:B038",
     "estado": "publicado",
     "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0289",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Con cuál apodo se conoce a David Concepción?",
-    "opciones": [
-      "Vitico",
-      "El Rey David",
-      "El Látigo",
-      "Pepito"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0284"
-    ],
-    "justificacion": "Correcta (El Rey David) según H0284: «David Concepción es apodado \"El Rey David\".» Vitico es Davalillo, Pepito Tovar y El Látigo Néstor Chávez.",
-    "origen": "b:B039",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0290",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿En qué posición jugaba Víctor Davalillo?",
-    "opciones": [
-      "Jardinero",
-      "Campocorto",
-      "Receptor",
-      "Lanzador"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0209"
-    ],
-    "justificacion": "Correcta (Jardinero) según H0209: «Víctor Davalillo fue jardinero en la LVBP.» Fue jardinero.",
-    "origen": "b:B040",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0291",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿En qué posición jugaba Luis Aparicio?",
-    "opciones": [
-      "Lanzador",
-      "Campocorto",
-      "Primera base",
-      "Receptor"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0289"
-    ],
-    "justificacion": "Correcta (Campocorto) según H0289: «Luis Aparicio fue campocorto.» Fue campocorto.",
-    "origen": "b:B041",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0292",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿A qué edad debutó Miguel Cabrera en la LVBP con los Tigres de Aragua?",
-    "opciones": [
-      "22 años",
-      "18 años",
-      "16 años",
-      "20 años"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0475"
-    ],
-    "justificacion": "Correcta (16 años) según H0475: «Miguel Cabrera debutó en la LVBP con los Tigres de Aragua en la temporada 1999-2000, cuando tenía 16 años.» Debutó en 1999-2000 con 16 años.",
-    "origen": "b:B042",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0293",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿En qué temporada ganó Odúbel Herrera el Jugador Más Valioso y el Novato del Año a la vez?",
-    "opciones": [
-      "2016-2017",
-      "2014-2015",
-      "2011-2012",
-      "2013-2014"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0536",
-      "H0535"
-    ],
-    "justificacion": "Correcta (2014-2015) según H0536: «Odúbel Herrera ganó el Novato del Año de la LVBP en la temporada 2014-2015, y fue Novato y JMV en la misma campaña.» Fue en 2014-15; en 2013-14 el JMV fue Alex Cabrera (H0315).",
-    "origen": "b:B043",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0294",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿En qué posición juega Balbino Fuenmayor?",
-    "opciones": [
-      "Receptor",
-      "Campocorto",
-      "Jardinero",
-      "Primera base"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0511"
-    ],
-    "justificacion": "Correcta (Primera base) según H0511: «Balbino Fuenmayor es primera base.» Es primera base.",
-    "origen": "b:B044",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0295",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿En qué mes concluyó la temporada 2025-2026 de la LVBP, algo que ocurría por primera vez?",
-    "opciones": [
-      "Febrero",
-      "Diciembre",
-      "Marzo",
-      "Enero"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0872"
-    ],
-    "justificacion": "Correcta (Febrero) según H0872: «La temporada 2025-2026 de la LVBP concluyó por primera vez en el mes de febrero.» Fue la primera vez que terminó en febrero.",
-    "origen": "b:B045",
-    "estado": "publicado",
-    "revision": "Master (revision-master-preguntas): enunciado reescrito: '¿En qué mes concluyó la temporada 2025-2026 de la LVBP, algo que ocurría por primera vez?'."
   },
   {
     "id": "P0296",
@@ -5880,409 +3312,6 @@
     "revision": "master-validador v1.4"
   },
   {
-    "id": "P0297",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿En qué posición jugaba Gonzalo Márquez?",
-    "opciones": [
-      "Primera base",
-      "Campocorto",
-      "Receptor",
-      "Lanzador"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0261"
-    ],
-    "justificacion": "Correcta (Primera base) según H0261: «Gonzalo Márquez fue primera base.» Fue primera base.",
-    "origen": "b:B047",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0298",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿En qué ciudad nació Andrés Galarraga?",
-    "opciones": [
-      "Valencia",
-      "Caracas",
-      "Maracaibo",
-      "Maracay"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0234"
-    ],
-    "justificacion": "Correcta (Caracas) según H0234: «Andrés Galarraga nació en Caracas.» Nació en Caracas.",
-    "origen": "b:B048",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0299",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Cuál es el apodo de Gonzalo Márquez?",
-    "opciones": [
-      "El Gato",
-      "El Látigo",
-      "El Hacha",
-      "Hurricane"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0263"
-    ],
-    "justificacion": "Correcta (Hurricane) según H0263: «Gonzalo Márquez recibió el apodo de \"Hurricane\".» Los otros apodos pertenecen a Galarraga, Néstor Chávez y José Castillo.",
-    "origen": "b:B049",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0300",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Cuál es el apodo de Néstor Chávez?",
-    "opciones": [
-      "Pepito",
-      "El Látigo",
-      "Hurricane",
-      "Vitico"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0393"
-    ],
-    "justificacion": "Correcta (El Látigo) según H0393: «Néstor Chávez era apodado \"El Látigo\".» Pepito es Tovar, Vitico Davalillo y Hurricane Márquez.",
-    "origen": "b:B050",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0301",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Con cuál apodo se conoce a César Tovar?",
-    "opciones": [
-      "Pepito",
-      "Vitico",
-      "El Rey David",
-      "El Gato"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0246"
-    ],
-    "justificacion": "Correcta (Pepito) según H0246: «César Tovar era apodado \"Pepito\".» Los otros apodos son de Davalillo, Galarraga y Concepción.",
-    "origen": "b:B051",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0302",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿A quién se le entrega el Premio Luis Sojo?",
-    "opciones": [
-      "Al Mánager del Año",
-      "Al Regreso del Año",
-      "Al campeón bate",
-      "Al Pitcher del Año"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0551",
-      "H0123",
-      "H0112",
-      "H0111"
-    ],
-    "justificacion": "Correcta (Al campeón bate) según H0551: «Lorenzo Cedrola ganó la segunda edición del Premio Luis Sojo al campeón bate de la LVBP (temporada 2024-25).» El Pitcher es el Carrao Bracho, el Regreso el Luis Salazar y el Mánager el Chico Carrasquel.",
-    "origen": "b:B052",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0303",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿En qué ciudad nació Luis Sojo?",
-    "opciones": [
-      "Caracas",
-      "Barquisimeto",
-      "Cumaná",
-      "Maracay"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0275"
-    ],
-    "justificacion": "Correcta (Caracas) según H0275: «Luis Sojo nació en Caracas.» Nació en Caracas.",
-    "origen": "b:B053",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0304",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Cuál es el apodo de Jesús Guzmán?",
-    "opciones": [
-      "Pepito",
-      "Vitico",
-      "Hurricane",
-      "Chucho"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0469"
-    ],
-    "justificacion": "Correcta (Chucho) según H0469: «Jesús Guzmán es apodado «Chucho».» Los otros apodos son de Márquez, Davalillo y Tovar.",
-    "origen": "b:B054",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0305",
-    "modo": "millonario",
-    "nivel": 2,
-    "enunciado": "¿Qué premio ganó Ricardo Sánchez, de Navegantes del Magallanes, en la temporada 2025-2026?",
-    "opciones": [
-      "Mánager del Año",
-      "Jugador Más Valioso",
-      "Pitcher del Año",
-      "Novato del Año"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0109",
-      "H0110",
-      "H0111",
-      "H0106"
-    ],
-    "justificacion": "Correcta (Pitcher del Año) según H0109: «Ricardo Sánchez, zurdo de los Navegantes del Magallanes, ganó el Premio “Carrao” Bracho al Pitcher del Año de la temporada 2025-2026 de la LVBP.» Novato fue Areinamo, Mánager Molina y JMV Fuenmayor.",
-    "origen": "b:B055",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0306",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿En qué ciudad nació Luis Peñalver?",
-    "opciones": [
-      "Barcelona",
-      "Cumaná",
-      "Caracas",
-      "Maracaibo"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0341",
-      "H0271"
-    ],
-    "justificacion": "Correcta (Cumaná) según H0341: «Luis Peñalver nació en Cumaná, estado Sucre.» Barcelona es la ciudad natal de Luis Salazar.",
-    "origen": "b:B056",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0307",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿Qué premio ganó Hernán Pérez, de Caribes de Anzoátegui, en la temporada 2025-2026?",
-    "opciones": [
-      "Novato del Año",
-      "Cerrador del Año",
-      "Regreso del Año",
-      "Pitcher del Año"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0112",
-      "H0110",
-      "H0109"
-    ],
-    "justificacion": "Correcta (Regreso del Año) según H0112: «Hernán Pérez, de Caribes de Anzoátegui, ganó el Premio Luis Salazar al Regreso del Año de la temporada 2025-2026 de la LVBP.» Novato fue Areinamo y Pitcher Ricardo Sánchez.",
-    "origen": "b:B057",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0308",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿Con qué promedio de bateo terminó su carrera en la LVBP Víctor Davalillo?",
-    "opciones": [
-      ".271",
-      ".288",
-      ".286",
-      ".325"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0216",
-      "H0250",
-      "H0237",
-      "H0265"
-    ],
-    "justificacion": "Correcta (.325) según H0216: «Víctor Davalillo terminó su carrera en la LVBP con promedio de .325.» Terminó con .325; .286 es de Tovar, .271 de Galarraga y .288 de Márquez.",
-    "origen": "b:B058",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0309",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿Quién fue el primer ganador del Pitcher del Año de la LVBP, en la temporada 1985-86?",
-    "opciones": [
-      "Ubaldo Heredia",
-      "Juan Carlos Pulido",
-      "Omar Daal",
-      "Wilson Álvarez"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0366",
-      "H0416",
-      "H0407",
-      "H0423"
-    ],
-    "justificacion": "Correcta (Ubaldo Heredia) según H0366: «Ubaldo Heredia, de los Leones del Caracas, fue el primer ganador del premio Pitcher del Año (Carrao Bracho) de la LVBP, en la temporada 1985-86.» Daal, Pulido y Álvarez lo ganaron en años posteriores.",
-    "origen": "b:B059",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0310",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿Cuántos juegos ganó Juan Carlos Pulido en su carrera en la LVBP?",
-    "opciones": [
-      "95",
-      "84",
-      "72",
-      "109"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0409",
-      "H0357",
-      "H0356",
-      "H0354"
-    ],
-    "justificacion": "Correcta (72) según H0409: «Juan Carlos Pulido ganó 72 juegos en su carrera en la LVBP.» 84 son de Peñalver, 95 de Seguí y 109 de Bracho.",
-    "origen": "b:B060",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0311",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿En qué estado nació Alex Cabrera?",
-    "opciones": [
-      "Sucre",
-      "Monagas",
-      "Aragua",
-      "Carabobo"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0313"
-    ],
-    "justificacion": "Correcta (Monagas) según H0313: «Alex Cabrera nació en Caripito, estado Monagas.» Nació en Caripito, estado Monagas.",
-    "origen": "b:B061",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0312",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿En qué estado nació Johan Santana?",
-    "opciones": [
-      "Mérida",
-      "Carabobo",
-      "Zulia",
-      "Lara"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0430"
-    ],
-    "justificacion": "Correcta (Mérida) según H0430: «Johan Santana nació en Tovar, estado Mérida.» Nació en Tovar, estado Mérida.",
-    "origen": "b:B062",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0313",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿Cuáles son los colores tradicionales de los Caribes de Anzoátegui?",
-    "opciones": [
-      "Azul marino y rojo",
-      "Naranja, azul marino y blanco",
-      "Rojo y blanco",
-      "Azul oscuro y dorado"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0095",
-      "H0601",
-      "H0068",
-      "H0079"
-    ],
-    "justificacion": "Correcta (Naranja, azul marino y blanco) según H0095: «Los colores tradicionales de los Caribes de Anzoátegui son el naranja, el azul marino y el blanco.» Rojo es de Cardenales, azul oscuro y dorado de Leones y azul marino y rojo de Tigres.",
-    "origen": "b:B063",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0314",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿En qué ciudad nació Gorkys Hernández?",
-    "opciones": [
-      "Cumaná",
-      "Maracaibo",
-      "Barcelona",
-      "Güiria"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0557"
-    ],
-    "justificacion": "Correcta (Güiria) según H0557: «Gorkys Hernández nació en Güiria, estado Sucre, Venezuela.» Nació en Güiria, estado Sucre.",
-    "origen": "b:B064",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0315",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿En qué temporada ganó Balbino Fuenmayor su primer Jugador Más Valioso de la LVBP?",
-    "opciones": [
-      "2018-2019",
-      "2025-2026",
-      "2020-2021",
-      "2021-2022"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0108",
-      "H0143",
-      "H0148"
-    ],
-    "justificacion": "Correcta (2021-2022) según H0108: «Balbino Fuenmayor, de Caribes de Anzoátegui, ganó el Jugador Más Valioso de la temporada 2021-2022 de la LVBP, su primer JMV (repitió en 2025-2026).» La de 2025-26 fue su segunda vez; en 2020-21 fue Hernán Pérez y en 2018-19 Delmon Young.",
-    "origen": "b:B065",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
     "id": "P0316",
     "modo": "millonario",
     "nivel": 3,
@@ -6299,90 +3328,6 @@
     ],
     "justificacion": "Correcta (2010-2011) según H0588: «Los Caribes de Anzoátegui ganaron su primer título de la LVBP al vencer en casa 8-7 a los Tigres de Aragua en el séptimo y decisivo juego de la final 2010-2011.» Las demás fueron títulos posteriores.",
     "origen": "b:B066",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0317",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿Con qué marcador ganó Tiburones el primer juego de la LVBP en el Estadio Fórum La Guaira?",
-    "opciones": [
-      "8-3",
-      "7-2",
-      "9-1",
-      "6-4"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0589"
-    ],
-    "justificacion": "Correcta (9-1) según H0589: «El primer juego de la LVBP en el Estadio Fórum La Guaira (Macuto) terminó con victoria 9-1 de los Tiburones de La Guaira sobre los Tigres de Aragua.» Venció 9-1 a Tigres de Aragua.",
-    "origen": "b:B067",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0318",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿Quién fue el Novato del Año de la temporada 2023-2024 de la LVBP?",
-    "opciones": [
-      "Luis Matos",
-      "Jadher Areinamo",
-      "Andrés Chaparro",
-      "Freddy Fermín"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0125",
-      "H0118",
-      "H0110",
-      "H0131"
-    ],
-    "justificacion": "Correcta (Andrés Chaparro) según H0125: «Andrés Chaparro, de las Águilas del Zulia, fue el Novato del Año de la temporada 2023-2024 de la LVBP, con 149 puntos.» Matos lo fue en 2024-25, Areinamo en 2025-26 y Fermín en 2022-23.",
-    "origen": "b:B068",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0319",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿Cuántos títulos de bateo ganó Víctor Davalillo en la LVBP?",
-    "opciones": [
-      "6",
-      "4",
-      "7",
-      "2"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0215",
-      "H0273"
-    ],
-    "justificacion": "Correcta (4) según H0215: «Víctor Davalillo ganó cuatro títulos de bateo en la LVBP.» Fueron cuatro; el récord de cinco es de Sojo, así que 6 y 7 son imposibles.",
-    "origen": "b:B069",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0320",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿Con cuál equipo jugó toda su carrera en la LVBP Luis Leal?",
-    "opciones": [
-      "Cardenales de Lara",
-      "Águilas del Zulia",
-      "Leones del Caracas",
-      "Tiburones de La Guaira"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0387"
-    ],
-    "justificacion": "Correcta (Cardenales de Lara) según H0387: «Luis Leal jugó toda su carrera en la LVBP con los Cardenales de Lara.» Toda su carrera fue con Cardenales.",
-    "origen": "b:B070",
     "estado": "publicado",
     "revision": "master-validador v1.4"
   },
@@ -6407,46 +3352,6 @@
     "revision": "master-validador v1.4"
   },
   {
-    "id": "P0322",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿De qué estado es Hernán Pérez?",
-    "opciones": [
-      "Lara",
-      "Carabobo",
-      "Aragua",
-      "Zulia"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0500"
-    ],
-    "justificacion": "Correcta (Aragua) según H0500: «Hernán Pérez es aragüeño.» Es aragüeño.",
-    "origen": "b:B072",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0323",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿En qué ciudad nació Endy Chávez?",
-    "opciones": [
-      "Maracay",
-      "Caracas",
-      "Maracaibo",
-      "Valencia"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0572"
-    ],
-    "justificacion": "Correcta (Valencia) según H0572: «Endy Chávez nació en Valencia, estado Carabobo, Venezuela.» Nació en Valencia, estado Carabobo.",
-    "origen": "b:B073",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
     "id": "P0324",
     "modo": "millonario",
     "nivel": 3,
@@ -6464,29 +3369,6 @@
     ],
     "justificacion": "Correcta (Bravos de Margarita) según H0010: «Los Bravos de Margarita nunca habían disputado una final de la LVBP antes de la de 2024-2025.» Lara ya había jugado la final de 2023-24 y Caribes y Tiburones tienen títulos.",
     "origen": "b:B074",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0325",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿Quién fue el Productor del Año de la temporada 2024-2025 de la LVBP?",
-    "opciones": [
-      "Niuman Romero",
-      "José Rondón",
-      "Alex Cabrera",
-      "Renato Núñez"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0115",
-      "H0126",
-      "H0141",
-      "H0461"
-    ],
-    "justificacion": "Correcta (Renato Núñez) según H0115: «Renato Núñez, de los Navegantes del Magallanes, fue el Productor del Año de la temporada 2024-2025 de la LVBP.» Rondón lo fue en 2022-23 y 2023-24, Romero en 2021-22 y Cabrera en 2013-14.",
-    "origen": "b:B075",
     "estado": "publicado",
     "revision": "master-validador v1.4"
   },
@@ -6531,26 +3413,6 @@
     "revision": "master-validador v1.4"
   },
   {
-    "id": "P0328",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿En qué estado nació Jesús Aguilar?",
-    "opciones": [
-      "Zulia",
-      "Lara",
-      "Anzoátegui",
-      "Aragua"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0562"
-    ],
-    "justificacion": "Correcta (Aragua) según H0562: «Jesús Aguilar nació en Maracay, estado Aragua.» Nació en Maracay.",
-    "origen": "b:B078",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
     "id": "P0329",
     "modo": "millonario",
     "nivel": 3,
@@ -6591,26 +3453,6 @@
     "revision": "master-validador v1.4"
   },
   {
-    "id": "P0331",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿En qué ciudad nació Jesús Guzmán?",
-    "opciones": [
-      "Valencia",
-      "Barcelona",
-      "Cumaná",
-      "Maracay"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0470"
-    ],
-    "justificacion": "Correcta (Cumaná) según H0470: «Jesús Guzmán nació en Cumaná, estado Sucre, Venezuela.» Nació en Cumaná, estado Sucre.",
-    "origen": "b:B081",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
     "id": "P0332",
     "modo": "millonario",
     "nivel": 3,
@@ -6627,29 +3469,6 @@
     ],
     "justificacion": "Correcta (3) según H0270: «Luis Salazar ganó tres campeonatos de la LVBP: 1982-83, 1984-85 y 1985-86.» Ganó tres: 1982-83, 1984-85 y 1985-86.",
     "origen": "b:B082",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0333",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿Cuáles son los colores de los Tiburones de La Guaira?",
-    "opciones": [
-      "Azul oscuro y dorado",
-      "Azul y blanco",
-      "Azul marino y rojo",
-      "Naranja y azul marino"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0092",
-      "H0068",
-      "H0602",
-      "H0079"
-    ],
-    "justificacion": "Correcta (Azul y blanco) según H0092: «Los colores de los Tiburones de La Guaira son el azul (azul oscuro/marino) y el blanco.» Los otros pares son de Leones, Caribes y Tigres.",
-    "origen": "b:B083",
     "estado": "publicado",
     "revision": "master-validador v1.4"
   },
@@ -6674,29 +3493,6 @@
     "revision": "master-validador v1.4"
   },
   {
-    "id": "P0335",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿En qué temporada fue Novato del Año Robert Pérez?",
-    "opciones": [
-      "1986-87",
-      "1995-96",
-      "1964-65",
-      "1989-90"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0221",
-      "H0276",
-      "H0220",
-      "H0399"
-    ],
-    "justificacion": "Correcta (1989-90) según H0221: «Robert Pérez fue el Novato del Año de la LVBP en la temporada 1989-90.» 1986-87 fue Sojo, 1995-96 su primer JMV y 1964-65 Néstor Chávez.",
-    "origen": "b:B085",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
     "id": "P0336",
     "modo": "millonario",
     "nivel": 3,
@@ -6713,27 +3509,6 @@
     ],
     "justificacion": "Correcta (1985-86) según H0014: «El campeonato 2023-2024 fue el octavo de los Tiburones de La Guaira y el primero desde 1986 (temporada 1985-1986).» Su campeonato anterior fue 1985-86.",
     "origen": "b:B086",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0337",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿En qué ciudad nació Diego Seguí?",
-    "opciones": [
-      "Caracas",
-      "Maracaibo",
-      "Holguín, Cuba",
-      "Caibarién, Cuba"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0339",
-      "H0369"
-    ],
-    "justificacion": "Correcta (Holguín, Cuba) según H0339: «Diego Seguí nació en Holguín, Cuba.» Caibarién es la ciudad natal de Monteagudo.",
-    "origen": "b:B087",
     "estado": "publicado",
     "revision": "master-validador v1.4"
   },
@@ -6759,26 +3534,6 @@
     "revision": "master-validador v1.4"
   },
   {
-    "id": "P0339",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿En qué año fueron fundadas las Águilas del Zulia?",
-    "opciones": [
-      "1965",
-      "1969",
-      "1991",
-      "1942"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0086"
-    ],
-    "justificacion": "Correcta (1969) según H0086: «Las Águilas del Zulia fueron fundadas en 1969 y debutaron en la temporada 1969-70.» Debutaron en la temporada 1969-70.",
-    "origen": "b:B089",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
     "id": "P0340",
     "modo": "millonario",
     "nivel": 3,
@@ -6796,374 +3551,6 @@
     ],
     "justificacion": "Correcta (Navegantes del Magallanes) según H0450: «Carlos Zambrano fue campeón de la LVBP con los Navegantes del Magallanes en 2013-14.» Magallanes fue el campeón 2013-14; los demás no ganaron ese título.",
     "origen": "b:B090",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0341",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿Qué jugador de los Tigres de Aragua fue campeón bate de la temporada 2016-2017 con .373?",
-    "opciones": [
-      "Jay Austin",
-      "Hernán Pérez",
-      "Gorkys Hernández",
-      "Lorenzo Cedrola"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0498",
-      "H0151",
-      "H0152",
-      "H0155"
-    ],
-    "justificacion": "Correcta (Hernán Pérez) según H0498: «Hernán Pérez, de los Tigres de Aragua, fue el campeón bate de la temporada 2016-2017 de la LVBP con promedio de .373.» Gorkys fue campeón bate en 2025-26, Cedrola en 2024-25 y Austin en 2019-20.",
-    "origen": "b:B091",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0342",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿En qué ciudad nació Lorenzo Cedrola?",
-    "opciones": [
-      "Maracaibo",
-      "Caracas",
-      "Maracay",
-      "Valencia"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0550"
-    ],
-    "justificacion": "Correcta (Caracas) según H0550: «Lorenzo Cedrola es caraqueño.» Es caraqueño.",
-    "origen": "b:B092",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0343",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿En qué año fue fundado el Magallanes, hoy Navegantes del Magallanes?",
-    "opciones": [
-      "1945",
-      "1965",
-      "1942",
-      "1917"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0069"
-    ],
-    "justificacion": "Correcta (1917) según H0069: «El Magallanes (hoy Navegantes del Magallanes) fue fundado el 26 de octubre de 1917.» Se fundó el 26 de octubre de 1917; 1942 es el año de Cardenales y Cervecería Caracas, 1965 el de Tigres.",
-    "origen": "b:B093",
-    "estado": "verificado"
-  },
-  {
-    "id": "P0344",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿Quién fue el Jugador Más Valioso de la temporada 2008-2009 de la LVBP?",
-    "opciones": [
-      "Jesús Guzmán",
-      "Hernán Pérez",
-      "Odúbel Herrera",
-      "Freddy Fermín"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0467",
-      "H0535",
-      "H0143",
-      "H0130"
-    ],
-    "justificacion": "Correcta (Jesús Guzmán) según H0467: «Jesús Guzmán, de los Leones del Caracas, fue el Jugador Más Valioso de la temporada 2008-2009 de la LVBP.» Herrera lo fue en 2014-15, Pérez en 2020-21 y Fermín en 2022-23.",
-    "origen": "b:B094",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0345",
-    "modo": "millonario",
-    "nivel": 3,
-    "enunciado": "¿Con cuál equipo jugó toda su carrera en la LVBP el zurdo Omar Daal?",
-    "opciones": [
-      "Tigres de Aragua",
-      "Águilas del Zulia",
-      "Leones del Caracas",
-      "Cardenales de Lara"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0415"
-    ],
-    "justificacion": "Correcta (Leones del Caracas) según H0415: «Omar Daal jugó toda su carrera en la LVBP con los Leones del Caracas.» Toda su carrera fue con Leones.",
-    "origen": "b:B095",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0346",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Con qué promedio ganó el título de bateo Ramón Flores en la temporada 2021-2022?",
-    "opciones": [
-      ".404",
-      ".416",
-      ".392",
-      ".430"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0545",
-      "H0533",
-      "H0147",
-      "H0155"
-    ],
-    "justificacion": "Correcta (.416) según H0545: «Ramón Flores terminó con promedio de .416 (67 hits en 161 turnos válidos) para ganar el título de bateo de la LVBP 2021-2022.» Fermín bateó .404 en 22-23, Alí Castillo .430 en 20-21 y Austin .392 en 19-20.",
-    "origen": "b:B096",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0347",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Cuántos jonrones conectó Baudilio \"Bo\" Díaz en la pelota invernal venezolana?",
-    "opciones": [
-      "57",
-      "34",
-      "23",
-      "97"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0258",
-      "H0230",
-      "H0217",
-      "H0251"
-    ],
-    "justificacion": "Correcta (57) según H0258: «Baudilio \"Bo\" Díaz conectó 57 jonrones en la pelota invernal venezolana.» 97 son de Armas, 34 de Davalillo y 23 de Tovar.",
-    "origen": "b:B097",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0348",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Detrás de qué jugador quedó Jesús Aguilar, con 18 jonrones, en la temporada 2013-14?",
-    "opciones": [
-      "Renato Núñez",
-      "Alex Cabrera",
-      "Delmon Young",
-      "Bo Díaz"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0564",
-      "H0182"
-    ],
-    "justificacion": "Correcta (Alex Cabrera) según H0564: «Jesús Aguilar conectó 18 jonrones con los Leones del Caracas en la temporada 2013-14 de la LVBP, segundo de la liga detrás de Alex Cabrera.» Cabrera conectó 21 ese año; los otros no tienen esa marca.",
-    "origen": "b:B098",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0349",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Qué premio doble ganó Osmer Morales en la temporada 2023-2024?",
-    "opciones": [
-      "Pitcher y Regreso del Año",
-      "Novato y Pitcher del Año",
-      "Cerrador y Set Up del Año",
-      "Productor y Regreso del Año"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0123",
-      "H0124"
-    ],
-    "justificacion": "Correcta (Pitcher y Regreso del Año) según H0123: «Osmer Morales, de Bravos de Margarita, ganó el Premio “Carrao” Bracho al Pitcher del Año de la temporada 2023-2024 de la LVBP.» Fue Pitcher del Año y Regreso del Año; no ganó los demás.",
-    "origen": "b:B099",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0350",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Con cuántas remolcadas terminó la temporada 2024-2025 Renato Núñez, líder de la liga?",
-    "opciones": [
-      "48",
-      "59",
-      "63",
-      "52"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0524",
-      "H0525",
-      "H0504",
-      "H0518"
-    ],
-    "justificacion": "Correcta (63) según H0524: «Renato Núñez lideró la LVBP con 63 carreras impulsadas en la temporada 2024-2025.» 59 son sus hits, 52 las de Hernán Pérez en 2025-26 y 48 las de Fuenmayor.",
-    "origen": "b:B100",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0351",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Quién ganó el Pitcher del Año de la temporada 2021-2022?",
-    "opciones": [
-      "Jackson Stephens",
-      "Erick Leal",
-      "Mario Sánchez",
-      "Osmer Morales"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0138",
-      "H0144",
-      "H0133",
-      "H0123"
-    ],
-    "justificacion": "Correcta (Jackson Stephens) según H0138: «Jackson Stephens, de los Cardenales de Lara, ganó el premio “Carrao” Bracho al Pitcher del Año de la temporada 2021-2022 de la LVBP.» Leal ganó en 2020-21, Sánchez en 2022-23 y Morales en 2023-24.",
-    "origen": "b:B101",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0352",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Cuántos jonrones conectó Antonio Armas en su carrera en la LVBP?",
-    "opciones": [
-      "57",
-      "135",
-      "97",
-      "125"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0230",
-      "H0222",
-      "H0258"
-    ],
-    "justificacion": "Correcta (97) según H0230: «Antonio Armas conectó 97 jonrones en su carrera en la LVBP, récord de la liga hasta que lo superó Robert Pérez.» 125 son de Robert Pérez y 57 de Bo Díaz; 135 supera lo que los hechos indican para Armas (97).",
-    "origen": "b:B102",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0353",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Quién tuvo el récord de jonrones en una temporada en la LVBP antes de Alex Cabrera, con 20?",
-    "opciones": [
-      "Robert Pérez",
-      "Bo Díaz",
-      "Delmon Young",
-      "Antonio Armas"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0184",
-      "H0149"
-    ],
-    "justificacion": "Correcta (Bo Díaz) según H0184: «Antes de Alex Cabrera, el récord de jonrones en una temporada de la LVBP era de 20, de Bo (Baudilio) Díaz, logrado en la temporada 1979-80.» Delmon Young llegó a 19 en 2018-19.",
-    "origen": "b:B103",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0354",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Quién fue el Jugador Más Valioso de la temporada 2019-2020 de la LVBP?",
-    "opciones": [
-      "Freddy Fermín",
-      "Delmon Young",
-      "Olmo Rosario",
-      "Hernán Pérez"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0616",
-      "H0148",
-      "H0143",
-      "H0130"
-    ],
-    "justificacion": "Correcta (Olmo Rosario) según H0616: «Olmo Rosario, de las Águilas del Zulia, ganó el Jugador Más Valioso de la LVBP en la temporada 2019-2020.» Young fue en 2018-19, Pérez en 2020-21 y Fermín en 2022-23.",
-    "origen": "b:B104",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0355",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿En qué fecha se estrenó el Estadio Alfonso \"Chico\" Carrasquel como escenario de la LVBP?",
-    "opciones": [
-      "8 de diciembre de 1955",
-      "27 de diciembre de 1945",
-      "12 de enero de 1946",
-      "19 de octubre de 1991"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0600"
-    ],
-    "justificacion": "Correcta (19 de octubre de 1991) según H0600: «El Estadio Alfonso \"Chico\" Carrasquel de Puerto La Cruz se estrenó como escenario de la LVBP el 19 de octubre de 1991.» Las otras fechas corresponden a otros hechos de la liga.",
-    "origen": "b:B105",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0356",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Quién fue el Novato del Año de la temporada 2020-2021 de la LVBP?",
-    "opciones": [
-      "Andrés Chaparro",
-      "Jermaine Palacios",
-      "Luis Matos",
-      "Jhonny Pereda"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0145",
-      "H0139",
-      "H0118",
-      "H0125"
-    ],
-    "justificacion": "Correcta (Jhonny Pereda) según H0145: «Jhonny Pereda, receptor de los Leones del Caracas, fue el Novato del Año de la temporada 2020-2021 de la LVBP.» Palacios lo fue en 2021-22, Matos en 2024-25 y Chaparro en 2023-24.",
-    "origen": "b:B106",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0357",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Con qué equipo ganó el Mánager del Año 2022-2023 Wilfredo Romero?",
-    "opciones": [
-      "Tigres de Aragua",
-      "Leones del Caracas",
-      "Navegantes del Magallanes",
-      "Cardenales de Lara"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0135"
-    ],
-    "justificacion": "Correcta (Tigres de Aragua) según H0135: «Wilfredo Romero ganó el Mánager del Año de la temporada 2022-2023 de la LVBP con los Tigres de Aragua, tras haberlo ganado la temporada anterior con los Navegantes del Magallanes.» Con Magallanes lo había ganado la temporada anterior.",
-    "origen": "b:B107",
     "estado": "publicado",
     "revision": "master-validador v1.4"
   },
@@ -7191,137 +3578,6 @@
     "revision": "master-validador v1.4"
   },
   {
-    "id": "P0359",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Cuántos juegos ganó Diego Seguí en su carrera en la liga venezolana?",
-    "opciones": [
-      "79",
-      "84",
-      "109",
-      "95"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0336",
-      "H0322",
-      "H0350",
-      "H0375"
-    ],
-    "justificacion": "Correcta (95) según H0336: «Diego Seguí ganó 95 juegos en su carrera en la liga venezolana.» 109 son de Bracho, 84 de Peñalver y 79 de Monteagudo.",
-    "origen": "b:B109",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0360",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Cuántos juegos salvados tuvo el líder de la temporada 2025-2026, Silvino Bracho?",
-    "opciones": [
-      "24",
-      "9",
-      "11",
-      "15"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0157",
-      "H0352"
-    ],
-    "justificacion": "Correcta (11) según H0157: «Silvino Bracho, de las Águilas del Zulia, fue el líder en juegos salvados de la temporada 2025-2026 de la LVBP con 11.» 24 son los salvados de carrera de Peñalver.",
-    "origen": "b:B110",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0361",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Con qué equipo debutó Luis Peñalver en la LVBP en la temporada 1960-61?",
-    "opciones": [
-      "Navegantes del Magallanes",
-      "Indios de Oriente",
-      "Águilas del Zulia",
-      "Leones del Caracas"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0343"
-    ],
-    "justificacion": "Correcta (Indios de Oriente) según H0343: «Luis Peñalver debutó en la LVBP en la temporada 1960-61 con los Indios de Oriente.» Debutó con los Indios de Oriente; con los otros jugó después.",
-    "origen": "b:B111",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0362",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Quién ganó el Regreso del Año de la temporada 2022-2023 con los Leones del Caracas?",
-    "opciones": [
-      "Osmer Morales",
-      "Oswaldo Arcia",
-      "Junior Guerra",
-      "Balbino Fuenmayor"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0134",
-      "H0137",
-      "H0124",
-      "H0117"
-    ],
-    "justificacion": "Correcta (Oswaldo Arcia) según H0134: «Oswaldo Arcia, de los Leones del Caracas, ganó el Premio Luis Salazar al Regreso del Año de la temporada 2022-2023 de la LVBP.» Los demás lo ganaron en otras temporadas.",
-    "origen": "b:B112",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0363",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Cuántos ponches propinó Ricardo Sánchez, de Navegantes, en la temporada 2025-26?",
-    "opciones": [
-      "58",
-      "51",
-      "85",
-      "63"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0900",
-      "H0200",
-      "H0201",
-      "H0202"
-    ],
-    "justificacion": "Correcta (58) según H0900: «Ricardo Sánchez, de Navegantes, ponchó a 58 bateadores en 68.0 innings en la temporada 2025-26 de la LVBP.» Fueron 58 en 68.0 innings; 51 son de Osmer Morales en 2023-24, 85 de Hurtado y 63 de Álvarez en otras temporadas.",
-    "origen": "b:B113",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0364",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Con qué equipo ganó el Mánager del Año 2020-2021 José Moreno?",
-    "opciones": [
-      "Leones del Caracas",
-      "Navegantes del Magallanes",
-      "Bravos de Margarita",
-      "Cardenales de Lara"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0146",
-      "H0127"
-    ],
-    "justificacion": "Correcta (Cardenales de Lara) según H0146: «José Moreno ganó el Premio “Chico” Carrasquel al Mánager del Año de la temporada 2020-2021 de la LVBP con los Cardenales de Lara.» Con Bravos lo ganó en 2023-24.",
-    "origen": "b:B114",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
     "id": "P0365",
     "modo": "millonario",
     "nivel": 4,
@@ -7338,144 +3594,6 @@
     ],
     "justificacion": "Correcta (9-0) según H0007: «Los Cardenales de Lara ganaron el sexto y decisivo juego de la final 2024-2025 por 9-0 sobre los Bravos de Margarita, el domingo 26 de enero de 2025.» Ganó 9-0 a Bravos; los otros marcadores son de otras finales.",
     "origen": "b:B115",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0366",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿En qué año fue exaltado Luis Leal al Salón de la Fama del Béisbol Venezolano?",
-    "opciones": [
-      "2022",
-      "2008",
-      "2011",
-      "2003"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0392",
-      "H0334",
-      "H0424",
-      "H0432"
-    ],
-    "justificacion": "Correcta (2008) según H0392: «Luis Leal fue exaltado al Salón de la Fama del Béisbol Venezolano en 2008.» Bracho 2003, Álvarez 2011 y Santana 2022.",
-    "origen": "b:B116",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0367",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Cuántos hits conectó Lorenzo Cedrola en la temporada 2024-2025, los más de la liga?",
-    "opciones": [
-      "59",
-      "41",
-      "83",
-      "67"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0552",
-      "H0546",
-      "H0525",
-      "H0503"
-    ],
-    "justificacion": "Correcta (83) según H0552: «Lorenzo Cedrola conectó 83 hits, la mayor cantidad de la liga, en la temporada 2024-2025 de la LVBP.» Cedrola lideró con 83; 67 son de Flores en 2021-22, 59 de Núñez y 41 de Hernán Pérez en 2020-21.",
-    "origen": "b:B117",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0368",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Con qué equipo ganó Edwin Hurtado la Triple Corona de pitcheo de 2003-04?",
-    "opciones": [
-      "Navegantes del Magallanes",
-      "Bravos de Margarita",
-      "Cardenales de Lara",
-      "Águilas del Zulia"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0201",
-      "H0202",
-      "H0200"
-    ],
-    "justificacion": "Correcta (Cardenales de Lara) según H0201: «Edwin Hurtado ganó la Triple Corona de pitcheo de la LVBP en la temporada 2003-04 con los Cardenales de Lara (8 victorias, 85 ponches, 2.08 de efectividad).» Álvarez ganó con Zulia (1991-92) y Morales con Bravos (2023-24).",
-    "origen": "b:B118",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0369",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Cuántos ponches propinó Aurelio Monteagudo en su carrera en la LVBP?",
-    "opciones": [
-      "748",
-      "897",
-      "619",
-      "941"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0376",
-      "H0168",
-      "H0361",
-      "H0411"
-    ],
-    "justificacion": "Correcta (897) según H0376: «Aurelio Monteagudo ponchó a 897 bateadores en su carrera en la LVBP.» 941 son de Seguí, 748 de Peñalver y 619 de Pulido.",
-    "origen": "b:B119",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0370",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Cuántos bateadores ponchó Diego Seguí en su carrera en la LVBP?",
-    "opciones": [
-      "897",
-      "748",
-      "619",
-      "941"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0168",
-      "H0355",
-      "H0376",
-      "H0361",
-      "H0411"
-    ],
-    "justificacion": "Correcta (941) según H0168: «Diego Seguí es el líder de ponches propinados de por vida en la LVBP, con 941.» Los otros totales son de Monteagudo, Peñalver y Pulido.",
-    "origen": "b:B120",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0371",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Cuántos hits conectó Freddy Fermín en 45 juegos con los Leones en la temporada 2022-2023?",
-    "opciones": [
-      "59",
-      "83",
-      "41",
-      "67"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0529",
-      "H0525",
-      "H0552",
-      "H0503"
-    ],
-    "justificacion": "Correcta (67) según H0529: «Freddy Fermín conectó 67 hits en 45 juegos con los Leones del Caracas en la temporada 2022-2023 de la LVBP.» Las otras cifras son de Núñez, Cedrola y Hernán Pérez.",
-    "origen": "b:B121",
     "estado": "publicado",
     "revision": "master-validador v1.4"
   },
@@ -7503,116 +3621,6 @@
     "revision": "master-validador v1.4"
   },
   {
-    "id": "P0373",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿En qué estadio se jugó el primer juego de la LVBP el 12 de enero de 1946?",
-    "opciones": [
-      "Estadio José Bernardo Pérez",
-      "Estadio Fórum La Guaira",
-      "Estadio Universitario de Caracas",
-      "Estadio Cerveza Caracas"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0192"
-    ],
-    "justificacion": "Correcta (Estadio Cerveza Caracas) según H0192: «El primer juego de la LVBP se disputó el 12 de enero de 1946 entre Magallanes y Patriotas de Venezuela, en el estadio Cerveza Caracas (antes San Agustín).» Se jugó en el Cerveza Caracas (antes San Agustín).",
-    "origen": "b:B123",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0374",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿En qué año fue exaltado José \"Carrao\" Bracho al Salón de la Fama del Béisbol Venezolano?",
-    "opciones": [
-      "2022",
-      "2008",
-      "2003",
-      "2011"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0334",
-      "H0362",
-      "H0424",
-      "H0432"
-    ],
-    "justificacion": "Correcta (2003) según H0334: «José \"Carrao\" Bracho fue exaltado al Salón de la Fama del Béisbol Venezolano en 2003.» Peñalver 2008, Álvarez 2011 y Santana 2022.",
-    "origen": "b:B124",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0375",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Cuántas carreras impulsó Balbino Fuenmayor en la temporada 2021-2022, con las que lideró la liga?",
-    "opciones": [
-      "53",
-      "48",
-      "63",
-      "52"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0515",
-      "H0524",
-      "H0504",
-      "H0518"
-    ],
-    "justificacion": "Correcta (53) según H0515: «Balbino Fuenmayor lideró la LVBP en carreras impulsadas en la temporada 2021-2022 con 53.» Lideró con 53; 63 son de Núñez en 2024-25, 52 de Hernán Pérez y 48 del propio Fuenmayor en 2025-26.",
-    "origen": "b:B125",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0376",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Cuántos hits conectó César Tovar en su carrera en la LVBP?",
-    "opciones": [
-      "1.224",
-      "1.505",
-      "1.124",
-      "1.324"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0249",
-      "H0163"
-    ],
-    "justificacion": "Correcta (1.224) según H0249: «César Tovar conectó 1.224 hits en su carrera en la LVBP.» Tovar conectó 1.224; 1.505 son los de Davalillo.",
-    "origen": "b:B126",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0377",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Cuántos jonrones conectó Robert Pérez en su carrera en la LVBP?",
-    "opciones": [
-      "125",
-      "34",
-      "57",
-      "97"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0222",
-      "H0230",
-      "H0258",
-      "H0217"
-    ],
-    "justificacion": "Correcta (125) según H0222: «Robert Pérez conectó 125 jonrones en su carrera en la LVBP.» 97 son de Armas, 57 de Bo Díaz y 34 de Davalillo.",
-    "origen": "b:B127",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
     "id": "P0378",
     "modo": "millonario",
     "nivel": 4,
@@ -7629,29 +3637,6 @@
     ],
     "justificacion": "Correcta (En Barquisimeto) según H0013: «Los Tiburones de La Guaira ganaron el quinto y decisivo juego de la final 2023-2024 por 3-0 sobre los Cardenales de Lara, en Barquisimeto.» Ganó 3-0 en Barquisimeto.",
     "origen": "b:B128",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0379",
-    "modo": "millonario",
-    "nivel": 4,
-    "enunciado": "¿Quién fue el Cerrador del Año de la temporada 2024-2025 de la LVBP?",
-    "opciones": [
-      "Dedgar Jiménez",
-      "Anthony Vizcaya",
-      "Silvino Bracho",
-      "Anthony Castro"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0120",
-      "H0121",
-      "H0128",
-      "H0160"
-    ],
-    "justificacion": "Correcta (Silvino Bracho) según H0120: «Silvino Bracho, de las Águilas del Zulia, fue el Cerrador del Año de la temporada 2024-2025 de la LVBP.» Jiménez fue Set Up, Vizcaya Cerrador en 23-24 y Castro Cerrador en 22-23.",
-    "origen": "b:B129",
     "estado": "publicado",
     "revision": "master-validador v1.4"
   },
@@ -7674,113 +3659,6 @@
     "origen": "b:B130",
     "estado": "publicado",
     "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0381",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿Con qué equipo debutó Johan Santana el 15 de octubre de 1998?",
-    "opciones": [
-      "Navegantes del Magallanes",
-      "Tigres de Aragua",
-      "Cardenales de Lara",
-      "Leones del Caracas"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0433",
-      "H0429"
-    ],
-    "justificacion": "Correcta (Navegantes del Magallanes) según H0433: «Johan Santana debutó en la LVBP el 15 de octubre de 1998 con los Navegantes del Magallanes.» Hizo su debut con Magallanes.",
-    "origen": "b:B131",
-    "estado": "cuarentena",
-    "revision": "Master (revision-master-preguntas): RETIRADA. Redundante con P0262 (Santana jugó toda su carrera con Magallanes): la respuesta se deduce y el nivel 5 no se justifica."
-  },
-  {
-    "id": "P0382",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿Con cuántos hits en una temporada obtuvo Víctor Davalillo su récord con Tigres en 1979-80?",
-    "opciones": [
-      "83",
-      "59",
-      "100",
-      "67"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0173",
-      "H0552",
-      "H0546"
-    ],
-    "justificacion": "Correcta (100) según H0173: «Víctor Davalillo tiene el récord de hits en una temporada de la LVBP: 100, con Tigres en la 1979-80.» Las otras cifras son de Cedrola, Flores y Núñez.",
-    "origen": "b:B132",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0383",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿Con qué efectividad ganó Wilson Álvarez la Triple Corona de pitcheo en 1991-92?",
-    "opciones": [
-      "2,08",
-      "2,26",
-      "1,47",
-      "3,04"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0202",
-      "H0201",
-      "H0200",
-      "H0901"
-    ],
-    "justificacion": "Correcta (1,47) según H0202: «Wilson Álvarez ganó la Triple Corona de pitcheo de la LVBP en la temporada 1991-92 con las Águilas del Zulia (8 victorias, 63 ponches, 1,47 de efectividad).» 2,08 es de Hurtado, 2,26 de Morales y 3,04 de Ricardo Sánchez.",
-    "origen": "b:B133",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0384",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿Con qué equipo logró Bracho su récord de 15 victorias en una temporada, en 1961-62?",
-    "opciones": [
-      "Leones del Caracas",
-      "Águilas del Zulia",
-      "Tigres de Aragua",
-      "Oriente"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0177"
-    ],
-    "justificacion": "Correcta (Oriente) según H0177: «José \"Carrao\" Bracho tiene el récord de victorias en una temporada de la LVBP: 15, con Oriente en la 1961-62.» Lo logró con Oriente.",
-    "origen": "b:B134",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0385",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿Desde qué zafra no clasificaba a la postemporada Caribes de Anzoátegui antes de 2025-2026?",
-    "opciones": [
-      "2020-2021",
-      "2018-2019",
-      "2022-2023",
-      "2019-2020"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0897",
-      "H0883"
-    ],
-    "justificacion": "Correcta (2022-2023) según H0897: «Con Balbino Fuenmayor, Caribes de Anzoátegui logró su primera clasificación a la postemporada desde la zafra 2022-2023.» Su última clasificación previa fue 2022-23.",
-    "origen": "b:B135",
-    "estado": "cuarentena",
-    "revision": "Master r3: Ambigua: 'primera clasificación desde la zafra 2022-2023' no aclara si 2022-23 fue la última en que clasificó o la primera sin clasificar; la pregunta 'desde qué zafra no clasificaba' no tiene respuesta única según la cita. Nivel 5 sin respaldo."
   },
   {
     "id": "P0386",
@@ -7844,132 +3722,6 @@
     "revision": "master-validador v1.4"
   },
   {
-    "id": "P0389",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿Cuántos juegos salvó Luis Peñalver en su carrera en la LVBP?",
-    "opciones": [
-      "24",
-      "14",
-      "31",
-      "45"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0352"
-    ],
-    "justificacion": "Correcta (24) según H0352: «Luis Peñalver salvó 24 juegos en su carrera en la LVBP.» Peñalver salvó 24 juegos.",
-    "origen": "b:B139",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0390",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "Hasta la temporada 2014, ¿cuántos jonrones acumulaba Luis Raven en la LVBP?",
-    "opciones": [
-      "125",
-      "97",
-      "57",
-      "94"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0926",
-      "H0230",
-      "H0222",
-      "H0258"
-    ],
-    "justificacion": "Correcta (94) según H0926: «Luis Raven acumula 94 jonrones de carrera en la LVBP (hasta 2014).» Raven sumaba 94; 97 son de Armas, 125 de Pérez y 57 de Bo Díaz.",
-    "origen": "b:B140",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0391",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿Quién conectó el primer jonrón en la historia del Estadio Fórum La Guaira?",
-    "opciones": [
-      "Alexander Álvarez",
-      "Ronald Acuña Jr.",
-      "Jesús Guzmán",
-      "Alex Cabrera"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0590"
-    ],
-    "justificacion": "Correcta (Alexander Álvarez) según H0590: «Alexander Álvarez, de los Tiburones de La Guaira, conectó el primer jonrón de la historia del Estadio Fórum La Guaira, en el juego inaugural ante los Tigres de Aragua.» Lo hizo Álvarez en el juego inaugural.",
-    "origen": "b:B141",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0392",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "Hasta la temporada 2015-16, ¿cuántas bases robadas acumulaba José Leiva en la LVBP?",
-    "opciones": [
-      "113",
-      "173",
-      "201",
-      "121"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0940"
-    ],
-    "justificacion": "Correcta (173) según H0940: «José Leiva acumula 173 bases robadas de carrera en la LVBP (hasta 2015-16).» Leiva sumaba 173 bases robadas hasta 2015-16.",
-    "origen": "b:B142",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0393",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿De cuál equipo era el pitcher Daryl Thompson, al que Alex Cabrera le conectó su jonrón 21 de 2013-14?",
-    "opciones": [
-      "Magallanes",
-      "Tigres de Aragua",
-      "Leones del Caracas",
-      "Caribes de Anzoátegui"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0195"
-    ],
-    "justificacion": "Correcta (Caribes de Anzoátegui) según H0195: «Alex Cabrera conectó su jonrón 21 de la temporada 2013-14, récord de la LVBP, el 22 de diciembre de 2013 ante Daryl Thompson, de los Caribes de Anzoátegui; los Tiburones de La Guaira ganaron 4-2.» Cabrera jugaba con Tiburones, que ganaron 4-2 a Caribes.",
-    "origen": "b:B143",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0394",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿Quién ganó el Pitcher del Año de la temporada 2018-2019 con los Cardenales de Lara?",
-    "opciones": [
-      "Guillermo Moscoso",
-      "Raúl Rivero",
-      "Yohan Pino",
-      "Jorge Martínez"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0613",
-      "H0611",
-      "H0614",
-      "H0615"
-    ],
-    "justificacion": "Correcta (Jorge Martínez) según H0613: «Jorge Martínez ganó el Pitcher del Año (Premio Carrao Bracho) de la LVBP en la temporada 2018-19 con Cardenales de Lara.» Los otros ganaron en 2015-17, 2017-18 y 2019-20.",
-    "origen": "b:B144",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
     "id": "P0395",
     "modo": "millonario",
     "nivel": 5,
@@ -8011,49 +3763,6 @@
     "revision": "master-validador v1.4"
   },
   {
-    "id": "P0397",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿Con qué promedio ganó Alex Cabrera la Triple Corona de bateo en la temporada 2013-14?",
-    "opciones": [
-      ".391",
-      ".416",
-      ".404",
-      ".374"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "H0196",
-      "H0132",
-      "H0151",
-      "H0545"
-    ],
-    "justificacion": "Correcta (.391) según H0196: «Alex Cabrera fue el primer jugador en ganar la Triple Corona de bateo de la LVBP, en la temporada 2013-14, con promedio de .391, 21 jonrones y 59 carreras impulsadas.» Cabrera bateó .391; .404 fue Fermín, .374 Gorkys Hernández y .416 Ramón Flores.",
-    "origen": "b:B147",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0398",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿Qué número de ciclo en la historia de la LVBP fue el de Bryan Flete?",
-    "opciones": [
-      "10",
-      "17",
-      "16",
-      "15"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0194"
-    ],
-    "justificacion": "Correcta (16) según H0194: «Bryan Flete, de las Águilas del Zulia, bateó para el ciclo el 26 de diciembre de 2022 ante los Tiburones de La Guaira (victoria 9-7); fue el 16.º ciclo de la historia de la LVBP.» Fue el 16.º ciclo.",
-    "origen": "b:B148",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
     "id": "P0399",
     "modo": "millonario",
     "nivel": 5,
@@ -8073,68 +3782,6 @@
     "origen": "b:B149",
     "estado": "publicado",
     "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P0400",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿Cuántos votos al primer lugar recibió Balbino Fuenmayor en el JMV 2025-2026?",
-    "opciones": [
-      "10",
-      "59",
-      "6",
-      "29"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0895",
-      "H0907"
-    ],
-    "justificacion": "Correcta (29) según H0895: «Balbino Fuenmayor recibió 29 votos al primer lugar, 10 al segundo y seis al tercero en la votación del JMV 2025-2026.» 10 fueron al segundo, 6 al tercero y 59 los de Areinamo.",
-    "origen": "b:B150",
-    "estado": "publicado",
-    "revision": "master-validador v1.4"
-  },
-  {
-    "id": "P2001",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿Qué temporada de la LVBP fue suspendida por una huelga de peloteros contra los dueños de los equipos?",
-    "opciones": [
-      "1971-72",
-      "1973-74",
-      "1974-75",
-      "1985-86"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "XMH001",
-      "XMH004",
-      "XMH005",
-      "H0049"
-    ],
-    "estado": "publicado",
-    "justificacion": "XMH001: 1973-74 suspendida por huelga. 1971-72 (XMH004: título de Tigres), 1974-75 (XMH005: título de Tigres) y 1985-86 (H0049: título de Tiburones) se jugaron."
-  },
-  {
-    "id": "P2002",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "Para la temporada 1953-54, la LVBP invitó a dos equipos de la Liga Occidental del Zulia. ¿Cuál de estos fue uno de ellos?",
-    "opciones": [
-      "Gavilanes",
-      "Patriotas de Venezuela",
-      "Sabios del Vargas",
-      "Leones del Caracas"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "XMH002",
-      "H0077",
-      "H0089"
-    ],
-    "estado": "publicado",
-    "justificacion": "XMH002: invitados Gavilanes y Pastora; Sabios del Vargas se había retirado; Tigres (H0077, fundados en 1965) y Tiburones (H0089, nacidos en 1962-63) no existían."
   },
   {
     "id": "P2003",
@@ -8174,101 +3821,6 @@
     "justificacion": "XMH004: el primer título llegó en 1971-72; 1974-75 fue el segundo (XMH005) y 1972-73 y 1976-77 no son el primero."
   },
   {
-    "id": "P2005",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿A quién se vendió por la simbólica suma de un bolívar la franquicia que dio origen a los Tiburones de La Guaira?",
-    "opciones": [
-      "Alejandro Hernández",
-      "Lázaro Salazar",
-      "Pompeyo Davalillo",
-      "José Antonio Casanova"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "XMH006",
-      "H0089"
-    ],
-    "estado": "publicado",
-    "justificacion": "XMH006: vendida por un bolívar a José Antonio Casanova; los otros tres nombres no figuran como compradores."
-  },
-  {
-    "id": "P2006",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿Quién fue el primer dirigente de los Caribes de Oriente, hoy Caribes de Anzoátegui, en su temporada de debut 1991-92?",
-    "opciones": [
-      "Don Cooper",
-      "Omar López",
-      "Rick Patterson",
-      "Pompeyo Davalillo"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "XMH008",
-      "H0064",
-      "H0058"
-    ],
-    "estado": "publicado",
-    "justificacion": "XMH008: primer dirigente Rick Patterson, reemplazado por Don Cooper (segundo, no primero); Omar López dirigió en 2014-15 y 2017-18 (H0058)."
-  },
-  {
-    "id": "P2007",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿Cuántos triunfos seguidos logró el Caracas en la temporada 1951-52, una marca que permaneció intacta durante 37 años?",
-    "opciones": [
-      "11",
-      "12",
-      "14",
-      "17"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "XMH009"
-    ],
-    "estado": "publicado",
-    "justificacion": "XMH009: 17 triunfos seguidos en 1951-52; 14 fue el récord anterior que superó; 11 y 12 no coinciden."
-  },
-  {
-    "id": "P2008",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿Con qué récord de ganados y perdidos terminaron los Tiburones de La Guaira su primera temporada, la 1962-63?",
-    "opciones": [
-      "23-19",
-      "19-23",
-      "21-21",
-      "25-17"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "XMH007",
-      "H0089"
-    ],
-    "estado": "publicado",
-    "justificacion": "XMH007: 23 ganados y 19 perdidos en la primera temporada; las demás marcas son distintas."
-  },
-  {
-    "id": "P2009",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿En qué año cambió Cervecería Caracas su nombre por el de Leones del Caracas?",
-    "opciones": [
-      "1946",
-      "1952",
-      "1956",
-      "1962"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "XMH010",
-      "H0065"
-    ],
-    "estado": "publicado",
-    "justificacion": "XMH010: cambio de nombre en 1952; en 1946 aún era Cervecería Caracas (cuatro equipos originales) y 1956 y 1962 no corresponden."
-  },
-  {
     "id": "P2010",
     "modo": "millonario",
     "nivel": 5,
@@ -8287,175 +3839,6 @@
     "justificacion": "XMH011: sus títulos fueron 1955-56, 1957-58, 1958-59, 1960-61 y 1962-63; el último es 1962-63 y las otras tres opciones son títulos anteriores."
   },
   {
-    "id": "P2011",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿Ante qué equipo hicieron su debut oficial las Águilas del Zulia el 14 de octubre de 1969?",
-    "opciones": [
-      "Leones del Caracas",
-      "Tigres de Aragua",
-      "Cardenales de Lara",
-      "Tiburones de La Guaira"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "XMH012"
-    ],
-    "estado": "publicado",
-    "justificacion": "XMH012: debut oficial el 14/10/1969 contra Cardenales de Lara en el Estadio Antonio Herrera Gutiérrez; no jugaron ese día contra los otros tres."
-  },
-  {
-    "id": "P2012",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿Quién ganó el premio al Pitcher del Año de la LVBP en la temporada 1987-88?",
-    "opciones": [
-      "Dennis Powell",
-      "Oswald Peraza",
-      "Julio César Strauss",
-      "Jim Neidlinger"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "XMH013"
-    ],
-    "estado": "publicado",
-    "justificacion": "XMH013: 1987-88 Oswald Peraza; Powell ganó en 1986-87, Strauss en 1988-89 y Neidlinger en 1989-90."
-  },
-  {
-    "id": "P2013",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "Hasta la temporada 2025-26, ¿cuál de estos lanzadores ganó en dos ocasiones el premio al Pitcher del Año de la LVBP?",
-    "opciones": [
-      "Jeff Farnsworth",
-      "Jean Machí",
-      "Scott Eyre",
-      "Richard Garcés"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "XMH014",
-      "XMH015"
-    ],
-    "estado": "publicado",
-    "justificacion": "XMH014: solo Daal, Farnsworth y Rivero tienen dos; XMH015: Machí, Eyre y Garcés figuran con uno solo."
-  },
-  {
-    "id": "P2016",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿Con qué equipo cerró Oswaldo Olivares su carrera de 20 temporadas en la LVBP?",
-    "opciones": [
-      "Cardenales de Lara",
-      "Navegantes del Magallanes",
-      "Tigres de Aragua",
-      "Petroleros de Cabimas"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "XMH018",
-      "H0064"
-    ],
-    "estado": "publicado",
-    "justificacion": "XMH018: terminó su carrera con los Petroleros de Cabimas en 1992-93; sus pasos por Magallanes, Aragua y Caracas fueron anteriores."
-  },
-  {
-    "id": "P2017",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿Con qué nombre se inauguró el estadio de Valencia hoy llamado José Bernardo Pérez?",
-    "opciones": [
-      "Estadio Barquisimeto",
-      "Estadio Guatamare",
-      "Estadio Cuatricentenario",
-      "Estadio Universitario"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "XMH019",
-      "XMH020",
-      "XMH021"
-    ],
-    "estado": "publicado",
-    "justificacion": "XMH019: se llamó Estadio Cuatricentenario; Guatamare fue el nombre original del de Porlamar (XMH020) y Barquisimeto el del de Barquisimeto (XMH021)."
-  },
-  {
-    "id": "P2018",
-    "modo": "millonario",
-    "nivel": 5,
-    "enunciado": "¿En qué año fue inaugurado, con el nombre de Estadio Guatamare, el estadio de Porlamar hoy llamado Estadio Nueva Esparta?",
-    "opciones": [
-      "1956",
-      "1963",
-      "1971",
-      "1985"
-    ],
-    "respuesta": 0,
-    "hechos": [
-      "XMH020"
-    ],
-    "estado": "publicado",
-    "justificacion": "XMH020: inaugurado en 1956 como Estadio Guatamare (Wikipedia es y en coinciden)."
-  },
-  {
-    "id": "P2101",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿En qué estadio juegan como locales los Cardenales de Lara?",
-    "opciones": [
-      "Estadio Luis Aparicio El Grande",
-      "Estadio Antonio Herrera Gutiérrez",
-      "Estadio José Pérez Colmenares",
-      "Estadio José Bernardo Pérez"
-    ],
-    "respuesta": 1,
-    "hechos": [
-      "H0081",
-      "H0085",
-      "H0076",
-      "H0071"
-    ],
-    "estado": "publicado"
-  },
-  {
-    "id": "P2102",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿En qué ciudad tienen su sede las Águilas del Zulia?",
-    "opciones": [
-      "Maracay",
-      "Barquisimeto",
-      "Puerto La Cruz",
-      "Maracaibo"
-    ],
-    "respuesta": 3,
-    "hechos": [
-      "H0085",
-      "H0076",
-      "H0081",
-      "H0093"
-    ],
-    "estado": "publicado"
-  },
-  {
-    "id": "P2104",
-    "modo": "millonario",
-    "nivel": 1,
-    "enunciado": "¿Con cuál equipo jugó toda su carrera en la LVBP Oswaldo \"Ozzie\" Guillén?",
-    "opciones": [
-      "Leones del Caracas",
-      "Navegantes del Magallanes",
-      "Tiburones de La Guaira",
-      "Tigres de Aragua"
-    ],
-    "respuesta": 2,
-    "hechos": [
-      "H0295"
-    ],
-    "estado": "publicado"
-  },
-  {
     "id": "P2105",
     "modo": "millonario",
     "nivel": 1,
@@ -8472,5 +3855,1297 @@
       "H0579"
     ],
     "estado": "publicado"
+  },
+  {
+    "id": "PRR101",
+    "modo": "millonario",
+    "nivel": 1,
+    "enunciado": "¿Cuántos equipos participan actualmente en el Round Robin Semifinal de la LVBP?",
+    "opciones": [
+      "5",
+      "4",
+      "6",
+      "8"
+    ],
+    "respuesta": 0,
+    "hechos": [
+      "HRR101"
+    ],
+    "estado": "publicado",
+    "justificacion": "Según las Condiciones del Campeonato de la LVBP, cuatro clubes avanzan directo y el ganador del Comodín completa los 5 participantes del Round Robin.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR102",
+    "modo": "millonario",
+    "nivel": 1,
+    "enunciado": "¿Cuántos juegos disputa cada equipo en el Round Robin Semifinal actual de la LVBP?",
+    "opciones": [
+      "12",
+      "16",
+      "14",
+      "18"
+    ],
+    "respuesta": 1,
+    "hechos": [
+      "HRR102"
+    ],
+    "estado": "publicado",
+    "justificacion": "En el todos contra todos de cinco clubes, cada novena enfrenta cuatro veces a sus cuatro rivales para sumar 16 juegos (8 en casa y 8 de visita).",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR103",
+    "modo": "millonario",
+    "nivel": 1,
+    "enunciado": "¿Cuántos juegos en total se disputan en el Round Robin Semifinal de la LVBP?",
+    "opciones": [
+      "32",
+      "36",
+      "40",
+      "48"
+    ],
+    "respuesta": 2,
+    "hechos": [
+      "HRR103"
+    ],
+    "estado": "publicado",
+    "justificacion": "Con cinco equipos jugando 16 encuentros cada uno, el calendario oficial del Round Robin suma exactamente 40 juegos totales.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR104",
+    "modo": "millonario",
+    "nivel": 1,
+    "enunciado": "En el formato actual de la LVBP, ¿qué puestos de la tabla en la ronda eliminatoria disputan la Serie del Comodín?",
+    "opciones": [
+      "4.º y 5.º lugar",
+      "6.º y 7.º lugar",
+      "3.º y 4.º lugar",
+      "5.º y 6.º lugar"
+    ],
+    "respuesta": 3,
+    "hechos": [
+      "HRR104"
+    ],
+    "estado": "publicado",
+    "justificacion": "Los cuatro primeros entran directo al Round Robin, y el 5.º y el 6.º definen el quinto boleto en la Serie del Comodín.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR105",
+    "modo": "millonario",
+    "nivel": 1,
+    "enunciado": "En la Serie del Comodín de la LVBP, ¿en la sede de qué equipo se juegan los partidos?",
+    "opciones": [
+      "Del equipo que terminó en el 5.º lugar",
+      "Del equipo que terminó en el 6.º lugar",
+      "En una sede neutral en Caracas",
+      "Del campeón defensor"
+    ],
+    "respuesta": 0,
+    "hechos": [
+      "HRR105"
+    ],
+    "estado": "publicado",
+    "justificacion": "El reglamento de la LVBP otorga la localía de ambos juegos del Comodín al quinto clasificado, que además solo necesita ganar un partido para avanzar.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR106",
+    "modo": "millonario",
+    "nivel": 1,
+    "enunciado": "En el formato actual de la LVBP, ¿cuántos juegos debe ganar un equipo para coronarse en la Serie Final?",
+    "opciones": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "respuesta": 1,
+    "hechos": [
+      "HRR106"
+    ],
+    "estado": "publicado",
+    "justificacion": "La Serie Final enfrenta a los dos mejores del Round Robin al mejor de siete partidos, ganando el primero que alcance cuatro triunfos.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR107",
+    "modo": "millonario",
+    "nivel": 1,
+    "enunciado": "¿Cuántos equipos clasifican de forma directa al Round Robin Semifinal al cerrar la ronda eliminatoria?",
+    "opciones": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "respuesta": 2,
+    "hechos": [
+      "HRR107"
+    ],
+    "estado": "publicado",
+    "justificacion": "Del 1.º al 4.º puesto clasifican directo al todos contra todos, mientras el 5.º y el 6.º juegan el Comodín por el último cupo.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR108",
+    "modo": "millonario",
+    "nivel": 1,
+    "enunciado": "¿Qué equipo fue el subcampeón de la temporada 2025-26 de la LVBP?",
+    "opciones": [
+      "Cardenales de Lara",
+      "Tiburones de La Guaira",
+      "Bravos de Margarita",
+      "Caribes de Anzoátegui"
+    ],
+    "respuesta": 3,
+    "hechos": [
+      "HRR108"
+    ],
+    "estado": "publicado",
+    "justificacion": "En la Serie Final 2025-26, Caribes de Anzoátegui cayó 4-2 frente a Navegantes del Magallanes y se quedó con el subcampeonato.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR109",
+    "modo": "millonario",
+    "nivel": 1,
+    "enunciado": "¿Qué equipo quedó subcampeón de la temporada 2023-24 de la LVBP?",
+    "opciones": [
+      "Cardenales de Lara",
+      "Leones del Caracas",
+      "Navegantes del Magallanes",
+      "Tigres de Aragua"
+    ],
+    "respuesta": 0,
+    "hechos": [
+      "HRR109"
+    ],
+    "estado": "publicado",
+    "justificacion": "Tiburones de La Guaira derrotó 4-1 a Cardenales de Lara en la Serie Final 2023-24, dejando a los larenses como subcampeones.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR110",
+    "modo": "millonario",
+    "nivel": 1,
+    "enunciado": "¿Qué equipo fue el subcampeón de la temporada 2022-23 de la LVBP?",
+    "opciones": [
+      "Caribes de Anzoátegui",
+      "Tiburones de La Guaira",
+      "Cardenales de Lara",
+      "Navegantes del Magallanes"
+    ],
+    "respuesta": 1,
+    "hechos": [
+      "HRR110"
+    ],
+    "estado": "publicado",
+    "justificacion": "En la Serie Final 2022-23, Leones del Caracas superó 4-2 a Tiburones de La Guaira, que terminó como subcampeón.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR111",
+    "modo": "millonario",
+    "nivel": 1,
+    "enunciado": "¿Qué franquicia tiene más campeonatos en la historia de la LVBP?",
+    "opciones": [
+      "Navegantes del Magallanes",
+      "Tigres de Aragua",
+      "Leones del Caracas",
+      "Tiburones de La Guaira"
+    ],
+    "respuesta": 2,
+    "hechos": [
+      "HRR111"
+    ],
+    "estado": "publicado",
+    "justificacion": "Leones del Caracas lidera el palmarés histórico de la LVBP con 21 títulos, seguido por Navegantes del Magallanes con 14.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR112",
+    "modo": "millonario",
+    "nivel": 1,
+    "enunciado": "¿Qué franquicia acumula más premios al Jugador Más Valioso de la Serie Final (7 galardones)?",
+    "opciones": [
+      "Leones del Caracas",
+      "Navegantes del Magallanes",
+      "Cardenales de Lara",
+      "Tigres de Aragua"
+    ],
+    "respuesta": 3,
+    "hechos": [
+      "HRR112"
+    ],
+    "estado": "publicado",
+    "justificacion": "Tigres de Aragua suma 7 MVPs de Final (Mike Romano, Eddy Díaz, Álex Romero, José Santiago, René Reyes, Yusmeiro Petit y Alfredo Marte).",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR113",
+    "modo": "millonario",
+    "nivel": 1,
+    "enunciado": "¿Qué equipo se coronó campeón en la temporada 2007-08 de la LVBP?",
+    "opciones": [
+      "Tigres de Aragua",
+      "Cardenales de Lara",
+      "Leones del Caracas",
+      "Navegantes del Magallanes"
+    ],
+    "respuesta": 0,
+    "hechos": [
+      "HRR113"
+    ],
+    "estado": "publicado",
+    "justificacion": "En la temporada 2007-08, los Tigres de Aragua derrotaron 4-1 a los Cardenales de Lara para ganar el título.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR114",
+    "modo": "millonario",
+    "nivel": 1,
+    "enunciado": "¿Cuál es el estadio sede de los Cardenales de Lara en Barquisimeto?",
+    "opciones": [
+      "Estadio José Bernardo Pérez",
+      "Estadio Antonio Herrera Gutiérrez",
+      "Estadio José Pérez Colmenares",
+      "Estadio Nueva Esparta"
+    ],
+    "respuesta": 1,
+    "hechos": [
+      "HRR114"
+    ],
+    "estado": "publicado",
+    "justificacion": "Cardenales de Lara disputa sus partidos como local en el Estadio Antonio Herrera Gutiérrez de Barquisimeto.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR115",
+    "modo": "millonario",
+    "nivel": 1,
+    "enunciado": "¿Cuál es el estadio sede de los Navegantes del Magallanes en Valencia?",
+    "opciones": [
+      "Estadio Alfonso \"Chico\" Carrasquel",
+      "Estadio Luis Aparicio el Grande",
+      "Estadio José Bernardo Pérez",
+      "Estadio Universitario de Caracas"
+    ],
+    "respuesta": 2,
+    "hechos": [
+      "HRR115"
+    ],
+    "estado": "publicado",
+    "justificacion": "Desde su traslado a Valencia, Navegantes del Magallanes juega como home club en el Estadio José Bernardo Pérez.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR116",
+    "modo": "millonario",
+    "nivel": 1,
+    "enunciado": "¿En qué estadio juegan como locales los Caribes de Anzoátegui en Puerto La Cruz?",
+    "opciones": [
+      "Estadio Nueva Esparta",
+      "Estadio Luis Aparicio el Grande",
+      "Estadio José Pérez Colmenares",
+      "Estadio Alfonso \"Chico\" Carrasquel"
+    ],
+    "respuesta": 3,
+    "hechos": [
+      "HRR116"
+    ],
+    "estado": "publicado",
+    "justificacion": "La sede histórica de Caribes de Anzoátegui en Puerto La Cruz es el Estadio Alfonso \"Chico\" Carrasquel.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR117",
+    "modo": "millonario",
+    "nivel": 2,
+    "enunciado": "¿Quién ganó el Premio Robert Pérez al Jugador Más Valioso de la Serie Final 2025-26 de la LVBP?",
+    "opciones": [
+      "Leandro Cedeño",
+      "Ángel Reyes",
+      "Hernán Pérez",
+      "Rougned Odor"
+    ],
+    "respuesta": 0,
+    "hechos": [
+      "HRR117"
+    ],
+    "estado": "publicado",
+    "justificacion": "Leandro Cedeño arrasó en la votación (85%) para llevarse el Premio Robert Pérez tras impulsar 14 carreras y conectar 4 jonrones en la Final 2025-26.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR118",
+    "modo": "millonario",
+    "nivel": 2,
+    "enunciado": "¿Quién fue elegido Jugador Más Valioso de la Serie Final 2024-25 de la LVBP?",
+    "opciones": [
+      "Rangel Ravelo",
+      "Ildemaro Vargas",
+      "Harold Castro",
+      "Hernán Pérez"
+    ],
+    "respuesta": 1,
+    "hechos": [
+      "HRR118"
+    ],
+    "estado": "publicado",
+    "justificacion": "El capitán de Cardenales de Lara, Ildemaro Vargas, bateó para .556 (27-15) con 8 anotadas y 2 jonrones para conquistar el Premio Robert Pérez.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR119",
+    "modo": "millonario",
+    "nivel": 2,
+    "enunciado": "¿Qué lanzador ganó el Premio Robert Pérez al Jugador Más Valioso de la Serie Final 2023-24?",
+    "opciones": [
+      "Arnaldo Hernández",
+      "Jhoulys Chacín",
+      "Ricardo Pinto",
+      "Silvino Bracho"
+    ],
+    "respuesta": 2,
+    "hechos": [
+      "HRR119"
+    ],
+    "estado": "publicado",
+    "justificacion": "Ricardo Pinto se llevó de manera unánime (31 votos) el MVP de la Final 2023-24 tras dos salidas de siete innings en blanco.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR120",
+    "modo": "millonario",
+    "nivel": 2,
+    "enunciado": "¿Quién ganó el Premio Robert Pérez al Jugador Más Valioso de la Serie Final 2022-23 con Leones del Caracas?",
+    "opciones": [
+      "Harold Castro",
+      "José Rondón",
+      "Silvino Bracho",
+      "Isaías Tejeda"
+    ],
+    "respuesta": 3,
+    "hechos": [
+      "HRR120"
+    ],
+    "estado": "publicado",
+    "justificacion": "El inicialista dominicano Isaías Tejeda ligó de 24-11 (.458) con 8 impulsadas en los seis juegos de la Final 2022-23.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR121",
+    "modo": "millonario",
+    "nivel": 2,
+    "enunciado": "¿Qué jardinero estadounidense ganó el MVP de la Serie Final 2021-22 con Navegantes del Magallanes?",
+    "opciones": [
+      "Cade Gotta",
+      "Ángel Reyes",
+      "Pablo Sandoval",
+      "Willians Astudillo"
+    ],
+    "respuesta": 0,
+    "hechos": [
+      "HRR121"
+    ],
+    "estado": "publicado",
+    "justificacion": "Cade Gotta bateó .370 con tres dobles, dos jonrones y 10 impulsadas en los siete juegos ante Caribes de Anzoátegui.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR122",
+    "modo": "millonario",
+    "nivel": 2,
+    "enunciado": "¿Quién fue elegido Jugador Más Valioso del Round Robin 2025-26 de la LVBP?",
+    "opciones": [
+      "Raffi Vizcaíno",
+      "Aldrem Corredor",
+      "Andrés Chaparro",
+      "Renato Núñez"
+    ],
+    "respuesta": 1,
+    "hechos": [
+      "HRR122"
+    ],
+    "estado": "publicado",
+    "justificacion": "Aldrem Corredor recibió el 46,4% de los votos tras batear .348 con 8 dobles, 3 jonrones, 17 impulsadas y 1.075 de OPS con Caribes.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR123",
+    "modo": "millonario",
+    "nivel": 2,
+    "enunciado": "¿Qué pelotero fue elegido Jugador Más Valioso del Round Robin 2024-25 de la LVBP?",
+    "opciones": [
+      "Ángel Rondón",
+      "Rangel Ravelo",
+      "Harold Castro",
+      "Adrián Almeida"
+    ],
+    "respuesta": 2,
+    "hechos": [
+      "HRR123"
+    ],
+    "estado": "publicado",
+    "justificacion": "Harold Castro obtuvo el 32% de los sufragios con .386 de promedio, 22 hits, 18 anotadas y 14 impulsadas en 14 juegos con Lara.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR124",
+    "modo": "millonario",
+    "nivel": 2,
+    "enunciado": "¿Quién ganó el premio al Jugador Más Valioso del Round Robin 2023-24 con Cardenales de Lara?",
+    "opciones": [
+      "Ildemaro Vargas",
+      "Max Castillo",
+      "Rangel Ravelo",
+      "Jermaine Palacios"
+    ],
+    "respuesta": 3,
+    "hechos": [
+      "HRR124"
+    ],
+    "estado": "publicado",
+    "justificacion": "Jermaine Palacios arrasó con el 83% de los votos tras ser líder bate (.439), de hits (25), dobles (8) y OPS (1.168).",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR125",
+    "modo": "millonario",
+    "nivel": 2,
+    "enunciado": "¿Quién fue nombrado Jugador Más Valioso del Round Robin 2022-23 con Tiburones de La Guaira?",
+    "opciones": [
+      "Ramón García Jr.",
+      "Ángel Reyes",
+      "Silvino Bracho",
+      "Maikel García"
+    ],
+    "respuesta": 0,
+    "hechos": [
+      "HRR125"
+    ],
+    "estado": "publicado",
+    "justificacion": "Ramón García Jr. se llevó el 34,7% de los votos luego de dejar récord de 3-0 y efectividad de 1.38 en 26 entradas.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR126",
+    "modo": "millonario",
+    "nivel": 2,
+    "enunciado": "¿Qué jugador de Caribes de Anzoátegui ganó el MVP del Round Robin 2021-22?",
+    "opciones": [
+      "Cade Gotta",
+      "Willians Astudillo",
+      "Rafael Ortega",
+      "Ángel Reyes"
+    ],
+    "respuesta": 1,
+    "hechos": [
+      "HRR126"
+    ],
+    "estado": "publicado",
+    "justificacion": "Willians Astudillo obtuvo el 58% de los votos al batear .410 con 25 hits, 4 jonrones y 14 impulsadas en 15 juegos.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR127",
+    "modo": "millonario",
+    "nivel": 2,
+    "enunciado": "¿Cuál fue el marcador global de la Serie Final 2025-26 en la que Magallanes venció a Caribes?",
+    "opciones": [
+      "4-0",
+      "4-1",
+      "4-2",
+      "4-3"
+    ],
+    "respuesta": 2,
+    "hechos": [
+      "HRR127"
+    ],
+    "estado": "publicado",
+    "justificacion": "Magallanes se impuso en seis partidos (4-2), sentenciando la serie con triunfo 14-6 en Puerto La Cruz.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR128",
+    "modo": "millonario",
+    "nivel": 2,
+    "enunciado": "¿Con qué marcador global derrotaron los Tiburones de La Guaira a Cardenales de Lara en la Serie Final 2023-24?",
+    "opciones": [
+      "4-0",
+      "4-2",
+      "4-3",
+      "4-1"
+    ],
+    "respuesta": 3,
+    "hechos": [
+      "HRR128"
+    ],
+    "estado": "publicado",
+    "justificacion": "La Guaira conquistó su octavo título en cinco juegos (4-1), cerrando la serie en Barquisimeto.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR129",
+    "modo": "millonario",
+    "nivel": 2,
+    "enunciado": "¿Con qué marcador global ganaron los Leones del Caracas la Serie Final 2022-23 ante Tiburones de La Guaira?",
+    "opciones": [
+      "4-2",
+      "4-0",
+      "4-1",
+      "4-3"
+    ],
+    "respuesta": 0,
+    "hechos": [
+      "HRR129"
+    ],
+    "estado": "publicado",
+    "justificacion": "Caracas ganó los dos primeros y los dos últimos encuentros para llevarse la serie final 4-2.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR130",
+    "modo": "millonario",
+    "nivel": 2,
+    "enunciado": "¿Quién dirigió a los Navegantes del Magallanes campeones de la temporada 2013-14?",
+    "opciones": [
+      "Luis Sojo",
+      "Carlos García",
+      "Phil Regan",
+      "Omar López"
+    ],
+    "respuesta": 1,
+    "hechos": [
+      "HRR130"
+    ],
+    "estado": "publicado",
+    "justificacion": "Bajo la conducción de Carlos García, Magallanes derrotó 4-1 a Caribes de Anzoátegui en la Final 2013-14.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR131",
+    "modo": "millonario",
+    "nivel": 2,
+    "enunciado": "¿Qué mánager llevó a las Águilas del Zulia al campeonato de la temporada 2016-17?",
+    "opciones": [
+      "Omar López",
+      "Eddie Pérez",
+      "Lipso Nava",
+      "José Moreno"
+    ],
+    "respuesta": 2,
+    "hechos": [
+      "HRR131"
+    ],
+    "estado": "publicado",
+    "justificacion": "Lipso Nava guió al Zulia a imponerse 4-1 sobre Cardenales de Lara para conquistar su sexto título.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR132",
+    "modo": "millonario",
+    "nivel": 2,
+    "enunciado": "¿Quién dirigió a los Cardenales de Lara campeones de la temporada 2019-20?",
+    "opciones": [
+      "José Moreno",
+      "Henry Blanco",
+      "Omar Malavé",
+      "Luis Ugueto"
+    ],
+    "respuesta": 3,
+    "hechos": [
+      "HRR132"
+    ],
+    "estado": "publicado",
+    "justificacion": "Con Luis Ugueto como mánager, Cardenales de Lara superó 4-3 a Caribes de Anzoátegui para lograr el bicampeonato.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR133",
+    "modo": "millonario",
+    "nivel": 2,
+    "enunciado": "¿Qué equipo fue el subcampeón que cayó en siete juegos ante Magallanes en la Serie Final 2021-22?",
+    "opciones": [
+      "Caribes de Anzoátegui",
+      "Cardenales de Lara",
+      "Tiburones de La Guaira",
+      "Tigres de Aragua"
+    ],
+    "respuesta": 0,
+    "hechos": [
+      "HRR133"
+    ],
+    "estado": "publicado",
+    "justificacion": "Caribes de Anzoátegui cayó 4-3 frente a Navegantes del Magallanes luego de perder el séptimo juego 3-2 en Puerto La Cruz.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR134",
+    "modo": "millonario",
+    "nivel": 3,
+    "enunciado": "¿Qué particularidad histórica tuvo el duelo Magallanes vs. Caribes en la Serie Final 2025-26?",
+    "opciones": [
+      "Fue la primera vez que se enfrentaron en una Serie Final",
+      "Fue la cuarta vez que se enfrentaron en una Serie Final",
+      "Fue la segunda vez que se enfrentaron en una Serie Final",
+      "Fue la décima vez que se enfrentaron en una Serie Final"
+    ],
+    "respuesta": 1,
+    "hechos": [
+      "HRR134"
+    ],
+    "estado": "publicado",
+    "justificacion": "Magallanes y Caribes reeditaron su duelo decisivo por cuarta ocasión en la historia de la LVBP, quedando el balance 3-1 para la Nave.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR135",
+    "modo": "millonario",
+    "nivel": 3,
+    "enunciado": "¿A qué lanzador eligió Caribes de Anzoátegui en el Draft de Adiciones para la Gran Final 2025-26?",
+    "opciones": [
+      "Ronnie Williams",
+      "Raffi Vizcaíno",
+      "Silvino Bracho",
+      "Félix Cepeda"
+    ],
+    "respuesta": 2,
+    "hechos": [
+      "HRR135"
+    ],
+    "estado": "publicado",
+    "justificacion": "Con la primera selección del Draft de Adiciones de la Final 2025-26, Caribes tomó al Cerrador del Año, Silvino Bracho, desde Águilas del Zulia.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR136",
+    "modo": "millonario",
+    "nivel": 3,
+    "enunciado": "¿A qué lanzador tomó Navegantes del Magallanes en el Draft de Adiciones para la Gran Final 2025-26?",
+    "opciones": [
+      "Silvino Bracho",
+      "Jesús Reyes",
+      "Eduardo Salazar",
+      "Ronnie Williams"
+    ],
+    "respuesta": 3,
+    "hechos": [
+      "HRR136"
+    ],
+    "estado": "publicado",
+    "justificacion": "Magallanes apostó por reforzar su bullpen en la Final 2025-26 eligiendo a Ronnie Williams, ficha de Tigres que había reforzado a Lara en el Round Robin.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR137",
+    "modo": "millonario",
+    "nivel": 3,
+    "enunciado": "En el Draft de Adiciones de la Gran Final 2024-25, ¿qué refuerzos tomaron Cardenales de Lara y Bravos de Margarita?",
+    "opciones": [
+      "Andrés Chaparro y Lorenzo Cedrola",
+      "Harold Castro y Alexi Amarista",
+      "Silvino Bracho y Ronnie Williams",
+      "Leandro Cedeño y Aldrem Corredor"
+    ],
+    "respuesta": 0,
+    "hechos": [
+      "HRR137"
+    ],
+    "estado": "publicado",
+    "justificacion": "Lara escogió primero al toletero Andrés Chaparro (Águilas) y Margarita sumó al campeón bate Lorenzo Cedrola (Tigres).",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR138",
+    "modo": "millonario",
+    "nivel": 3,
+    "enunciado": "¿Qué hito marcó Harold Castro al conquistar el MVP del Round Robin 2024-25 con Cardenales de Lara?",
+    "opciones": [
+      "Fue el primer lanzador en ganar el premio",
+      "Fue el primer pelotero en ganarlo como refuerzo",
+      "Fue el primero en ganarlo por votación unánime",
+      "Fue el primero en ganarlo siendo novato"
+    ],
+    "respuesta": 1,
+    "hechos": [
+      "HRR138"
+    ],
+    "estado": "publicado",
+    "justificacion": "Ficha de Leones del Caracas tomada por Cardenales, Harold Castro inauguró la lista de ganadores del MVP del Round Robin en condición de refuerzo.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR139",
+    "modo": "millonario",
+    "nivel": 3,
+    "enunciado": "¿Qué equipo encadenó un tricampeonato en la LVBP entre las temporadas 2006-07 y 2008-09?",
+    "opciones": [
+      "Leones del Caracas",
+      "Navegantes del Magallanes",
+      "Tigres de Aragua",
+      "Cardenales de Lara"
+    ],
+    "respuesta": 2,
+    "hechos": [
+      "HRR139"
+    ],
+    "estado": "publicado",
+    "justificacion": "Dirigidos por Buddy Bailey, los Tigres de Aragua vencieron en fila a Magallanes (4-1), Cardenales (4-1) y Leones (4-3).",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR140",
+    "modo": "millonario",
+    "nivel": 4,
+    "enunciado": "¿Con qué balance de ganados y perdidos y cuántos ponches terminó Ricardo Pinto la Serie Final 2023-24?",
+    "opciones": [
+      "3-0 y 14 ponches",
+      "1-0 y 9 ponches",
+      "2-1 y 15 ponches",
+      "2-0 y 11 ponches"
+    ],
+    "respuesta": 3,
+    "hechos": [
+      "HRR140"
+    ],
+    "estado": "publicado",
+    "justificacion": "En sus dos aperturas de 7 entradas sin carreras, Ricardo Pinto registró 2-0, 0.00 EFE, 8 hits, 6 boletos y 11 ponches.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR141",
+    "modo": "millonario",
+    "nivel": 4,
+    "enunciado": "¿Quién conectó el jonrón de dos carreras en el primer inning del Juego 6 de la Serie Final 2024-25 para Cardenales?",
+    "opciones": [
+      "Rangel Ravelo",
+      "Eduardo García",
+      "Ildemaro Vargas",
+      "Harold Castro"
+    ],
+    "respuesta": 0,
+    "hechos": [
+      "HRR141"
+    ],
+    "estado": "publicado",
+    "justificacion": "Rangel Ravelo abrió el ataque en el primer inning con cuadrangular de dos rayitas; Eduardo García añadió otro en el tercero para sellar el 9-0.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR142",
+    "modo": "millonario",
+    "nivel": 4,
+    "enunciado": "¿Quién conectó el jonrón en la entrada 11 que definió el Juego 6 de la Serie Final 2022-23 a favor de Leones?",
+    "opciones": [
+      "José Rondón",
+      "Harold Castro",
+      "Isaías Tejeda",
+      "Danry Vásquez"
+    ],
+    "respuesta": 1,
+    "hechos": [
+      "HRR142"
+    ],
+    "estado": "publicado",
+    "justificacion": "Harold Castro despachó el batazo por el jardín derecho en el cierre del episodio 11 para dejar en el terreno a Tiburones.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR143",
+    "modo": "millonario",
+    "nivel": 4,
+    "enunciado": "¿Por qué marcador y en cuántas entradas ganó Leones del Caracas el Juego 6 de la Serie Final 2022-23?",
+    "opciones": [
+      "8-6 en 10 entradas",
+      "7-5 en 12 entradas",
+      "7-6 en 11 entradas",
+      "5-4 en 9 entradas"
+    ],
+    "respuesta": 2,
+    "hechos": [
+      "HRR143"
+    ],
+    "estado": "publicado",
+    "justificacion": "El sexto encuentro de la Final 2022-23 se extendió a 11 entradas y finalizó 7-6 a favor de los melenudos.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR144",
+    "modo": "millonario",
+    "nivel": 4,
+    "enunciado": "¿Qué pelotero conectó el imparable de oro en el décimo inning del Juego 4 (8-7) que selló la barrida de Caribes en la Final 2020-21?",
+    "opciones": [
+      "Willians Astudillo",
+      "Jesús Sucre",
+      "Luis Sardiñas",
+      "Niuman Romero"
+    ],
+    "respuesta": 3,
+    "hechos": [
+      "HRR144"
+    ],
+    "estado": "publicado",
+    "justificacion": "Niuman Romero impulsó a Christian Pedroza en la baja del décimo inning para completar el 8-7 y la barrida 4-0 de Caribes.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR145",
+    "modo": "millonario",
+    "nivel": 4,
+    "enunciado": "¿Qué lanzador se acreditó la victoria en el Juego 4 de la Serie Final 2020-21 entre Caribes y Cardenales?",
+    "opciones": [
+      "Jake Sánchez",
+      "Vicente Campos",
+      "Lester Oliveros",
+      "Wilfredo Ledezma"
+    ],
+    "respuesta": 0,
+    "hechos": [
+      "HRR145"
+    ],
+    "estado": "publicado",
+    "justificacion": "El relevista Jake Sánchez lanzó 1.1 entradas en blanco como noveno relevista de Caribes para apuntarse la victoria del campeonato.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR146",
+    "modo": "millonario",
+    "nivel": 4,
+    "enunciado": "¿Contra qué equipo ganó Cardenales de Lara cuatro de sus primeros cinco títulos de la LVBP (hasta 2018-19)?",
+    "opciones": [
+      "Navegantes del Magallanes",
+      "Leones del Caracas",
+      "Caribes de Anzoátegui",
+      "Águilas del Zulia"
+    ],
+    "respuesta": 1,
+    "hechos": [
+      "HRR146"
+    ],
+    "estado": "publicado",
+    "justificacion": "Cardenales venció a los Leones del Caracas en las finales de 1990-91, 1997-98, 1998-99 y 2018-19.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR147",
+    "modo": "millonario",
+    "nivel": 4,
+    "enunciado": "¿Quién conectó el grand slam en la primera entrada que produjo todas las carreras de Caribes en el Juego 6 de la Final 2017-18?",
+    "opciones": [
+      "Niuman Romero",
+      "René Reyes",
+      "Luis Jiménez",
+      "Rafael Ortega"
+    ],
+    "respuesta": 2,
+    "hechos": [
+      "HRR147"
+    ],
+    "estado": "publicado",
+    "justificacion": "Luis Jiménez castigó a Jorge Martínez con bases llenas en el primer episodio para respaldar la apertura ganadora de Freddy García.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR148",
+    "modo": "millonario",
+    "nivel": 4,
+    "enunciado": "¿Qué lanzador ganó el Juego 1 de la Serie Final 2025-26 (Magallanes 12-4 Caribes) saliendo desde el bullpen?",
+    "opciones": [
+      "Ricardo Sánchez",
+      "Ronnie Williams",
+      "Adrián Almeida",
+      "José Suárez"
+    ],
+    "respuesta": 3,
+    "hechos": [
+      "HRR148"
+    ],
+    "estado": "publicado",
+    "justificacion": "José Suárez relevó de emergencia a Ronnie Williams y lanzó 4.0 innings en blanco con 8 ponches para acreditarse la victoria.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR149",
+    "modo": "millonario",
+    "nivel": 4,
+    "enunciado": "¿Con qué marcador y con qué lanzador ganador consiguió Caribes su primer triunfo en el Juego 3 de la Serie Final 2025-26?",
+    "opciones": [
+      "9-7, con victoria de Liarvis Breto",
+      "5-3, con victoria de Yorvin Pantoja",
+      "12-4, con victoria de Emilio Vargas",
+      "3-1, con victoria de Eduardo Salazar"
+    ],
+    "respuesta": 0,
+    "hechos": [
+      "HRR149"
+    ],
+    "estado": "publicado",
+    "justificacion": "Con un rally de seis anotaciones en el quinto inning, Caribes se llevó el Juego 3 en Valencia por 9-7 y el triunfo fue para Liarvis Breto.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR150",
+    "modo": "millonario",
+    "nivel": 4,
+    "enunciado": "¿Quién fue el lanzador ganador del Juego 4 de la Serie Final 2025-26, en el que Magallanes derrotó 14-5 a Caribes?",
+    "opciones": [
+      "Yohander Méndez",
+      "Adrián Almeida",
+      "Félix Cepeda",
+      "Ricardo Sánchez"
+    ],
+    "respuesta": 1,
+    "hechos": [
+      "HRR150"
+    ],
+    "estado": "publicado",
+    "justificacion": "Adrián Almeida entró en relevo temprano tras la corta salida de Yohander Méndez y se apuntó la victoria que puso la serie 3-1.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR151",
+    "modo": "millonario",
+    "nivel": 4,
+    "enunciado": "¿Quién fue el lanzador ganador y quién el derrotado en el Juego 6 decisivo de la Serie Final 2025-26?",
+    "opciones": [
+      "Ricardo Sánchez y Eduardo Salazar",
+      "José Suárez y Emilio Vargas",
+      "Félix Cepeda y Sebastián Perrone",
+      "Adrián Almeida y Ángel Cuenca"
+    ],
+    "respuesta": 2,
+    "hechos": [
+      "HRR151"
+    ],
+    "estado": "publicado",
+    "justificacion": "Félix Cepeda acreditó la victoria (2-0) y Sebastián Perrone cargó con el revés (1-2) en el triunfo 14-6 de Magallanes en Puerto La Cruz.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR152",
+    "modo": "millonario",
+    "nivel": 4,
+    "enunciado": "¿Por qué marcador y en cuántas entradas venció Caribes a Tigres en el juego decisivo del Comodín 2025-26?",
+    "opciones": [
+      "5-4 en 9 entradas",
+      "9-3 en 10 entradas",
+      "12-5 en 11 entradas",
+      "13-12 en 12 entradas"
+    ],
+    "respuesta": 3,
+    "hechos": [
+      "HRR152"
+    ],
+    "estado": "publicado",
+    "justificacion": "Caribes y Tigres empataron a 12 carreras hasta que Anzoátegui decidió el Comodín 13-12 en el duodécimo episodio en Puerto La Cruz.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR153",
+    "modo": "millonario",
+    "nivel": 4,
+    "enunciado": "¿Qué pelotero conectó el jonrón solitario en la baja del 12.º inning que dio a Caribes el pase al Round Robin 2025-26?",
+    "opciones": [
+      "Herlis Rodríguez",
+      "Balbino Fuenmayor",
+      "Jesús Sucre",
+      "Diego Infante"
+    ],
+    "respuesta": 0,
+    "hechos": [
+      "HRR153"
+    ],
+    "estado": "publicado",
+    "justificacion": "Herlis Rodríguez despachó la pelota ante Aldry Acosta para poner punto final al Comodín 2025-26 y clasificar a Caribes.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR154",
+    "modo": "millonario",
+    "nivel": 4,
+    "enunciado": "¿Por qué marcador y con qué batazo clave eliminó Tigres de Aragua a Leones del Caracas en el Comodín 2024-25?",
+    "opciones": [
+      "12-5, con grand slam de Yorman Rodríguez",
+      "10-2, con grand slam de Lorenzo Cedrola",
+      "13-12, con jonrón de Herlis Rodríguez",
+      "9-3, con doble de Alexi Amarista"
+    ],
+    "respuesta": 1,
+    "hechos": [
+      "HRR154"
+    ],
+    "estado": "publicado",
+    "justificacion": "En Maracay, un grand slam de Lorenzo Cedrola coronó un rally de ocho anotaciones en el séptimo para sellar el 10-2 sobre Caracas.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR155",
+    "modo": "millonario",
+    "nivel": 4,
+    "enunciado": "¿Con qué marca cerró Tiburones de La Guaira el Round Robin 2023-24 para igualar el récord histórico de victorias?",
+    "opciones": [
+      "11-5",
+      "13-3",
+      "12-4",
+      "10-6"
+    ],
+    "respuesta": 2,
+    "hechos": [
+      "HRR155"
+    ],
+    "estado": "publicado",
+    "justificacion": "La Guaira completó una semifinal dominante de 12-4, igualando el tope histórico en el formato de 16 juegos.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR156",
+    "modo": "millonario",
+    "nivel": 4,
+    "enunciado": "¿Cuál fue el marcador del Juego 5 de la Serie Final 2022-23 en el que Leones del Caracas se puso arriba 3-2?",
+    "opciones": [
+      "8-5",
+      "8-2",
+      "7-1",
+      "7-2"
+    ],
+    "respuesta": 3,
+    "hechos": [
+      "HRR156"
+    ],
+    "estado": "publicado",
+    "justificacion": "Leones venció 7-2 en el quinto compromiso para tomar ventaja 3-2 y llegar al Universitario a un triunfo del título.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR157",
+    "modo": "millonario",
+    "nivel": 5,
+    "enunciado": "¿Quién se convirtió el 21 de enero de 2026 en el primer bateador en la historia de la LVBP en conectar dos grand slams en un mismo juego?",
+    "opciones": [
+      "Renato Núñez",
+      "Luisángel Acuña",
+      "Leandro Cedeño",
+      "Balbino Fuenmayor"
+    ],
+    "respuesta": 0,
+    "hechos": [
+      "HRR157"
+    ],
+    "estado": "publicado",
+    "justificacion": "Renato Núñez logró la hazaña sin precedentes en el Round Robin 2025-26 durante la victoria 12-2 de Magallanes sobre Bravos.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR158",
+    "modo": "millonario",
+    "nivel": 5,
+    "enunciado": "¿Contra qué lanzador conectó Renato Núñez el primero de sus dos grand slams en el juego histórico del Round Robin 2025-26?",
+    "opciones": [
+      "Luis Amaya",
+      "Adrián Luna",
+      "Félix Doubront",
+      "Alfonso Hernández"
+    ],
+    "respuesta": 1,
+    "hechos": [
+      "HRR158"
+    ],
+    "estado": "publicado",
+    "justificacion": "Adrián Luna sustituyó al lesionado Félix Doubront en el primer inning y recibió el primero; el segundo fue ante Luis Amaya en el séptimo.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR159",
+    "modo": "millonario",
+    "nivel": 5,
+    "enunciado": "¿Quién fue el primer jugador en la historia de la LVBP en conectar cuatro jonrones en un mismo juego (Round Robin 2025-26)?",
+    "opciones": [
+      "Renato Núñez",
+      "Mario Lissón",
+      "Luisángel Acuña",
+      "Leandro Cedeño"
+    ],
+    "respuesta": 2,
+    "hechos": [
+      "HRR159"
+    ],
+    "estado": "publicado",
+    "justificacion": "Luisángel Acuña disparó 4 vuelacercas con 6 anotadas y 6 impulsadas en el 21-9 de Cardenales sobre Bravos; el único antecedente en Venezuela fue en 1956 en la extinta Liga Occidental.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR160",
+    "modo": "millonario",
+    "nivel": 5,
+    "enunciado": "¿Qué récord histórico de carreras impulsadas fijó Leandro Cedeño en una misma Serie Final de la LVBP en la temporada 2025-26?",
+    "opciones": [
+      "12 carreras impulsadas",
+      "13 carreras impulsadas",
+      "16 carreras impulsadas",
+      "14 carreras impulsadas"
+    ],
+    "respuesta": 3,
+    "hechos": [
+      "HRR160"
+    ],
+    "estado": "publicado",
+    "justificacion": "Con 14 fletadas en seis partidos, Cedeño rompió el empate que compartían Adrian Garrett, Carlos Quintana y Luis Jiménez.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR161",
+    "modo": "millonario",
+    "nivel": 5,
+    "enunciado": "¿Qué línea ofensiva exacta (AVG / OBP / SLG / OPS) registró Leandro Cedeño en la Serie Final 2025-26?",
+    "opciones": [
+      ".318 / .448 / .955 / 1.403",
+      ".348 / .469 / .606 / 1.075",
+      ".386 / .419 / .614 / 1.033",
+      ".370 / .440 / .793 / 1.233"
+    ],
+    "respuesta": 0,
+    "hechos": [
+      "HRR161"
+    ],
+    "estado": "publicado",
+    "justificacion": "En 22 turnos durante los seis juegos de la Final, Cedeño dejó .318/.448/.955/1.403 con 2 dobles, 4 jonrones y 14 impulsadas.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR162",
+    "modo": "millonario",
+    "nivel": 5,
+    "enunciado": "¿Quién es el único lanzador en la historia de la LVBP que ha tirado un juego sin hits ni carreras en una Serie Final?",
+    "opciones": [
+      "Urbano Lugo padre",
+      "Urbano Lugo Jr.",
+      "Edwin Hurtado",
+      "Ricardo Pinto"
+    ],
+    "respuesta": 1,
+    "hechos": [
+      "HRR162"
+    ],
+    "estado": "publicado",
+    "justificacion": "El 24 de enero de 1987, Urbano Lugo Jr. lanzó no-hit no-run (4-0) ante Tiburones para sellar la barrida 4-0 de Leones del Caracas.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR163",
+    "modo": "millonario",
+    "nivel": 5,
+    "enunciado": "¿Qué receptor recibió detrás del plato tanto el no-hit no-run de Urbano Lugo padre (1973) como el de Urbano Lugo Jr. en la Final 1986-87?",
+    "opciones": [
+      "Jesús Alfaro",
+      "Oswaldo Guillén",
+      "Baudilio Díaz",
+      "Alfredo Pedrique"
+    ],
+    "respuesta": 2,
+    "hechos": [
+      "HRR163"
+    ],
+    "estado": "publicado",
+    "justificacion": "Baudilio Díaz estuvo detrás del plato en las dos hazañas sin hits ni carreras de padre e hijo ante los Tiburones de La Guaira.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR164",
+    "modo": "millonario",
+    "nivel": 5,
+    "enunciado": "En la Serie Final 2023-24, Ricardo Pinto se convirtió en el segundo lanzador en la historia de la LVBP en completar al menos 14 entradas en blanco en una final. ¿A quién igualó en esa hazaña?",
+    "opciones": [
+      "Yusmeiro Petit",
+      "José Santiago",
+      "Mike Romano",
+      "Raúl Valdés"
+    ],
+    "respuesta": 3,
+    "hechos": [
+      "HRR164"
+    ],
+    "estado": "publicado",
+    "justificacion": "Ricardo Pinto emuló la marca que había logrado el cubano Raúl Valdés con Navegantes del Magallanes en la Serie Final 2009-10.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR165",
+    "modo": "millonario",
+    "nivel": 5,
+    "enunciado": "¿Quién posee el récord de más jonrones en una sola edición del Round Robin de la LVBP, con 10 en la temporada 2013-14?",
+    "opciones": [
+      "Mario Lissón",
+      "Miguel Cabrera",
+      "Bob Abreu",
+      "Balbino Fuenmayor"
+    ],
+    "respuesta": 0,
+    "hechos": [
+      "HRR165"
+    ],
+    "estado": "publicado",
+    "justificacion": "Jugando para Navegantes del Magallanes en la 2013-14, Mario Lissón superó la marca de 9 jonrones que mantenía Miguel Cabrera.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR166",
+    "modo": "millonario",
+    "nivel": 5,
+    "enunciado": "Incluyendo a los Tiburones de La Guaira de 2023-24, ¿cuántos equipos han logrado 12 victorias en una edición del Round Robin de la LVBP?",
+    "opciones": [
+      "5 equipos",
+      "8 equipos",
+      "6 equipos",
+      "10 equipos"
+    ],
+    "respuesta": 1,
+    "hechos": [
+      "HRR166"
+    ],
+    "estado": "publicado",
+    "justificacion": "Tiburones 2023-24 se unió a Magallanes (1996-97, 2001-02, 2006-07), Leones (1996-97, 1997-98), Cardenales (2007-08) y Tigres (2007-08) para totalizar 8.",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR167",
+    "modo": "millonario",
+    "nivel": 5,
+    "enunciado": "¿Qué lanzador estadounidense es el único pitcher en ganar dos veces el MVP de la Serie Final de la LVBP (1998-99 y 2003-04)?",
+    "opciones": [
+      "José Santiago",
+      "Yusmeiro Petit",
+      "Mike Romano",
+      "Ricardo Pinto"
+    ],
+    "respuesta": 2,
+    "hechos": [
+      "HRR167"
+    ],
+    "estado": "publicado",
+    "justificacion": "Mike Romano conquistó el premio tanto con Cardenales de Lara (1998-99) como con Tigres de Aragua (2003-04).",
+    "revision": "subagente-millonario RR"
+  },
+  {
+    "id": "PRR168",
+    "modo": "millonario",
+    "nivel": 5,
+    "enunciado": "Antes de Renato Núñez el 21 de enero de 2026, ¿qué cuatro jugadores habían impulsado ocho carreras en un mismo juego de postemporada de la LVBP?",
+    "opciones": [
+      "Miguel Cabrera, Álex Cabrera, Bob Abreu y Mario Lissón",
+      "Antonio Armas, Víctor Davalillo, Luis Jiménez y Eliézer Alfonzo",
+      "David Concepción, Andrés Galarraga, Pablo Sandoval y Leandro Cedeño",
+      "Gonzalo Márquez, Kevin Bass, Jeff Grotewold y Robert Pérez"
+    ],
+    "respuesta": 3,
+    "hechos": [
+      "HRR168"
+    ],
+    "estado": "publicado",
+    "justificacion": "La lista histórica de 8 impulsadas en un duelo de postemporada LVBP la integran Gonzalo Márquez (1968), Jeff Grotewold (1993), Kevin Bass (1993), Robert Pérez (2002) y Renato Núñez (2026).",
+    "revision": "subagente-millonario RR"
   }
 ]
